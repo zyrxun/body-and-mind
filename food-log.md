@@ -1514,6 +1514,7 @@ _NON-beef slots (cottage/oats/collagen/whey/sardines carry them): Mon breakfast 
 13. **Buns** — if under 4 left
 14. **Bread** — 3 sourdough slices left
 15. **Low-sodium marinara** — flagged since Tuesday
+16. **Kirkland Signature Fish Oil 1000 mg, 400 softgels (~$15)** — the omega-3 gap closer (2-4 caps/day = 1,000+ mg EPA+DHA, ~$1.15-1.50/mo, the price king over Amazon Nutricost)
 _The strategy: shop tonight for the RETURN, not the trip — fridge lands restocked the day he flies home. Trip food itself = restaurants/whatever; the freezer (2 lb cooked + 4 lb raw beef) + pantry (oats, collagen, whey, fiber) carry the gap._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
