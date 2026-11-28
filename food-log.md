@@ -1381,7 +1381,23 @@ _Day sugar now ~88 g (latte + sesame + butterbeer). The Mag Mile Harry Potter st
 
 _WEDNESDAY RUNNING: ~1,810 kcal / ~67 P / Na ~2,580. Sando Street = the Wicker Park Korean-Japanese sandwich shop; their "KFC" = Korean fried chicken — same caloric class as the chain, but real-slaw-and-thigh build. The Chicago-snack tour continues: donuts, sando, butterbeer, sesame latte._
 
-### 2026-11-26 (Thu) — ✈️ TRIP DAY 3 (Chicago) — THANKSGIVING DAY — Full Day — EATEN (Argyle Thanksgiving feast brunch + Philz + Tank Noodle dinner + mango shaved ice)
+### 2026-11-28 (Sat) — ✈️ TRIP DAY 5 (Chicago) — Breakfast — EATEN (travel-light, back on the grind)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Greek yogurt, 120 g + blueberries, 60 g | ~87 | ~8.6 | ~0.2 | ~12 | ~48 |
+
+_Day 5, 'back on the grind' — the lightest breakfast of the trip, which is exactly right after a 2,475-kcal day: hunger is honest when the previous day ran big. Protein ~8.6 is thin, so lunch should anchor (a sando/gyro/bowl wherever the day goes) — or grab a protein shake at a Walgreens (~250/30 P) and keep it simple._
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Au Cheval double cheeseburger, HALF (split with friend — the famous ~1,570 kcal burger) | ~785 | ~40 | ~55 | ~45 | ~1,500 |
+| Duck heart hash, HALF | ~375 | ~20 | ~28 | ~18 | ~700 |
+| Capital One café iced latte | ~175 | ~7 | ~5 | ~15 | ~80 |
+| Dove's Luncheonette supper: chicken burger + fries + "the chicken chicken", HALF | ~550 | ~30 | ~28 | ~35 | ~900 |
+| Shortbread cookie | ~140 | ~1.5 | ~8 | ~15 | ~30 |
+| Small cheese board | ~450 | ~15 | ~36 | ~10 | ~600 |
+| **FRIDAY FINAL** | **~2,475** | **~113.5** | ~132 | ~123 | **~3,810** |
+
+_Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 200 g + blueberries, 50 g (morning) | ~145 | ~20.3 | ~0.3 | ~15 | ~81 |
