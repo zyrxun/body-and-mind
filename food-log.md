@@ -1499,9 +1499,9 @@ _Remaining beef after today: ~308 g cooked = Monday lunch 225 g + Monday breakfa
 _NON-beef slots (cottage/oats/collagen/whey/sardines carry them): Mon breakfast ~250/20 P · Mon dinner ~350/25 P (sardines from tonight's shop!) · Tue breakfast ~300/30 P pre-airport. **FREEZE: the 3rd lb RAW tonight** — raw keeps 3–4 months, and 2 lb cooked covers every remaining at-home meal exactly. Post-trip you land to burger stock already waiting._
 
 **🛒 GROCERY NIGHT — THE FULL PRE-TRIP LIST (11-22, his additions included — tonight is the LAST shop before he returns ~Nov 29):**
-1. **Chicken thighs** — family pack (rotation died Wed; the return needs it ready)
-2. **Kumara/sweet potatoes** — died with Fri lunch
-3. **Eggs, 18-pack** — out since yesterday
+1. **Chicken thighs** — family pack ✅ BOUGHT
+2. **Kumara/sweet potatoes** ✅ BOUGHT
+3. **Eggs, 18-pack** ✅ BOUGHT
 4. **Onions** — new item
 5. **Tomatoes** — new item
 6. **+3 lb ground beef RAW** — straight to the freezer (stacks with today's frozen lb = 4 lb post-trip burger stock)
@@ -1514,8 +1514,8 @@ _NON-beef slots (cottage/oats/collagen/whey/sardines carry them): Mon breakfast 
 13. **Buns** — if under 4 left
 14. **Bread** — 3 sourdough slices left
 15. **Low-sodium marinara** — flagged since Tuesday
-16. **Kirkland Signature Fish Oil 1000 mg, 400 softgels (~$15)** — the omega-3 gap closer (2-4 caps/day = 1,000+ mg EPA+DHA, ~$1.15-1.50/mo, the price king over Amazon Nutricost)
-_The strategy: shop tonight for the RETURN, not the trip — fridge lands restocked the day he flies home. Trip food itself = restaurants/whatever; the freezer (2 lb cooked + 4 lb raw beef) + pantry (oats, collagen, whey, fiber) carry the gap._
+16. **Kirkland Signature Fish Oil 1000 mg, 400 softgels (~$15)** ✅ BOUGHT — omega-3 gap CLOSED (2-4 caps/day = 1,000+ mg EPA+DHA, ~$1.15-1.50/mo)
+_The strategy: shop tonight for the RETURN, not the trip ✅ FISH OIL + CHICKEN + KUMARA + EGGS SECURED (11-22)_ — fridge lands restocked the day he flies home. Trip food itself = restaurants/whatever; the freezer (2 lb cooked + 4 lb raw beef) + pantry (oats, collagen, whey, fiber) carry the gap._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Chicken thigh, 250 g cooked | ~522 | ~65 | ~21 | 0 | ~350 |
