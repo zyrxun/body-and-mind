@@ -1509,7 +1509,7 @@ _NON-beef slots (cottage/oats/collagen/whey/sardines carry them): Mon breakfast 
 8. **Apple cider vinegar** — the sour shot needs it
 9. **Lemons** — marinade + the shot
 10. **Fiber powder** — the one adopted element from the gut-maxxing reel
-11. **Sardines ×2** — the omega-3 commitment (standing)
+11. **Sardines ×2** — pending (omega-3 backup, fish oil now covers)
 12. **Pita** — skewer-gyro recipe
 13. **Buns** — if under 4 left
 14. **Bread** — 3 sourdough slices left
