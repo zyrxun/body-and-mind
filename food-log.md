@@ -1381,7 +1381,16 @@ _Day sugar now ~88 g (latte + sesame + butterbeer). The Mag Mile Harry Potter st
 
 _WEDNESDAY RUNNING: ~1,810 kcal / ~67 P / Na ~2,580. Sando Street = the Wicker Park Korean-Japanese sandwich shop; their "KFC" = Korean fried chicken — same caloric class as the chain, but real-slaw-and-thigh build. The Chicago-snack tour continues: donuts, sando, butterbeer, sesame latte._
 
-### 2026-11-29 (Sun) — 🏠 HOME — back on the grind — Breakfast — EATEN
+### 2026-11-30 (Mon) — 🔴 REST (back on the grind) — Dinner — EATEN (pasta + parmesan)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Beef, remaining ~170 g cooked (80/20) | ~430 | ~42 | ~24 | 0 | ~60 |
+| Pasta, 177 g cooked (plain, no sauce) | ~278 | ~10.3 | ~1.8 | ~55 | ~5 |
+| Parmesan, 36 g | ~140 | ~12.3 | ~30 | ~1.2 | ~580 |
+| **Dinner total** | **~848** | **~64.6** | ~55.8 | ~56.2 | **~645** |
+
+**MONDAY FINAL: ~1,748 kcal · ~128.6 P ✗ (41 under window) · Na ~1,745 · carbs ~126 g · fat ~80 g (band top)**
+_Beef 1 lb split across two meals + pasta-parmesan dinner = clean, simple, zero junk. Protein 129 — under window (travel-recovery Monday, biological appetite suppression post-feast). Parmesan = the hidden Na bomb (580 mg for 36 g) but the flavor-per-gram is real. Tue-Wed resume full windows when hunger normalizes._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 120 g + blueberries, 60 g | ~87 | ~8.6 | ~0.2 | ~12 | ~48 |
