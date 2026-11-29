@@ -1381,12 +1381,23 @@ _Day sugar now ~88 g (latte + sesame + butterbeer). The Mag Mile Harry Potter st
 
 _WEDNESDAY RUNNING: ~1,810 kcal / ~67 P / Na ~2,580. Sando Street = the Wicker Park Korean-Japanese sandwich shop; their "KFC" = Korean fried chicken — same caloric class as the chain, but real-slaw-and-thigh build. The Chicago-snack tour continues: donuts, sando, butterbeer, sesame latte._
 
-### 2026-11-28 (Sat) — ✈️ TRIP DAY 5 (Chicago) — Breakfast — EATEN (travel-light, back on the grind)
+### 2026-11-29 (Sun) — 🏠 HOME — back on the grind — Breakfast — EATEN
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 120 g + blueberries, 60 g | ~87 | ~8.6 | ~0.2 | ~12 | ~48 |
 
-_Day 5, 'back on the grind' — the lightest breakfast of the trip, which is exactly right after a 2,475-kcal day: hunger is honest when the previous day ran big. Protein ~8.6 is thin, so lunch should anchor (a sando/gyro/bowl wherever the day goes) — or grab a protein shake at a Walgreens (~250/30 P) and keep it simple._
+_Home from Chicago. The lightest breakfast of the trip is the right one after a 2,475-kcal Saturday — hunger is honest when yesterday ran big. Protein ~8.6 is thin: lunch anchors today (mix/chicken/sardines from the restocked kitchen)._
+
+### 2026-11-28 (Sat) — ✈️ TRIP DAY 5 (Chicago, last night) — Brunch + KPOT dinner — EATEN
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Brunch: 1 slice bread + 5 eggs | ~450 | ~37 | ~25 | ~20 | ~400 |
+| KPOT unlimited hotpot + KBBQ, ate till full (~est ±20%) | ~1,400 | ~110 | ~70 | ~40 | ~2,100 |
+| **SATURDAY FINAL** | **~1,850** | **~147** | ~95 | ~60 | **~2,500** |
+
+_SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and the window HIT (147, over-top). Trip week closes: Tue 1,710 / Wed 3,210 / Thu 2,595 / Fri 2,475 / Sat 1,850. Home Sunday; grind resumes with a stocked kitchen._
+
+### 2026-11-27 (Fri) — ✈️ TRIP DAY 4 (Chicago) — Full Day — EATEN (~est ±15% — Au Cheval & Dove's publish no nutrition)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Au Cheval double cheeseburger, HALF (split with friend — the famous ~1,570 kcal burger) | ~785 | ~40 | ~55 | ~45 | ~1,500 |
@@ -1398,6 +1409,8 @@ _Day 5, 'back on the grind' — the lightest breakfast of the trip, which is exa
 | **FRIDAY FINAL** | **~2,475** | **~113.5** | ~132 | ~123 | **~3,810** |
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
+
+### 2026-11-26 (Thu) — ✈️ TRIP DAY 3 (Chicago) — THANKSGIVING DAY — Full Day — EATEN (Argyle Thanksgiving feast brunch + Philz + Tank Noodle dinner + mango shaved ice)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 200 g + blueberries, 50 g (morning) | ~145 | ~20.3 | ~0.3 | ~15 | ~81 |
@@ -1410,11 +1423,7 @@ _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burge
 
 **THANKSGIVING THU FINAL: ~2,595 kcal · ~153.9 P (16 under window) · Na ~3,601 · sugar ~90 g ✗ · fat ~107 g over band**
 _Thanksgiving done the Chicago way: Argyle street-feast brunch (lamb ×4, ham ×2, turkey ×2, coffee ice cream, Oreo muffin, squash, beans — a real holiday plate), Philz mint mojito, Tank Noodle special for dinner, mango shaved ice in Chinatown. Protein 154 — 16 under window, but a feast day doesn't chase; calories ~2,595 = right at trip maintenance, walked all day between festival stalls. Na ~3,600 is the holiday price; water high + Friday resets._
-| Item | kcal | Protein | F | C | Na (mg) |
-|---|---|---|---|---|---|
-| Philz Mint Mojito, medium iced (sweet & creamy — official: 27 g fat, 21 g sugar) | ~330 | ~2 | ~27 | ~22 | ~40 |
 
-_THU trip day 3 opens with the Philz classic — 330 kcal but nearly half of it is cream fat, Na ~nil. The mint mojito is 90% flavor experience, 10% coffee; it counts, it's logged, trip continues._
 
 **🍜 DINNER RECOMMENDATION — Argyle Street "Little Vietnam" (Uptown), the award-tier shortlist:**
 
