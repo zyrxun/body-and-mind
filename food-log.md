@@ -1387,10 +1387,11 @@ _WEDNESDAY RUNNING: ~1,810 kcal / ~67 P / Na ~2,580. Sando Street = the Wicker P
 | Beef, remaining ~170 g cooked (80/20) | ~430 | ~42 | ~24 | 0 | ~60 |
 | Pasta, 177 g cooked (plain, no sauce) | ~278 | ~10.3 | ~1.8 | ~55 | ~5 |
 | Parmesan, 36 g | ~140 | ~12.3 | ~30 | ~1.2 | ~580 |
-| **Dinner total** | **~848** | **~64.6** | ~55.8 | ~56.2 | **~645** |
+| 3 eggs, scrambled in the beef pan | ~210 | ~19 | ~15 | ~1 | ~210 |
+| **Dinner total** | **~1,058** | **~83.6** | ~70.8 | ~57.2 | **~855** |
 
-**MONDAY FINAL: ~1,748 kcal · ~128.6 P ✗ (41 under window) · Na ~1,745 · carbs ~126 g · fat ~80 g (band top)**
-_Beef 1 lb split across two meals + pasta-parmesan dinner = clean, simple, zero junk. Protein 129 — under window (travel-recovery Monday, biological appetite suppression post-feast). Parmesan = the hidden Na bomb (580 mg for 36 g) but the flavor-per-gram is real. Tue-Wed resume full windows when hunger normalizes._
+**MONDAY FINAL: ~1,958 kcal · ~147.6 P ✗ (22 under window) · Na ~1,955 · carbs ~127 g · fat ~96 g**
+_Beef 1 lb split across two meals + pasta-parmesan-eggs dinner = clean, simple, zero junk. Protein 148 — under window (travel-recovery Monday, biological appetite suppression post-feast) but the eggs closed most of the gap. Parmesan = the hidden Na bomb (580 mg for 36 g) but the flavor-per-gram is real. Tuesday-Wednesday resume full windows when hunger normalizes._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 120 g + blueberries, 60 g | ~87 | ~8.6 | ~0.2 | ~12 | ~48 |
