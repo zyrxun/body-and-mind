@@ -1350,6 +1350,9 @@ _FRIDAY OPENER (64.3 P — the pre-committed 40+ blown past): five-layer build �
 | Blue Bottle winter espresso latte | ~150 | ~7 | ~6 | ~12 | ~80 |
 | **Lunch total** | **~1,710** | **~50.5** | ~85 | ~192 | **~2,430** |
 
+_Panda Express Wok Smart Bigger Plate (rice + Grilled Teriyaki Chicken + String Bean Chicken + Super Greens, Michigan Union) = the dinner: ~935 kcal / ~60 g P / Na ~2,390. TUESDAY REVISED FINAL: ~2,645 kcal / ~110.5 P / Na ~4,820 — travel feast day, walked off between meals, trip TDEE ~2,900 at 15k steps absorbs it._
+
+
 _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
 
 _PORTILLO'S, day 1 of the trip — the Chicago classic, all official numbers from the Portillo's nutrition PDF. The big one: the shake is 846 kcal with **114 g of sugar** (a full 4 days of cap in one drink), and the dipped beef adds gravy sodium. Running trip day 1: ~1,710 kcal / ~50.5 P / Na ~2,430. Trip-mode verdict: this is the one big Chicago meal — eat light by hunger tonight, walk, and remember the ledger-free trip rule. One feast day in a 5-day trip is exactly what trip weeks are for._
