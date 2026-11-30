@@ -1358,8 +1358,8 @@ _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter
 | Bigger Plate: HALF rice + HALF chow mein + Broccoli Beef + Orange Chicken + Grilled Teriyaki Chicken (all official) | ~1,430 | ~84.5 | ~59 | ~168 | ~2,430 |
 | **Dinner total** | **~1,430** | **~84.5** | ~59 | ~168 | **~2,430** |
 
-**TUESDAY FINAL: ~3,141 kcal · ~143.4 P ✓ HIT (over-top ~26) · Na ~3,186 · sugar ~77 g ✗ · fat ~119 g**
-_Portillo's lunch + Panda dinner = the double-legend day. Protein 143 ✓ over-top, calories +541 over TDEE (absorbed by the Portillo's-to-Union walk), the costs: sugar ~77 g (cake shake half + orange glaze), Na ~3,186. Trip mode: logged, walked, no guilt. Wednesday resets with the stocked kitchen._
+**TUESDAY FINAL (with morning yogurt): ~3,285 kcal · ~153.3 P ✓ HIT (over-top ~34) · Na ~3,261 · sugar ~77 g ✗ · fat ~110 g**
+_Portillo's lunch + Panda dinner = the double-legend day. Protein 153 ✓ over-top, calories +685 over TDEE (absorbed by the Portillo's-to-Union walk), the costs: sugar ~77 g (cake shake half + orange glaze), Na ~3,261. Trip mode: logged, walked, no guilt. Wednesday resets with the stocked kitchen._
 
 _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
 
