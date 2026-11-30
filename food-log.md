@@ -1352,6 +1352,17 @@ _FRIDAY OPENER (64.3 P — the pre-committed 40+ blown past): five-layer build �
 
 _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
 
+### 2026-11-24 (Tue) — ✈️ TRIP DAY 1 (Chicago) — Dinner — EATEN (Panda Express, Michigan Union)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Bigger Plate: HALF rice + HALF chow mein + Broccoli Beef + Orange Chicken + Grilled Teriyaki Chicken (all official) | ~1,430 | ~84.5 | ~59 | ~168 | ~2,430 |
+| **Dinner total** | **~1,430** | **~84.5** | ~59 | ~168 | **~2,430** |
+
+**TUESDAY FINAL: ~3,141 kcal · ~143.4 P ✓ HIT (over-top ~26) · Na ~3,186 · sugar ~77 g ✗ · fat ~119 g**
+_Portillo's lunch + Panda dinner = the double-legend day. Protein 143 ✓ over-top, calories +541 over TDEE (absorbed by the Portillo's-to-Union walk), the costs: sugar ~77 g (cake shake half + orange glaze), Na ~3,186. Trip mode: logged, walked, no guilt. Wednesday resets with the stocked kitchen._
+
+_SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
+
 **💵 SOUTU BUDGET LUNCHBOARD (near Cane's, price per gram of protein):**
 | Spot | Order | $ | kcal | P | $/g P |
 |---|---|---|---|---|---|
@@ -1365,7 +1376,29 @@ _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter
 
 _Budget king: **Shish Palace wrap before 4 PM — $5 for 22 g protein.** Macro king: Subway footlong (46 P). Volume king: Halal Bros rice bowl (huge portions). Cane's smart-order (no toast + coleslaw sub) keeps it honest at $10.79._
 
-_Panda Express Wok Smart Bigger Plate (rice + Grilled Teriyaki Chicken + String Bean Chicken + Super Greens, Michigan Union) = the dinner: ~935 kcal / ~60 g P / Na ~2,390. TUESDAY REVISED FINAL: ~2,645 kcal / ~110.5 P / Na ~4,820 — travel feast day, walked off between meals, trip TDEE ~2,900 at 15k steps absorbs it._
+### 2026-11-25 (Wed) — ✈️ TRIP DAY 2 (Chicago) — Panda Express dinner — EATEN
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| **Bigger Plate**: white rice + Grilled Teriyaki Chicken + String Bean Chicken Breast + Super Greens (official) | ~955 | ~58 | ~30 | ~143 | ~1,445 |
+
+**WEDNESDAY FINAL: ~3,010 kcal · ~139.7 P ✓ HIT (over-top by ~20) · Na ~2,900 · fat ~70 g**
+_The Wok Smart answer to his question: beans/greens are NOT for protein — 6 g is a bonus. They exist for VOLUME + FIBER + MICRONUTRIENTS (they make the plate a meal for 90 kcal). The upgrade: Black Pepper Sirloin Steak ($ premium, 19 g P per 180 kcal) is the protein KING on Panda's menu — swap it for the String Bean entree and the plate hits 65 P at 925 kcal. Steamed rice is optional on a cut: double greens instead of rice saves 290 kcal._
+
+_SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
+
+**💵 SOUTU BUDGET LUNCHBOARD (near Cane's, price per gram of protein):**
+| Spot | Order | $ | kcal | P | $/g P |
+|---|---|---|---|---|---|
+| **Subway** (1315 S Univ) | Footlong Rotisserie-Style Chicken, loaded veg, light sauce | ~$10 | ~620 | ~46 | **$0.22** 🏆 |
+| **Shish Palace** (S Univ) | Lamb/chicken pita wrap (before 4 PM deal) | ~$5 | ~400 | ~22 | **$0.23** 🏆 cheapest |
+| **BTB Burrito** (1140 S Univ) | Loaded burrito or bowl | ~$9 | ~750 | ~32 | $0.28 |
+| **Halal Bros 2 Go** (810 S State) | Chicken Over Rice bowl | ~$13 | ~700 | ~40 | $0.33 |
+| **Pita Way** (S Univ) | Wrap | ~$10 | ~650 | ~30 | $0.33 |
+| **Cane's** (you're there) | 3-finger combo, no toast, coleslaw sub | ~$10.79 | ~560 | ~38 | $0.28 |
+| Sadako bento (1321 S Univ) | Grilled chicken teriyaki bento | ~$15 | ~650 | ~45 | $0.33 |
+
+_Budget king: **Shish Palace wrap before 4 PM — $5 for 22 g protein.** Macro king: Subway footlong (46 P). Volume king: Halal Bros rice bowl (huge portions). Cane's smart-order (no toast + coleslaw sub) keeps it honest at $10.79._
+
 
 
 _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
