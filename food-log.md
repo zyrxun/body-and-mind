@@ -1350,6 +1350,21 @@ _FRIDAY OPENER (64.3 P — the pre-committed 40+ blown past): five-layer build �
 | Blue Bottle winter espresso latte | ~150 | ~7 | ~6 | ~12 | ~80 |
 | **Lunch total** | **~1,710** | **~50.5** | ~85 | ~192 | **~2,430** |
 
+_SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
+
+**💵 SOUTU BUDGET LUNCHBOARD (near Cane's, price per gram of protein):**
+| Spot | Order | $ | kcal | P | $/g P |
+|---|---|---|---|---|---|
+| **Subway** (1315 S Univ) | Footlong Rotisserie-Style Chicken, loaded veg, light sauce | ~$10 | ~620 | ~46 | **$0.22** 🏆 |
+| **Shish Palace** (S Univ) | Lamb/chicken pita wrap (before 4 PM deal) | ~$5 | ~400 | ~22 | **$0.23** 🏆 cheapest |
+| **BTB Burrito** (1140 S Univ) | Loaded burrito or bowl | ~$9 | ~750 | ~32 | $0.28 |
+| **Halal Bros 2 Go** (810 S State) | Chicken Over Rice bowl | ~$13 | ~700 | ~40 | $0.33 |
+| **Pita Way** (S Univ) | Wrap | ~$10 | ~650 | ~30 | $0.33 |
+| **Cane's** (you're there) | 3-finger combo, no toast, coleslaw sub | ~$10.79 | ~560 | ~38 | $0.28 |
+| Sadako bento (1321 S Univ) | Grilled chicken teriyaki bento | ~$15 | ~650 | ~45 | $0.33 |
+
+_Budget king: **Shish Palace wrap before 4 PM — $5 for 22 g protein.** Macro king: Subway footlong (46 P). Volume king: Halal Bros rice bowl (huge portions). Cane's smart-order (no toast + coleslaw sub) keeps it honest at $10.79._
+
 _Panda Express Wok Smart Bigger Plate (rice + Grilled Teriyaki Chicken + String Bean Chicken + Super Greens, Michigan Union) = the dinner: ~935 kcal / ~60 g P / Na ~2,390. TUESDAY REVISED FINAL: ~2,645 kcal / ~110.5 P / Na ~4,820 — travel feast day, walked off between meals, trip TDEE ~2,900 at 15k steps absorbs it._
 
 
