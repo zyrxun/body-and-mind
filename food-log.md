@@ -1347,7 +1347,7 @@ _RUNNING: ~1,004 kcal / ~73.9 P / Na ~395. Broth batch: GONE to zero (finale com
 _OPENER CHECK: 26 P from the savory part — under the 40+ pre-commitment, but the HALF SLAB addition brings breakfast to 43.9 P total ✓ (the slab's egg + oats deliver the missing protein; its 63 g carbs also bank the Friday carb-load early). FRI sugar now ~6 g (slab) — headroom intact. Broth-rice inventory surprise: more portions existed than the finale accounted; Friday's rice covered by leftovers. Slab = baked this morning, half eaten, half reserved (fridge it — tomorrow's breakfast candidate alongside Saturday's restocked kitchen)._
 
 _FRIDAY OPENER (64.3 P — the pre-committed 40+ blown past): five-layer build — eggs + yogurt-oat base + banana + collagen. This is the day's biggest morning protein since the Wed 68.5 era. ☀️ D3+K2 with this meal (yogurt fat + egg fat carry it) · creatine 5 g in water. Friday = REST + carb-load: lunch ~50 P, dinner pre-committed 60+ (mix 400 + eggs territory). GROCERY NIGHT: sardines (omega-3 finally), bread if the 3 slices won't stretch, low-sodium marinara, and anything from the haul audit._
-### 2026-11-24 (Tue) — ✈️ TRIP DAY 1 (Chicago) — Lunch — EATEN (Portillo's Canal & Taylor — official numbers from portillos.com PDF)
+### 2026-11-30 (Mon) — 🏠 back home (Ann Arbor) — Lunch — EATEN (Portillo's Canal & Taylor — official numbers from portillos.com PDF)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Big Beef Sandwich, DIPPED — HALF eaten (he saved the other half; full sandwich = 1,040 kcal, half = 520) | ~520 | ~25 | ~25 | ~44 | ~1,030 |
@@ -1360,13 +1360,13 @@ _FRIDAY OPENER (64.3 P — the pre-committed 40+ blown past): five-layer build �
 
 _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
 
-### 2026-11-24 (Tue) — ✈️ TRIP DAY 1 (Chicago) — Dinner — EATEN (Panda Express, Michigan Union)
+### 2026-11-30 (Mon) — 🏠 back home (Ann Arbor) — Dinner — EATEN (Panda Express, Michigan Union + dining hall to end it off)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Bigger Plate: HALF rice + HALF chow mein + Broccoli Beef + Orange Chicken + Grilled Teriyaki Chicken (all official) | ~1,430 | ~84.5 | ~59 | ~168 | ~2,430 |
 | **Dinner total** | **~1,430** | **~84.5** | ~59 | ~168 | **~2,430** |
 
-**TUESDAY FINAL (with morning yogurt): ~3,285 kcal · ~153.3 P ✓ HIT (over-top ~34) · Na ~3,261 · sugar ~77 g ✗ · fat ~110 g**
+**MONDAY NOV 30 FINAL: ~3,285 kcal · ~153.3 P ✓ HIT (over-top ~34) · Na ~3,261 · sugar ~77 g ✗ · fat ~110 g**
 _Portillo's lunch + Panda dinner = the double-legend day. Protein 153 ✓ over-top, calories +685 over TDEE (absorbed by the Portillo's-to-Union walk), the costs: sugar ~77 g (cake shake half + orange glaze), Na ~3,261. Trip mode: logged, walked, no guilt. Wednesday resets with the stocked kitchen._
 
 _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter espresso latte): saves ~273 kcal and ~57 g sugar vs the full-shake version. SANDWICH ACCOUNTING FIX (11-25): the Big Beef was HALVED at the restaurant — Tuesday lunch logged at 520 kcal (half sandwich), the other half eaten Wednesday breakfast (logged there as 520). Full sandwich = 1,040 kcal, conserved across both days, no double-count. Day 1 revised: ~1,710 kcal / ~50.5 P / Na ~2,430 / sugar ~57 g._
@@ -1384,7 +1384,7 @@ _SHAKE CORRECTION (he drank less than half, then swapped to a Blue Bottle winter
 
 _Budget king: **Shish Palace wrap before 4 PM — $5 for 22 g protein.** Macro king: Subway footlong (46 P). Volume king: Halal Bros rice bowl (huge portions). Cane's smart-order (no toast + coleslaw sub) keeps it honest at $10.79._
 
-### 2026-11-25 (Wed) — ✈️ TRIP DAY 2 (Chicago) — Panda Express dinner — EATEN
+### 2026-11-30 (Mon) — 🏠 back home (Ann Arbor) — Dinner — EATEN (Panda Express Michigan Union + dining hall to end it off)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | **Bigger Plate**: white rice + Grilled Teriyaki Chicken + String Bean Chicken Breast + Super Greens (official) | ~955 | ~58 | ~30 | ~143 | ~1,445 |
@@ -1415,7 +1415,6 @@ _PORTILLO'S, day 1 of the trip — the Chicago classic, all official numbers fro
 
 _Trip day 1, travel-light breakfast (ate by hunger — the feast's tail is officially gone). Trip-mode ledger: log what's worth logging, walk daily, one protein anchor per meal when available. Creatine travels. Mg nightly if packed._
 
-### 2026-11-25 (Wed) — ✈️ TRIP DAY 2 (Chicago) — Breakfast — EATEN (~est: leftover Portillo's half + Wormhole Coffee)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Big Beef Sandwich leftover half (the dipped beef + bread) | ~520 | ~25 | ~25 | ~44 | ~1,030 |
@@ -1457,7 +1456,7 @@ _Beef 1 lb split across two meals + pasta-parmesan-eggs dinner = clean, simple, 
 
 _Home from Chicago. The lightest breakfast of the trip is the right one after a 2,475-kcal Saturday — hunger is honest when yesterday ran big. Protein ~8.6 is thin: lunch anchors today (mix/chicken/sardines from the restocked kitchen)._
 
-### 2026-11-28 (Sat) — ✈️ TRIP DAY 5 (Chicago, last night) — Brunch + KPOT dinner — EATEN
+### 2026-11-28 (Sat) — KPOT night — Brunch + KPOT dinner — EATEN (date approximate ±1)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Brunch: 1 slice bread + 5 eggs | ~450 | ~37 | ~25 | ~20 | ~400 |
