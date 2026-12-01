@@ -11,6 +11,14 @@ relationship**, not any single day's number. Log daily, judge weekly, don't reac
 **Recomp-phase targets:** ~2,550 kcal · 150–165 g protein · potassium ~4,700–5,500 mg ·
 sodium ≤~1,300 mg (K:Na target **4:1**)
 
+**🎯 STRICT DATE SYSTEM (mandatory, added 12-01 after a week of day-drift):** Every session
+MUST run `date '+%A %Y-%m-%d %H:%M'` FIRST, before any logging. The output is the ONLY truth
+for what "today", "yesterday", and "tomorrow" mean. When Richard says "today", "yesterday",
+"last night" — map his words against the `date` output, never against memory. Every new entry
+header must use the date from `date`, verbatim. If a report doesn't match the logged date,
+ASK — don't silently reassign. The trip week (11-24 → 11-29) drifted a full day because
+entries were filed from memory; this rule exists so it can't happen again.
+
 **Daily habit to confirm:** ☕ 1 cup black coffee — if a day's log doesn't include it, I'll
 remind you.
 
