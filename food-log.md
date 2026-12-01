@@ -1470,6 +1470,10 @@ _Beef 1 lb split across two meals + pasta-parmesan-eggs dinner = clean, simple, 
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 120 g + blueberries, 60 g | ~87 | ~8.6 | ~0.2 | ~12 | ~48 |
+| Potato wedges, +120 g cooked (second batch) | ~112 | ~3 | ~1 | ~24 | ~1 |
+| 3 eggs, scrambled | ~210 | ~19 | ~15 | ~1 | ~210 |
+| Fish oil: 3 Kirkland 1000 mg softgels with meals (~750-900 mg EPA+DHA) | ~30 | 0 | ~3 | 0 | 0 |
+| **Running total** | **~1,362** | **~105.3** | ~53.2 | ~61 | **~620** |
 
 _Home from Chicago. The lightest breakfast of the trip is the right one after a 2,475-kcal Saturday — hunger is honest when yesterday ran big. Protein ~8.6 is thin: lunch anchors today (mix/chicken/sardines from the restocked kitchen)._
 
