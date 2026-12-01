@@ -1351,9 +1351,9 @@ _FRIDAY OPENER (64.3 P — the pre-committed 40+ blown past): five-layer build �
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 4 eggs, scramble | ~280 | ~25.3 | ~20 | ~2 | ~280 |
-| Potato wedges, 300 g (air-fryer 200 °C/18-22 min) | ~280 | ~7 | ~9 | ~53 | ~30 |
+| Potato wedges, 189 g COOKED (weighed post-air-fryer — 300 g raw yields ~190 cooked) | ~176 | ~4.7 | ~0.9 | ~38 | ~30 |
 | Collagen sour shot (fiber + ACV + lemon + collagen 2 sc) | ~150 | ~18 | 0 | ~15 | ~15 |
-| **Lunch card** | **~710** | **~50.3** | ~29 | ~70 | **~325** |
+| **Lunch ACTUAL** | **~606** | **~48** | ~20.9 | ~55 | **~325** |
 
 _Chicken + beef arriving tonight = dinner anchors on fresh protein (300 g cooked = ~60 P). Day projection: ~1,400-1,500 kcal / ~123-135 P — soft finish for the travel-recovery pair, windows resume Wed with the restocked rotation._
 
