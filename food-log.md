@@ -1363,7 +1363,11 @@ _Chicken + beef arriving tonight = dinner anchors on fresh protein (300 g cooked
 | 2 eggs | ~140 | ~12.6 | ~10 | ~1 | ~210 |
 | Pasta, 170 g cooked | ~267 | ~10 | ~1.7 | ~53 | ~5 |
 | Marinated TERIYAKI SHRIMP, 1 serving (half pouch, 4 oz/113 g — LABEL PHOTO on file: 130 kcal / 11 g P / Na 880 / 8 g added sugars; ingredients shrimp, soy sauce, sugar, canola) | ~130 | ~11 | ~3.5 | ~12 | ~880 |
-| **Dinner total** | **~537** | **~33.6** | ~15.2 | ~66 | **~1,095** |
+| Act II popcorn, 1 bag popped (~350 kcal / 7 P / Na 700 / 0 sugar / 100% whole grain) | ~350 | ~7 | ~12 | ~29 | ~700 |
+| **Dinner total** | **~917** | **~50.6** | ~27.2 | ~95 | **~1,795** |
+
+**TUESDAY FINAL: ~2,022 kcal / ~77.3 P ✗ (93 under window) / Na ~1,860 / fat ~47 g / carbs ~152 g**
+_Popcorn = the correct late-night snack on a cut: whole grain, zero sugar, volume eating, 3 g fiber per serving. Day closes lean (~2,022 — 580 under TDEE), dinner light. Travel-recovery week: Mon 128 / Tue 77 — the two softest days of the reset, by design. Windows resume Wed. LABEL STORED: teriyaki shrimp pouch, half = 130/11 P/Na 880/8 g added sugars; if the WHOLE pouch was eaten, double those (+130/+11/+880). Shrimp ingredients clean (shrimp, soy sauce, sugar, canola)._
 
 _TUESDAY FINAL: ~1,672 kcal / ~70.3 P ✗ (100 under window) / Na ~1,160 / fat ~35 g under floor_
 _Label stored: Artisan-marinated teriyaki shrimp, half pouch (4 oz/113 g) = 130 kcal / 11 g P / Na 880 / 8 g added sugars. If he ate the WHOLE pouch, double it (+130/+11/+880). Brand/shrimp = clean ingredients (shrimp, water, sugar, canola, soy sauce — no junk beyond the standard marinade sugar). The Na 880 is the pouch's own marinade — no extra salt needed on the pasta._
