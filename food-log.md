@@ -1514,6 +1514,15 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-02 (Wed) — 🔴 REST (grind resumed) — Breakfast — EATEN (3 eggs + sourdough slice)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
+| Sourdough slice, 1 (~40 g) | ~120 | ~4 | ~1 | ~22 | ~180 |
+| **Breakfast total** | **~330** | **~23** | ~16 | ~23 | **~390** |
+
+_WEDNESDAY — windows resume day. Opener 23 P, light but the day builds from here. Chicken bake tonight: thighs 200 °C 35–40 min / breast 20–25 min, 74 °C internal, single layer, rest 5._
+
 ### 2026-11-26 (Thu) — ✈️ TRIP DAY 3 (Chicago) — THANKSGIVING DAY — Full Day — EATEN (Argyle Thanksgiving feast brunch + Philz + Tank Noodle dinner + mango shaved ice)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
