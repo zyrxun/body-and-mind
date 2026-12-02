@@ -1357,6 +1357,17 @@ _FRIDAY OPENER (64.3 P — the pre-committed 40+ blown past): five-layer build �
 
 _Chicken + beef arriving tonight = dinner anchors on fresh protein (300 g cooked = ~60 P). Day projection: ~1,400-1,500 kcal / ~123-135 P — soft finish for the travel-recovery pair, windows resume Wed with the restocked rotation._
 
+### 2026-12-01 (Tue) — 🔴 REST (first full day back) — Dinner — EATEN (2 eggs + pasta 170 g + teriyaki shrimp w/ LABEL PHOTO)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 2 eggs | ~140 | ~12.6 | ~10 | ~1 | ~210 |
+| Pasta, 170 g cooked | ~267 | ~10 | ~1.7 | ~53 | ~5 |
+| Marinated TERIYAKI SHRIMP, 1 serving (half pouch, 4 oz/113 g — LABEL PHOTO on file: 130 kcal / 11 g P / Na 880 / 8 g added sugars; ingredients shrimp, soy sauce, sugar, canola) | ~130 | ~11 | ~3.5 | ~12 | ~880 |
+| **Dinner total** | **~537** | **~33.6** | ~15.2 | ~66 | **~1,095** |
+
+_TUESDAY FINAL: ~1,672 kcal / ~70.3 P ✗ (100 under window) / Na ~1,160 / fat ~35 g under floor_
+_Label stored: Artisan-marinated teriyaki shrimp, half pouch (4 oz/113 g) = 130 kcal / 11 g P / Na 880 / 8 g added sugars. If he ate the WHOLE pouch, double it (+130/+11/+880). Brand/shrimp = clean ingredients (shrimp, water, sugar, canola, soy sauce — no junk beyond the standard marinade sugar). The Na 880 is the pouch's own marinade — no extra salt needed on the pasta._
+
 ### 2026-12-01 (Tue) — 🔴 REST (first full day back, appetite reboot) — Breakfast — EATEN (light: yogurt 100 g + blueberries 60 g)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
