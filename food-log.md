@@ -1523,6 +1523,15 @@ _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burge
 
 _WEDNESDAY — windows resume day. Opener 23 P, light but the day builds from here. Chicken bake tonight: thighs 200 °C 35–40 min / breast 20–25 min, 74 °C internal, single layer, rest 5._
 
+### 2026-12-02 (Wed) — 🔴 REST (grind resumed) — Lunch — EATEN (fresh breast debut + wedges, weighed cooked)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast, 236 g COOKED (marinated, baked — weighed post-cook) | ~389 | ~73.2 | ~4 | 0 | ~313 |
+| Potato wedges, 203 g COOKED (weighed post-air-fryer) | ~189 | ~5.1 | ~0.6 | ~41 | ~20 |
+| **Lunch actual** | **~578** | **~78.2** | ~4.6 | ~41 | **~333** |
+
+_WEDNESDAY RUNNING: ~908 kcal / ~101.2 P / Na ~723. Dinner needs ~69–84 P to close the window — one standard chicken meal or breast ~230 g + a side lands it._
+
 ### 2026-11-26 (Thu) — ✈️ TRIP DAY 3 (Chicago) — THANKSGIVING DAY — Full Day — EATEN (Argyle Thanksgiving feast brunch + Philz + Tank Noodle dinner + mango shaved ice)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
