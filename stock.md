@@ -1,14 +1,14 @@
 # FRIDGE/PANTRY RUNNING TALLY — updated as reports come in
 # RULE: crons + assistant check this BEFORE carding. "suggest me to eat the same thing 3 times in a day" = banned (his 11-11 ask).
 # Legend: ✅ stocked · ⚠️ unverified/low · ❌ out · 🚫 embargo (rebuy planned)
-# LAST FULL UPDATE: 12-02 07:30 (breakfast cron: chicken BREAST discovered 12-01 eve + marinaded overnight · 18-pack eggs DONE · sour-shot kit CONFIRMED live · fish-oil protocol = 3/day split)
+# LAST FULL UPDATE: 12-02 11:00 (lunch cron: breast bag CONSUMED at 10:57 early lunch — 236 g cooked, whole bag · eggs RESOLVED: 3 were left, now truly 0 · sour-shot kit CONFIRMED live · fish-oil protocol = 3/day split)
 
 ## PROTEIN
 - ❌ COOKED GROUND-BEEF BATCH — GONE: the 1 lb 80/20 was cooked and finished across Sun 11-29 (2 meals: beef+2 eggs+udon / beef+pasta 177 g+parm 36 g+3 eggs). Do not card beef until a raw pack is confirmed thawed/bought
 - ⚠️ RAW BEEF (freezer) — 1 lb earmarked 11-22, never confirmed in the freezer; Costco +3 lb chubs were ON the list but NOT in the 11-28 confirmed haul (only fish oil/chicken/kumara/eggs checked off). Burger night needs his word first
 - ✅ CHICKEN — family pack of thighs bought 11-28 (confirmed), frozen since. The planned Mon 11-30 tray-bake DIDN'T happen (he ate out; he said 12-01 "I only have eggs and potatoes") — thighs still frozen/unverified use. Skin-on is fine, he skins them
-- ✅ CHICKEN BREAST — bought 12-01 eve ("I got chicken breast now"), marinaded overnight (freeze=marinates). Breast marinade card issued 12-01: dark soy 10 / oyster 4 / sugar 6.7 / lemon 18 / water 22 / garlic 14 g per 1 lb raw; bake 200 °C 20–25 min (frozen solid: 35–40), pull 74 °C. ~300 g raw bag → ~264 kcal / ~50 P cooked; marinade Na ~520/bag, ~4.4 g added sugar/bag. 12-02 breakfast card = whole bag + garlic-parm rice bowl; extras on same tray → fridge for lunch
-- ❌ Eggs — 18-pack DONE (Tue 12-01 consumed the last ~9: 4 lunch scramble + 3 extra 2 PM + 2 dinner; Mon's carded 4 may not have been eaten → 0-4 possible, treat as out). Eggs = grocery item today; no-egg builds until restocked
+- ❌ CHICKEN BREAST — CONSUMED 12-02 11:00: whole bag eaten at early lunch (236 g cooked weighed = 389 kcal / 73.2 P; the stock's "~264 kcal / ~50 P per bag" estimate was wrong — weighed log wins). Breast marinade recipe stays on file for next pack
+- ❌ Eggs — RESOLVED 12-02: 3 were left and got eaten at breakfast (3 eggs + sourdough, logged 08:42). Now truly 0 — no-egg builds until the grocery restock lands in the log
 - ⚠️ Greek yogurt — pre-trip tub was running down; new tub NOT in the confirmed 11-28 haul. Unverified — do not card as a protein pillar until he confirms
 - ✅ Plain pasta — exists (177 g cooked served Sun 11-29 dinner). Parmesan — ✅ NEW: 36 g used Sun 11-29 (Na 580 for 36 g — flavor-per-gram king, dose it), jar remainder unknown
 - ⚠️ Pork bits — unknown since the 11-12 omelette (~15 g used then)
