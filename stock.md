@@ -1,19 +1,21 @@
 # FRIDGE/PANTRY RUNNING TALLY — updated as reports come in
 # RULE: crons + assistant check this BEFORE carding. "suggest me to eat the same thing 3 times in a day" = banned (his 11-11 ask).
 # Legend: ✅ stocked · ⚠️ unverified/low · ❌ out · 🚫 embargo (rebuy planned)
-# LAST FULL UPDATE: 11-30 11:05 (post-trip; trip Nov 24–28 done, home 11-29, restocked from the 11-22 pre-trip shop — only 4 of 15 items confirmed in the 11-28 haul update)
+# LAST FULL UPDATE: 12-02 07:30 (breakfast cron: chicken BREAST discovered 12-01 eve + marinaded overnight · 18-pack eggs DONE · sour-shot kit CONFIRMED live · fish-oil protocol = 3/day split)
 
 ## PROTEIN
 - ❌ COOKED GROUND-BEEF BATCH — GONE: the 1 lb 80/20 was cooked and finished across Sun 11-29 (2 meals: beef+2 eggs+udon / beef+pasta 177 g+parm 36 g+3 eggs). Do not card beef until a raw pack is confirmed thawed/bought
 - ⚠️ RAW BEEF (freezer) — 1 lb earmarked 11-22, never confirmed in the freezer; Costco +3 lb chubs were ON the list but NOT in the 11-28 confirmed haul (only fish oil/chicken/kumara/eggs checked off). Burger night needs his word first
-- ✅ CHICKEN — family pack of thighs bought 11-28 (confirmed), frozen since. Mon 11-30 lunch+dinner = first use (~800 g raw bone-in → ~430 g cooked, tray-bake once, split). Skin-on is fine, he skins them
-- ✅ Eggs — 18-pack bought 11-28: Sun used 5, Mon 11-30 bfst card 4 → ~9 left as of 11-30 midday
+- ✅ CHICKEN — family pack of thighs bought 11-28 (confirmed), frozen since. The planned Mon 11-30 tray-bake DIDN'T happen (he ate out; he said 12-01 "I only have eggs and potatoes") — thighs still frozen/unverified use. Skin-on is fine, he skins them
+- ✅ CHICKEN BREAST — bought 12-01 eve ("I got chicken breast now"), marinaded overnight (freeze=marinates). Breast marinade card issued 12-01: dark soy 10 / oyster 4 / sugar 6.7 / lemon 18 / water 22 / garlic 14 g per 1 lb raw; bake 200 °C 20–25 min (frozen solid: 35–40), pull 74 °C. ~300 g raw bag → ~264 kcal / ~50 P cooked; marinade Na ~520/bag, ~4.4 g added sugar/bag. 12-02 breakfast card = whole bag + garlic-parm rice bowl; extras on same tray → fridge for lunch
+- ❌ Eggs — 18-pack DONE (Tue 12-01 consumed the last ~9: 4 lunch scramble + 3 extra 2 PM + 2 dinner; Mon's carded 4 may not have been eaten → 0-4 possible, treat as out). Eggs = grocery item today; no-egg builds until restocked
 - ⚠️ Greek yogurt — pre-trip tub was running down; new tub NOT in the confirmed 11-28 haul. Unverified — do not card as a protein pillar until he confirms
 - ✅ Plain pasta — exists (177 g cooked served Sun 11-29 dinner). Parmesan — ✅ NEW: 36 g used Sun 11-29 (Na 580 for 36 g — flavor-per-gram king, dose it), jar remainder unknown
 - ⚠️ Pork bits — unknown since the 11-12 omelette (~15 g used then)
-- ✅ Collagen (Meijer beef peptides) — 2 scoops/day; delivery = THE SOUR SHOT (fiber powder FIRST + 2 tbsp ACV + lemon, ice, fast sips; rinse, no brushing 30 min). Fiber/ACV/lemons unconfirmed post-trip — card the shot only after he confirms the kit
+- ✅ Collagen (Meijer beef peptides) — 2 scoops/day; delivery = THE SOUR SHOT (fiber powder FIRST + 2 tbsp ACV + lemon, ice, fast sips; rinse, no brushing 30 min). Kit CONFIRMED 12-01: he made + drank the shot at Tue lunch — fiber/ACV/lemons stocked post-trip, shot is live again
 - ✅ Whey protein — EMERGENCY LEVER ONLY (rule 11-11). ~1 scoop = 24 P / 120 kcal. Never in routine cards
 - ❌ Sardines — NOT bought (11-28 haul bought Kirkland fish oil 400-ct instead; omega-3 covered at the supplement layer). Canned salmon / mackerel still alternates; card fish only after he buys it
+- ✅ Teriyaki shrimp pouch (label on file) — HALF POUCH (~1 serving, 4 oz/113 g) left after Tue 12-01 dinner: 130 kcal / 11 P / Na 880 / 8 g added sugar per serving. Lunch/dinner candidate 12-02 — Na-heavy, keep the rest of that meal salt-lean
 
 ## CARBS
 - ✅ Rice — dry rice in pantry. ~100 g cooked = ~130 kcal / 2.7 P / 29 C
@@ -35,10 +37,10 @@
 
 ## SUPPLEMENTS
 - ✅ Creatine 5 g/day — in water
-- ✅ Fish oil (Kirkland 1000 mg, 400-ct, bought 11-28) — daily omega-3 guarantee, no-fish weeks stay green
+- ✅ Fish oil (Kirkland 1000 mg, 400-ct, bought 11-28) — daily omega-3 guarantee, no-fish weeks stay green. PROTOCOL SET 12-01: 3 softgels/day, 1 per meal (~750–900 mg EPA+DHA; 400-ct ≈ 4.4 months)
 - ✅ D3+K2 gummies — in stock; daily reminder = HABIT reminder. Take with the fattiest meal
 - ✅ Mg glycinate — in stock; nightly 30–60 min pre-bed. Verdict due ~mid-Dec (4–6 wk nightly trial, started 11-17)
-- ⚠️ Fiber powder / ACV — unconfirmed post-trip (sour-shot kit)
+- ✅ Fiber powder / ACV — CONFIRMED 12-01 (sour-shot kit made + drunk at Tue lunch; lemons also in)
 
 ## DRINKS
 - ⚠️ Milk 2% — PHASE-OUT LIVE: finish gallon then never rebuy. Jug status UNKNOWN — verify next report
