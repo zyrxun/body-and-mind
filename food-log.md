@@ -1532,6 +1532,21 @@ _WEDNESDAY — windows resume day. Opener 23 P, light but the day builds from he
 
 _WEDNESDAY RUNNING: ~908 kcal / ~101.2 P / Na ~723. Dinner needs ~69–84 P to close the window — one standard chicken meal or breast ~230 g + a side lands it._
 
+### 2026-12-02 (Wed) — 🔴 REST (grind resumed) — Dinner — EATEN at Mosher-Jordan dining hall (all items from official MDining nutrition signs, photo-verified)
+| Item | Amount | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|---|
+| Blackened Catfish (World Palate Maize), 3 oz piece ×3 | 9 oz | ~414 | ~39 | ~27 | ~3 | ~1,542 |
+| Lime Tarragon Chicken (Halal station), 1 piece (3.5 oz) | 3.5 oz | ~296 | ~16 | ~26 | ~1 | ~573 |
+| Basmati Rice, ½ cup (scoop may have run closer to 1 cup → +193/+4 P) | ~½-1 cup | ~193 | ~4 | ~2 | ~43 | ~356 |
+| Sautéed Green Beans, 3 oz | 3 oz | ~40 | ~2 | 0 | ~6 | ~42 |
+| Fresh Whipped Potatoes, ~¾ cup scoop | ~1.5 × ½ cup | ~248 | ~3 | ~6 | ~36 | ~98 |
+| Steamed Broccoli, ~¾ cup | ~1.5 × ½ cup | ~55 | ~4.5 | 0 | ~10.5 | ~54 |
+| **Raspberry Cream Pie (Mbakery), 1 slice — 19 g sugar** | official | ~257 | ~4 | ~12 | ~35 | ~310 |
+| **Dinner total** | | **~1,503** | **~72.5** | ~73 | ~134.5 | **~2,975** |
+
+**WEDNESDAY FINAL: ~2,411 kcal / ~173.7 P ✓ WINDOW HIT / Na ~3,698 (dining-hall day, weekly framing) / carbs ~198 g 🟡 / added sugar ~19 g ✓ / fat ~94 g (over band, catfish+chicken skin)**
+_First FULL window day since the trip — hit at a dining hall, with dessert, no supplements needed: catfish ×3 + lime tarragon chicken carried the protein (55 P from two entrées). THE FISH PATTERN BROKE: first real fish dinner of the ledger era (catfish = lean, low omega-3, but the station-to-plate habit is the win). Pie fit with room to spare. Na is the day's cost — blackened seasoning 514 mg/piece + marinades; count it in the weekly average, not as a daily panic._
+
 ### 2026-11-26 (Thu) — ✈️ TRIP DAY 3 (Chicago) — THANKSGIVING DAY — Full Day — EATEN (Argyle Thanksgiving feast brunch + Philz + Tank Noodle dinner + mango shaved ice)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
