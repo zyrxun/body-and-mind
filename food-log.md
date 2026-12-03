@@ -1521,7 +1521,14 @@ _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burge
 | Sourdough slice, 1 (~40 g) | ~120 | ~4 | ~1 | ~22 | ~180 |
 | **Breakfast card** | **~400** | **~29.2** | ~21 | ~24 | **~460** |
 
-_THURSDAY — opener back in the 25–40 P band per the goals audit (Wed's 23 P was acceptable but 29 P is the shape). Shrimp pouch retired ("no more shrimp"). Alt if appetite light: yogurt 200 + blueberries 60 + 2 eggs = 294/32.9 P._
+### 2026-12-03 (Thu) — Breakfast — EATEN (246 g chicken breast cooked + 3 eggs — breast-for-breakfast, the biggest opener of the ledger era)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast, 246 g COOKED (last night's bake, weighed) | ~406 | ~76.3 | ~4 | 0 | ~326 |
+| 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
+| **Breakfast actual** | **~616** | **~95.3** | ~19 | ~1 | **~536** |
+
+_THURSDAY — 95.3 P before 9 AM, the largest breakfast protein ever logged. The 25–40 P band was for appetite-recovery openers; this is a legit protein-forward breakfast eating last night's bake. Day needs only 75–90 P more across lunch+dinner — the window is nearly pre-secured. (Carded alternative below kept for the record: 4 eggs + sourdough 400/29.2 P.)_
 
 ### 2026-12-02 (Wed) — 🔴 REST (grind resumed) — Breakfast — EATEN (3 eggs + sourdough slice)
 | Item | kcal | Protein | F | C | Na (mg) |
