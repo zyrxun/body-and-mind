@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-03 (Thu) — 🟡 TRAIN (Thu Upper) — Lunch — CARD (garlic dark-soy thigh rice bowl)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken thighs, ~350 g raw bone-in skinned → ~180 g COOKED (assumed — weigh post-cook) | ~333 | ~45 | ~16 | 0 | ~65 |
+| Rice, 85 g dry → ~195 g cooked | ~254 | ~5.3 | ~1 | ~57 | ~7 |
+| Olive oil 1 tsp + garlic | ~53 | ~0.6 | ~4.5 | ~3 | ~4 |
+| Dark-soy + oyster marinade share (no added salt) | ~15 | ~0.5 | 0 | ~3 | ~160 |
+| **Lunch card total** | **~655** | **~51.4** | ~21.5 | ~62.5 | **~236** |
+
+_Card sent 11:03. Breakfast already ran 95.3 P (246 g breast + 3 eggs) → window nearly pre-secured; this is a steady ~51 P lunch, not a catch-up card. Na-lean by design (Wed closed ~3,698 at the dining hall): garlic > salt, soy/oyster via the locked marinade only. Projected day-close ~185–190 P with a ~40 P dinner — dinner can run carb-heavy/protein-light (train-day carbs still owed: breakfast carried 1 C). Optional sour shot +70/+18 P. Thighs frozen since 11-28 — card includes the cold-water quick-thaw. Fish oil cap #2 reminder attached (3/day = 1 per meal)._
+
 ### 2026-12-03 (Thu) — Breakfast — CARD (4 eggs + sourdough)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
