@@ -1521,7 +1521,7 @@ _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burge
 | Sourdough slice, 1 (~40 g) + honey ~5 g | ~135 | ~4 | ~1 | ~26 | ~180 |
 | **Lunch actual** | **~275** | **~16.6** | ~11 | ~27 | **~320** |
 
-_THURSDAY RUNNING: ~891 kcal / ~111.9 P / Na ~856. Dinner = first pasta-mix container (350 g ≈ 54 P) + Parmesan ≈ 66 P → day lands ~1,780 kcal / ~178 P ✓ (mix 400 g + parm → ~196, still green). **EVENING ADD-ON: Act II popcorn, 1 bag popped (~350 kcal / 7 P / Na 700 / 0 sugar) with dinner — hunger-honest. THURSDAY FINAL: ~2,041 kcal / ~184.9 P ✓ WINDOW (at the top edge, textbook) / Na ~1,556 / added sugar ~4 g (honey).**_
+_THURSDAY RUNNING: ~891 kcal / ~111.9 P / Na ~856. Dinner = first pasta-mix container (350 g ≈ 54 P) + Parmesan ≈ 66 P → day lands ~1,780 kcal / ~178 P ✓ (mix 400 g + parm → ~196, still green). **EVENING ADD-ON: Act II Butter Lovers popcorn, 1 bag popped — OFFICIAL LABEL (2.5 servings × 140 kcal / Na 310 per 2-tbsp unpopped serving) = ~350 kcal / ~7 P / Na ~775 / 0 sugar / ~11 cups volume. THURSDAY FINAL: ~2,041 kcal / ~184.9 P ✓ WINDOW (at the top edge, textbook) / Na ~2,210 / added sugar ~4 g (honey).**_
 
 
 ### 2026-12-03 (Thu) — Breakfast — EATEN (246 g chicken breast cooked + 3 eggs — breast-for-breakfast, the biggest opener of the ledger era)
