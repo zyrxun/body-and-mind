@@ -1514,6 +1514,15 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-04 (Fri) — 🟡 TRAIN — Brunch — EATEN (mix container 400 g + 2 eggs — no sourdough)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Pasta-beef mix, 400 g (container #2, from yesterday's 3-lb batch) | ~705 | ~61.6 | ~14 | ~76 | ~400 |
+| 2 eggs, scrambled | ~140 | ~12.6 | ~10 | ~1 | ~140 |
+| **Brunch actual** | **~845** | **~74.2** | ~24 | ~77 | **~540** |
+
+_FRIDAY — 🟡 train day (Thu was the rest). Brunch 74.2 P + ~77 g carbs = glycogen for the session. Dinner plan: the patties debut — 2 patties + buns ≈ 102 P → day ~176 P ✓ GREEN. Creatine post-gym, fish oil cap #2._
+
 ### 2026-12-03 (Thu) — Lunch — EATEN (2 eggs + sourdough + honey — light by design, beef batch not ready)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
