@@ -1521,7 +1521,17 @@ _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burge
 | 2 eggs, scrambled | ~140 | ~12.6 | ~10 | ~1 | ~140 |
 | **Brunch actual** | **~845** | **~74.2** | ~24 | ~77 | **~540** |
 
-_FRIDAY — 🟡 train day (Thu was the rest). Brunch 74.2 P + ~77 g carbs = glycogen for the session. Dinner plan: the patties debut — 2 patties + buns ≈ 102 P → day ~176 P ✓ GREEN. Creatine post-gym, fish oil cap #2._
+### 2026-12-04 (Fri) — 🟡 TRAIN — Dinner — EATEN at Markley dining hall (no Panda — plans changed; ~est ±15%, MDining publishes no per-item macros for these stations)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Vindaloo, portion (~1 cup, rice incl.) | ~300 | ~18 | ~12 | ~25 | ~700 |
+| Chicken tenders, 3 | ~390 | ~24 | ~21 | ~12 | ~690 |
+| Curly fries, 60 g ("a tiny bit" — honest) | ~180 | ~2.5 | ~9 | ~22 | ~300 |
+| Clam chowder, bowl (~1.5 cup) | ~380 | ~10 | ~18 | ~32 | ~1,500 |
+| **Dinner actual** | **~1,250** | **~54.5** | ~60 | ~91 | **~3,190** |
+
+**FRIDAY FINAL: ~2,095 kcal / ~128.7 P ✗ MISS (41-56 short) / Na ~3,730 / carbs ~168 g 🟡**
+_Dinner pivoted from Panda to Markley (vindaloo + 3 tenders + fries + chowder). Chowder = the Na bomb (cream base ~1,500/bowl) and the protein diluter — soups fill the stomach without filling the window. 128.7 vs 170-185: the tender count (3 vs planned 2 in the old build) and no Panda = honest miss, not a collapse. Train day still ran a deficit (~800 under TDEE). Close if still hungry: 3 eggs + yogurt = +39 P → 168, near-miss. Trip-week pattern returning Saturday would be the real signal to watch._
 
 ### 2026-12-03 (Thu) — Lunch — EATEN (2 eggs + sourdough + honey — light by design, beef batch not ready)
 | Item | kcal | Protein | F | C | Na (mg) |
