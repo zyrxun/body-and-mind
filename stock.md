@@ -2,6 +2,7 @@
 # RULE: crons + assistant check this BEFORE carding. "suggest me to eat the same thing 3 times in a day" = banned (his 11-11 ask).
 # Legend: ✅ stocked · ⚠️ unverified/low · ❌ out · 🚫 embargo (rebuy planned)
 # LAST FULL UPDATE: 12-02 11:00 (lunch cron: breast bag CONSUMED at 10:57 early lunch — 236 g cooked, whole bag · eggs RESOLVED: 3 were left, now truly 0 · sour-shot kit CONFIRMED live · fish-oil protocol = 3/day split)
+# PARTIAL SYNC 12-04 11:10 (lunch cron): breast rebaked 12-02 night · eggs back, count unknown · 3-lb beef batch + patties live (see PROTEIN section)
 
 ## PROTEIN
 - ❌ COOKED GROUND-BEEF BATCH — GONE: the 1 lb 80/20 was cooked and finished across Sun 11-29 (2 meals: beef+2 eggs+udon / beef+pasta 177 g+parm 36 g+3 eggs). Do not card beef until a raw pack is confirmed thawed/bought
