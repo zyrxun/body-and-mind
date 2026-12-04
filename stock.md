@@ -7,8 +7,10 @@
 - ❌ COOKED GROUND-BEEF BATCH — GONE: the 1 lb 80/20 was cooked and finished across Sun 11-29 (2 meals: beef+2 eggs+udon / beef+pasta 177 g+parm 36 g+3 eggs). Do not card beef until a raw pack is confirmed thawed/bought
 - ⚠️ RAW BEEF (freezer) — 1 lb earmarked 11-22, never confirmed in the freezer; Costco +3 lb chubs were ON the list but NOT in the 11-28 confirmed haul (only fish oil/chicken/kumara/eggs checked off). Burger night needs his word first
 - ✅ CHICKEN — family pack of thighs bought 11-28 (confirmed), frozen since. The planned Mon 11-30 tray-bake DIDN'T happen (he ate out; he said 12-01 "I only have eggs and potatoes") — thighs still frozen/unverified use. Skin-on is fine, he skins them
-- ❌ CHICKEN BREAST — CONSUMED 12-02 11:00: whole bag eaten at early lunch (236 g cooked weighed = 389 kcal / 73.2 P; the stock's "~264 kcal / ~50 P per bag" estimate was wrong — weighed log wins). Breast marinade recipe stays on file for next pack
-- ❌ Eggs — RESOLVED 12-02: 3 were left and got eaten at breakfast (3 eggs + sourdough, logged 08:42). Now truly 0 — no-egg builds until the grocery restock lands in the log
+- ⚠️ CHICKEN BREAST — 12-02 update superseded: a NEW pack got baked the night of 12-02; 246 g cooked eaten at Thu 12-03 breakfast (76.3 P). Remainder of pack unknown — do not assume leftovers exist
+- ⚠️ Eggs — status FLIPPED BACK: eggs existed 12-03 (5 used: 3 bfst + 2 lunch) + 2 on 12-04 brunch, so a restock happened ~12-03 that never got logged. Count UNKNOWN — present but uncounted; verify count next report
+- ✅ BEEF — 3-lb batch cooked 12-03 evening — SUPERSEDES the two ❌ beef lines above: pasta-beef mix containers #1 (350 g, eaten Thu 12-03 dinner) + #2 (400 g, eaten Fri 12-04 brunch). Raw from same 3 lb earmarked as PATTIES: 1 patty slotted Fri 12-04 dinner (+ 1 bun), patty #2 → Sat. Remaining raw/cooked beef beyond that unknown
+- ✅ Parmesan — used 12-03 (Thu dinner, on mix); jar remainder unknown
 - ⚠️ Greek yogurt — pre-trip tub was running down; new tub NOT in the confirmed 11-28 haul. Unverified — do not card as a protein pillar until he confirms
 - ✅ Plain pasta — exists (177 g cooked served Sun 11-29 dinner). Parmesan — ✅ NEW: 36 g used Sun 11-29 (Na 580 for 36 g — flavor-per-gram king, dose it), jar remainder unknown
 - ⚠️ Pork bits — unknown since the 11-12 omelette (~15 g used then)
