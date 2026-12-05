@@ -1514,7 +1514,15 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
-### 2026-12-04 (Fri) — 🟡 TRAIN — Brunch — EATEN (mix container 400 g + 2 eggs — no sourdough)
+### 2026-12-05 (Sat) — 🟢 LEG DAY — Breakfast/Brunch — CARD (mix container + 2 eggs; Red Bull 8.4 oz full sugar already drunk — workout fuel, his call)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Red Bull 8.4 oz, full sugar (110/27 g added sugar/80 mg caffeine — the leg-day ignition, drunk before this card) | ~110 | 0 | 0 | ~27 | ~105 |
+| Pasta-beef mix, 350 g (container #3) | ~617 | ~53.8 | ~13 | ~67 | ~400 |
+| 2 eggs, scrambled | ~140 | ~12.6 | ~10 | ~1 | ~140 |
+| **Brunch card** | **~867** | **~66.4** | ~23 | **~95** | **~645** |
+
+_SATURDAY — 🟢 LEG DAY. Sugar-cap ruling: Red Bull's 27 g locks the day's added sugar (cap 30) — no honey/jam/dessert moves today, that's the cost of the can. The mix container is the ideal leg-fuel: pasta carbs = slow-release glycogen for squats. Creatine with the pre-workout shake, fish oil cap #1 with this meal. Alt if he wants to save the mix: yogurt 200 + oats 45 + 3 eggs + RB = 610/45 P._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Pasta-beef mix, 400 g (container #2, from yesterday's 3-lb batch) | ~705 | ~61.6 | ~14 | ~76 | ~400 |
