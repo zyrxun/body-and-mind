@@ -1535,6 +1535,7 @@ _SENT 11:04 → thread. Post-workout carb window: day C ~180 + dinner ~75 → ~2
 | **Brunch card** | **~867** | **~66.4** | ~23 | **~95** | **~645** |
 
 _SATURDAY — 🟢 LEG DAY. Sugar-cap ruling: Red Bull's 27 g locks the day's added sugar (cap 30) — no honey/jam/dessert moves today, that's the cost of the can. The mix container is the ideal leg-fuel: pasta carbs = slow-release glycogen for squats. Creatine with the pre-workout shake, fish oil cap #1 with this meal. Alt if he wants to save the mix: yogurt 200 + oats 45 + 3 eggs + RB = 610/45 P._
+**ACTUAL (he ate 300 g mix + 2 eggs + the can): mix 300 g = 518 kcal / 45.6 P / C 59 + 2 eggs 140/12.6 + RB 110 = SATURDAY BRUNCH: ~768 kcal / ~58.2 P / F ~14 / C ~87 g / Na ~602 / added sugar 27 g. SATURDAY RUNNING: ~768 kcal / ~58.2 P.**_
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Pasta-beef mix, 400 g (container #2, from yesterday's 3-lb batch) | ~705 | ~61.6 | ~14 | ~76 | ~400 |
