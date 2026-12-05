@@ -1515,6 +1515,18 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Breakfast/Brunch — CARD (mix container + 2 eggs; Red Bull 8.4 oz full sugar already drunk — workout fuel, his call)
+
+### 2026-12-05 (Sat) — 🟢 LEG DAY — Lunch — CARD (post-squat refeed plate: patty #2 + kumara + rice + 3 eggs)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Beef patty, ~115 g raw (patty #2, the Sat slot; 90/10 basis ~est), garlic + black-pepper rub, salt-light | ~202 | ~22.4 | ~11.5 | 0 | ~75 |
+| Kumara wedges, 300 g raw → ~195 g cooked + cinnamon | ~176 | ~3.9 | ~0.4 | ~40 | ~78 |
+| Rice, 150 g cooked | ~195 | ~4.1 | ~0.4 | ~43.5 | ~2 |
+| 3 eggs, fried in the patty drippings | ~210 | ~18.9 | ~15 | ~1 | ~210 |
+| Olive oil, 1 tsp (waiver) | ~40 | 0 | ~4.5 | 0 | 0 |
+| **Lunch card** | **~823** | **~49.3** | ~32 | ~85 | **~365** |
+
+_SENT 11:04 → thread. Post-workout carb window: day C ~180 + dinner ~75 → ~255 on the leg tier. Running day (brunch card as planned + this): ~1,690 kcal / ~115.7 P / F ~54.8 (floor hit) / Na ~1,010. Projected close ~176 P on a 60 P dinner; sour shot on top → ~194. Dinner salt-lean — Thu 2,280 / Fri 3,730, week running hot. EATEN pending his cooked weights (patty + kumara)._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Red Bull 8.4 oz, full sugar (110/27 g added sugar/80 mg caffeine — the leg-day ignition, drunk before this card) | ~110 | 0 | 0 | ~27 | ~105 |
