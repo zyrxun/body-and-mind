@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-06 (Sun) — 🟢 LEG B (optional, 9:30) — Breakfast — CARD (kumara-hash omelette + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 5 eggs, omelette, garlic + black pepper (no salt) | ~350 | ~31.5 | ~25 | ~1.7 | ~350 |
+| Kumara home-fries, 250 g raw → ~160 g cooked + cinnamon | ~225 | ~5 | ~0.6 | ~52 | ~55 |
+| Olive oil, 1 tsp (waiver, shared pan) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Collagen sour shot (2 scoops; fiber powder first + ACV + lemon, ice) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Breakfast card** | **~685** | **~54.5** | ~30 | ~54 | **~515** |
+
+_SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter._
+
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Breakfast/Brunch — CARD (mix container + 2 eggs; Red Bull 8.4 oz full sugar already drunk — workout fuel, his call)
 
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Lunch — CARD (post-squat refeed plate: patty #2 + kumara + rice + 3 eggs)
