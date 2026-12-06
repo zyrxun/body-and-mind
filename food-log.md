@@ -1525,6 +1525,15 @@ _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burge
 
 _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter._
 
+### 2026-12-06 (Sun) — 🔴 REST (Sunday) — Breakfast/Brunch — EATEN OUT (TK Wu with friend + Washtenaw Dairy double scoop shared 50/50 — everything ~est ±15%)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| TK Wu Chinese brunch, "average amount, lots of variety" (family-style — ~est) | ~650 | ~27 | ~28 | ~75 | ~1,200 |
+| Washtenaw Dairy double scoop (strawberry cheesecake + lemon custard), HALF (shared 50/50 with friend — 2 scoops ~530 total) | ~265 | ~5 | ~15 | ~28 | ~90 |
+| **Brunch estimate** | **~915** | **~32** | ~43 | ~103 | **~1,290** |
+
+_SUNDAY — restaurant brunch + ice cream with a friend: the weekend social meal, logged generously-honestly at ~915/32 P. Sugar ~18 g (his ice-cream share) — cap has ~12 g left for the day, so no dessert slots after this. Rest day: walking counts as the workout. Window needs ~140-150 P more from lunch+dinner — the kitchen answer: mix container + eggs at lunch (~60 P), patty or breast + sides at dinner (~80 P) closes it. If the evening runs social instead, the honest floor is ~145-155 and Sunday goes sub-window like Friday — fine twice a week, not three times._
+
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Breakfast/Brunch — CARD (mix container + 2 eggs; Red Bull 8.4 oz full sugar already drunk — workout fuel, his call)
 
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Lunch — CARD (post-squat refeed plate: patty #2 + kumara + rice + 3 eggs)
