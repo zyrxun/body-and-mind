@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-06 (Sun) — 🔴 REST (Sunday) — Afternoon plate (post-brunch slot ~2:30-3 PM) — CARD (thigh bake + kumara wedges)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken thigh, 200 g COOKED target (family-pack bake, garlic + black pepper, no salt) | ~380 | ~52 | ~20 | 0 | ~170 |
+| Kumara wedges, 250 g raw → ~160 g cooked + cinnamon | ~145 | ~3 | ~0.6 | ~33 | ~20 |
+| Olive oil, 1 tsp (waiver) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Garlic + black pepper | ~5 | 0 | 0 | ~1 | ~2 |
+| **Afternoon card** | **~570** | **~55** | ~25 | ~34 | **~192** |
+
+_SENT 11:04 → thread (msg 1579166668779946186). Post-feast sizing: TK Wu brunch landed ~1,895/66 P/Na ~2,710/sugar ~18 g — plate rides the post-feast shrink instead of forcing a window-sized meal, window still closes. RUNNING (brunch + card): ~2,464 kcal / ~121 P / F ~114 / C ~216 / Na ~2,902. Projected close ~181 ✓ (dinner pre-commit ~60 P: thighs round 2 + 2-3 eggs + small rice → day ~256 C on the leg tier, Na ~3,250 in the weekly frame). Sour shot → dinner only if short. Sugar cap: 12 g left, no dessert slots. Na-lean rest of day (no popcorn/soy/broth-carton). Math audited in terminal: brunch 1630+265=1895 / 61+5=66 / 2620+90=2710; plate items sum 569/55.2; projection 66+55+60=181 ∈ [170,185]._
+
 ### 2026-12-06 (Sun) — 🟢 LEG B (optional, 9:30) — Breakfast — CARD (kumara-hash omelette + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
@@ -1523,7 +1534,7 @@ _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burge
 | Collagen sour shot (2 scoops; fiber powder first + ACV + lemon, ice) | ~70 | ~18 | 0 | 0 | ~110 |
 | **Breakfast card** | **~685** | **~54.5** | ~30 | ~54 | **~515** |
 
-_SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter._
+_SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter. SUPERSEDED ~11:00 — card NOT eaten: TK Wu brunch out + Washtenaw Dairy instead (see EATEN OUT section); thigh bake moves to the afternoon card._
 
 ### 2026-12-06 (Sun) — 🔴 REST (Sunday) — Breakfast/Brunch — EATEN OUT (TK Wu with friend + Washtenaw Dairy double scoop shared 50/50 — everything ~est ±15%)
 | Item | kcal | Protein | F | C | Na (mg) |
