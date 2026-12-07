@@ -1545,7 +1545,16 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 
 _CORRECTED with the actual dishes (was "~650 average"): the real meal was 1,630 — family-style Sunday runs big, and that's what "variety" means. THE DUCK IS THE STORY: his quarter-bird carried ~30 g protein — the protein anchor hiding inside a fried-rice meal. Na ~2,710 = the fried-rice/noodle/pancake cost, logged into the weekly frame. Sugar: ice cream share ~18 g; day cap ~12 g remains. Window needs ~104-119 P more today — dinner = patty night + mix/eggs, no restaurant._
 
-_SUNDAY — restaurant brunch + ice cream with a friend: the weekend social meal, logged generously-honestly at ~915/32 P. Sugar ~18 g (his ice-cream share) — cap has ~12 g left for the day, so no dessert slots after this. Rest day: walking counts as the workout. Window needs ~140-150 P more from lunch+dinner — the kitchen answer: mix container + eggs at lunch (~60 P), patty or breast + sides at dinner (~80 P) closes it. If the evening runs social instead, the honest floor is ~145-155 and Sunday goes sub-window like Friday — fine twice a week, not three times._
+### 2026-12-06 (Sun) — 🔴 REST — Dinner — EATEN OUT ×2 (Five Guys + McDonald's — official label values, the biggest day of the ledger era)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Five Guys Little Bacon Burger "All the Way" (bun, bacon, mayo + the full stack) | ~620 | ~38 | ~36 | ~40 | ~1,290 |
+| Five Guys Cajun Fries, REGULAR portion (the bag is enormous) | ~1,340 | ~18 | ~57 | ~182 | ~1,930 |
+| McDonald's chicken strips, 3 pc | ~380 | ~26 | ~20 | ~22 | ~880 |
+| **Dinner actual** | **~2,340** | **~82** | ~113 | ~244 | **~4,100** |
+
+**SUNDAY FINAL: ~4,235 kcal / ~148 P ✗ (22-37 under window) / Na ~6,810 / fat ~200 g / carbs ~426 g**
+_The biggest day ever logged — Sunday social turned into a full eat-out day (TK Wu feast + ice cream + Five Guys + McD). 4,235 kcal = ~1,500-1,800 over TDEE, even for a 15k-step weekend. Protein landed 148 (over dinner's 82 P but the window still missed — dinner was fried-carb-dominant, not protein-dominant). Na 6,810 = 5× the cap, water + Monday's Na-lean reset mandatory. THE FRAME: one feast day doesn't undo a deficit week (Wed 173.7 / Thu 185.4 / Fri 128.7 / Sat ~176-ish / Sun 148) — Monday-Wednesday decide that. Watch: Monday morning weigh-in will read +1-1.5 lb water/glycogen — biological, not fat. No punishment moves; just a normal Monday at the Monday numbers._
 
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Breakfast/Brunch — CARD (mix container + 2 eggs; Red Bull 8.4 oz full sugar already drunk — workout fuel, his call)
 
