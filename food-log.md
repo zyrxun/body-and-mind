@@ -1547,6 +1547,15 @@ _SENT 11:04 → thread (msg 1579166668779946186). Post-feast sizing: TK Wu brunc
 
 _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter. SUPERSEDED ~11:00 — card NOT eaten: TK Wu brunch out + Washtenaw Dairy instead (see EATEN OUT section); thigh bake moves to the afternoon card._
 
+### 2026-12-07 (Mon) — 🟡 UPPER (Mon Upper) — Breakfast — EATEN (yogurt 213 g + blueberries 170 g — the light Monday reset after Sunday's feast)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Greek yogurt, 213 g (weighed) | ~126 | ~21.7 | ~0.8 | ~5 | ~35 |
+| Blueberries, 170 g | ~97 | ~1.2 | ~0.6 | ~24 | 0 |
+| **Breakfast actual** | **~223** | **~22.9** | ~1.4 | ~29 | **~35** |
+
+_MONDAY — Na-lean reset day after Sunday (Na 5,842): breakfast runs 35 mg of Na — exactly the plan. 0 added sugar. 22.9 P opener is light — lunch must carry the load: mix container + eggs (~67 P). Projected: lunch 67 + dinner patty/mix ~60-70 → day ~150-160... needs a bigger lunch+protein push to hit 170 window: plan lunch 400 g mix + 3 eggs (~80 P) + dinner 2 patties or patty+breast (~70 P) → ~175 ✓. Water 3 L+ (sodium flush). Monday weigh-in: expect +1-1.5 lb water from Sunday — ignore, biological._
+
 ### 2026-12-06 (Sun) — 🔴 REST (Sunday) — Breakfast/Brunch — EATEN OUT (TK Wu with friend + Washtenaw Dairy double scoop shared 50/50 — everything ~est ±15%)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
