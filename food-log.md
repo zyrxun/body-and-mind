@@ -1560,12 +1560,12 @@ _CORRECTED with the actual dishes (was "~650 average"): the real meal was 1,630 
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Five Guys Little Bacon Burger "All the Way" (bun, bacon, mayo + the full stack) | ~620 | ~38 | ~36 | ~40 | ~1,290 |
-| Five Guys Cajun Fries, REGULAR portion (the bag is enormous) | ~1,340 | ~18 | ~57 | ~182 | ~1,930 |
+| Five Guys Cajun Fries, REGULAR portion (current published: ~953 — verified against his friend's read + caloriecap restaurant data; the old 1,340 was the outdated listing) | ~953 | ~15 | ~41 | ~131 | ~962 |
 | McDonald's chicken strips, 3 pc | ~380 | ~26 | ~20 | ~22 | ~880 |
-| **Dinner actual** | **~2,340** | **~82** | ~113 | ~244 | **~4,100** |
+| **Dinner actual (corrected)** | **~1,953** | **~79** | ~97 | ~193 | **~3,132** |
 
-**SUNDAY FINAL: ~4,235 kcal / ~148 P ✗ (22-37 under window) / Na ~6,810 / fat ~200 g / carbs ~426 g**
-_The biggest day ever logged — Sunday social turned into a full eat-out day (TK Wu feast + ice cream + Five Guys + McD). 4,235 kcal = ~1,500-1,800 over TDEE, even for a 15k-step weekend. Protein landed 148 (over dinner's 82 P but the window still missed — dinner was fried-carb-dominant, not protein-dominant). Na 6,810 = 5× the cap, water + Monday's Na-lean reset mandatory. THE FRAME: one feast day doesn't undo a deficit week (Wed 173.7 / Thu 185.4 / Fri 128.7 / Sat ~176-ish / Sun 148) — Monday-Wednesday decide that. Watch: Monday morning weigh-in will read +1-1.5 lb water/glycogen — biological, not fat. No punishment moves; just a normal Monday at the Monday numbers._
+**SUNDAY FINAL (corrected): ~3,848 kcal / ~145 P ✗ (25-40 under window) / Na ~5,842 / fat ~184 g / carbs ~385 g**
+_The biggest day of the ledger era — after the fry correction. Dinner = burger + fries + strips all official-listed. Na 5,842 = ~4.5× cap → water + Monday Na-lean reset. THE FRAME: one feast day doesn't undo a deficit week (Wed 173.7 / Thu 185.4 / Fri 128.7 / Sat green-ish / Sun 145) — Monday-Wednesday decide that. Monday weigh-in will read +1-1.5 lb water/glycogen — biological, not fat. No punishment moves._
 
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Breakfast/Brunch — CARD (mix container + 2 eggs; Red Bull 8.4 oz full sugar already drunk — workout fuel, his call)
 
