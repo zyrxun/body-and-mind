@@ -12,7 +12,7 @@
 - ⚠️ Eggs — status FLIPPED BACK: eggs existed 12-03 (5 used: 3 bfst + 2 lunch) + 2 on 12-04 brunch, so a restock happened ~12-03 that never got logged. Count UNKNOWN — present but uncounted; verify count next report
 - ✅ BEEF — 3-lb batch cooked 12-03 evening — SUPERSEDES the two ❌ beef lines above: pasta-beef mix containers #1 (350 g, eaten Thu 12-03 dinner) + #2 (400 g, eaten Fri 12-04 brunch). Raw from same 3 lb earmarked as PATTIES: 1 patty slotted Fri 12-04 dinner (+ 1 bun), patty #2 → Sat. Remaining raw/cooked beef beyond that unknown
 - ✅ Parmesan — used 12-03 (Thu dinner, on mix); jar remainder unknown
-- ⚠️ Greek yogurt — pre-trip tub was running down; new tub NOT in the confirmed 11-28 haul. Unverified — do not card as a protein pillar until he confirms
+- ✅ Greek yogurt — CONFIRMED stocked 12-07 (he ate 213 g weighed at breakfast); tub remainder unknown but real. Protein-pillar legal again
 - ✅ Plain pasta — exists (177 g cooked served Sun 11-29 dinner). Parmesan — ✅ NEW: 36 g used Sun 11-29 (Na 580 for 36 g — flavor-per-gram king, dose it), jar remainder unknown
 - ⚠️ Pork bits — unknown since the 11-12 omelette (~15 g used then)
 - ✅ Collagen (Meijer beef peptides) — 2 scoops/day; delivery = THE SOUR SHOT (fiber powder FIRST + 2 tbsp ACV + lemon, ice, fast sips; rinse, no brushing 30 min). Kit CONFIRMED 12-01: he made + drank the shot at Tue lunch — fiber/ACV/lemons stocked post-trip, shot is live again
@@ -28,7 +28,7 @@
 - ⚠️ Sourdough — 3 slices pre-trip; "bread" was on the unconfirmed list half
 - ⚠️ Brioche buns — count UNKNOWN (unconfirmed rebuy). Burger night needs bun-count + beef confirm first
 - ✅ Oats — stocked. USES: recomp oat cookies, blended in shakes, dry topping ONLY (baked slab FAILED 11-21, stovetop PARKED)
-- ⚠️ Blueberries — remainder unknown post-trip
+- ✅ Blueberries — CONFIRMED stocked 12-07 (170 g eaten at breakfast); remainder unknown but real
 
 ## FATS/FLAVOR
 - ⚠️ Marinara — NEARLY OUT pre-trip; low-sodium jar unconfirmed

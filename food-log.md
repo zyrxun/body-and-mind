@@ -1514,6 +1514,16 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-07 (Mon) — 🔴 REST (post-feast Na reset) — Lunch — CARD (mix 400 g + garlic-pepper eggs)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Pasta-beef mix, 400 g (biggest remaining container; THIS batch basis ~176 kcal / 15.4 P per 100 g cooked) | ~705 | ~61.5 | ~14.8 | ~76.6 | ~457 |
+| 3 eggs, fried in 1 tsp olive oil (waiver) + garlic + black pepper, NO salt | ~250 | ~18.9 | ~19.5 | ~1 | ~210 |
+| Garlic + black pepper on the mix too | ~5 | 0 | 0 | ~1 | ~2 |
+| **Lunch card** | **~960** | **~80.4** | ~34.3 | ~78.6 | **~669** |
+
+_SENT 11:09 → thread (msg 1579530413188055091). EATEN pending. Protein catch-up: breakfast ran only 22.9 P (yogurt + blueberries) — card deliberately over the 450-850 band so the window can close. RUNNING (bfst+lunch): ~1,183 kcal / ~103.3 P / F ~35.7 / C ~107.6 / Na ~704. Projected close ~173 ✓ (dinner pre-commit ~70 P: patties + 2-3 eggs; sour shot +18 lever if dinner shorts → ~181). NO buns today (2 brioche = +800 Na; reset day after Sunday's 5,842), ketchup-light, water 3 L+. Fish oil cap with this meal. Math audited in terminal: items 705+250+5 = 960 / 61.5+18.9 = 80.4 P / Na 457+210+2 = 669; projection 22.9+80.4+70 = 173.3 ∈ [170,185]. Build rotation: breakfast = cold yogurt-fruit bowl vs lunch = hot savory mix-plate + garlic-pepper eggs — different builds ✓, mix 1× today._
+
 ### 2026-12-07 (Mon) — 🔴 REST (post-feast) — Breakfast — CARD (garlic-pepper rice bowl + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
