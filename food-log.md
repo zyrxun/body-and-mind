@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-07 (Mon) — 🔴 REST (post-feast) — Breakfast — CARD (garlic-pepper rice bowl + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Rice, 100 g cooked | 130 | 2.7 | 0.4 | 29 | 2 |
+| 5 eggs, soft-set on the rice, garlic + black pepper (no salt — Na reset) | 350 | 31.5 | 25 | 1.7 | 350 |
+| Olive oil, 1 tsp (waiver) | 40 | 0 | 4.5 | 0 | 0 |
+| Collagen sour shot (fiber powder first + 2 scoops + ACV + lemon, ice) | 70 | 18 | 0 | 0 | 110 |
+| **Breakfast card** | **~595** | **~52.2** | ~29.9 | ~31.7 | **~464** |
+
+_SENT 7:38 → thread (msg 1579477200325836803). EATEN pending. Context: Sunday closed 4,235 kcal / 148 P / Na ~6,810 (biggest day ever) → today = Na-reset + protein catch-up. Floors set: lunch 60 (the thigh bake — Sunday's skipped afternoon plate; thaw NOW if still frozen), dinner pre-commit 60. Projected close ~172 ✓ (52.2+60+60). Math audited in terminal (items sum 595/52.2/464; Na outlook ~1,160 with a home dinner). Creatine in water (milk jug status unverified). Build rotation: omelette retired → rice bowl (Fri/Sat mix+eggs plates already retired after 3 straight mornings)._
+
 ### 2026-12-06 (Sun) — 🔴 REST (Sunday) — Afternoon plate (post-brunch slot ~2:30-3 PM) — CARD (thigh bake + kumara wedges)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
