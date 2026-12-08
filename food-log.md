@@ -1514,6 +1514,18 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-08 (Tue) — 🟡 TRAIN (Push 6:40) — Breakfast — CARD (kumara-hash scramble + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Kumara home-fries, 250 g raw → ~160 g cooked + cinnamon | ~144 | ~3.2 | ~0.6 | ~33 | ~40 |
+| 6 eggs scrambled over the hash, garlic + black pepper, NO salt | ~420 | ~37.8 | ~30 | ~2 | ~420 |
+| Olive oil, 1 tsp (waiver) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Collagen sour shot (fiber powder first + 2 scoops + ACV + lemon, ice) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Breakfast card** | **~731** | **~59.7** | ~35.7 | ~49 | **~570** |
+
+_SENT 7:37 → thread (msg 1579839452585398295). EATEN pending. Context: Monday closed textbook (1,756 kcal / 176.9 P ✓ / Na 997 / sugar 8 g) — no miss, no floors. 6 eggs chosen over 5 so the CONSERVATIVE projection clears 170 (5-egg floor-projection was 168.4). Projected close ~175 ✓ conservative (lunch mix+eggs ≥55 · dinner breast/thigh+eggs pre-commit ≥60; mid ~188). Build rotation: yesterday cold yogurt-fruit bowl → today hot kumara-hash scramble ✓ (rice bowl retired — carded 12-07 uneaten). Math audited in terminal: items 144+420+40+57+70 = 731 / P 3.2+37.8+0.7+18 = 59.7 / Na 40+420+110 = 570; projection 59.7+55+60 = 174.7 ∈ [170,185]. Na outlook ~1,300-1,450 with home dinner → garlic-only seasoning reminder sent, water 3 L. Creatine in water (milk jug unverified). Fish oil cap #1 with this meal. Burgers stay parked for Thu burger night._
+
 ### 2026-12-07 (Mon) — 🔴 REST (post-feast Na reset) — Lunch — CARD (mix 400 g + garlic-pepper eggs)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
