@@ -1580,7 +1580,14 @@ _SENT 11:04 → thread (msg 1579166668779946186). Post-feast sizing: TK Wu brunc
 
 _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter. SUPERSEDED ~11:00 — card NOT eaten: TK Wu brunch out + Washtenaw Dairy instead (see EATEN OUT section); thigh bake moves to the afternoon card._
 
-### 2026-12-08 (Tue) — 🟡 TRAIN (Tue Lower? — per split Tue = Lower B) — Breakfast — EATEN (yogurt 200 g + blueberries 100 g)
+### 2026-12-08 (Tue) — Lunch — EATEN (mix 400 g + 3 eggs — egg stock restored, 24 new)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Pasta-beef mix, 400 g | ~705 | ~61.6 | ~14 | ~76 | ~400 |
+| 3 eggs | ~210 | ~19 | ~15 | ~1 | ~280 |
+| **Lunch actual** | **~915** | **~80.6** | ~29 | ~77 | **~680** |
+
+_TUESDAY RUNNING: ~1,090 kcal / ~101.7 P. Dinner plan: breast ~220 g (~68 P) → day ~170 ✓ GREEN without yogurt (add it for ~185 top-edge close). Creatine + fish oil #2 post-workout._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 200 g | ~118 | ~20.4 | ~0.7 | ~5 | ~33 |
