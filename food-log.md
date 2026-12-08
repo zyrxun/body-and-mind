@@ -1566,6 +1566,18 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 
 _MONDAY — Na-lean reset day after Sunday (Na 5,842): breakfast runs 35 mg of Na — exactly the plan. 0 added sugar. 22.9 P opener is light — lunch must carry the load: mix container + eggs (~67 P). Projected: lunch 67 + dinner patty/mix ~60-70 → day ~150-160... needs a bigger lunch+protein push to hit 170 window: plan lunch 400 g mix + 3 eggs (~80 P) + dinner 2 patties or patty+breast (~70 P) → ~175 ✓. Water 3 L+ (sodium flush). Monday weigh-in: expect +1-1.5 lb water from Sunday — ignore, biological._
 
+### 2026-12-07 (Mon) — Lunch + Dinner — EATEN (lunch: mix 300 g / dinner: 3 eggs + breast 277 g + 2 Hershey pieces)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Lunch: pasta-beef mix, 300 g | ~518 | ~45.6 | ~4 | ~59 | ~357 |
+| Dinner: 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
+| Dinner: chicken breast, 277 g cooked | ~570 | **~85.9** | ~8 | 0 | ~140 |
+| Dinner: 2 Hershey pieces | ~75 | ~1.5 | ~4 | ~8 | ~15 |
+| **Lunch+dinner actual** | **~1,373** | **~152** | ~31 | ~68 | **~722** |
+
+**MONDAY FINAL: ~1,596 kcal / ~174.9 P ✓ WINDOW (dead center) / Na ~757 / added sugar ~8 g**
+_The perfect feast-recovery day: 174.9 P (window center), Na 757 (a tenth of Sunday), 1,596 kcal (deficit ~900), added sugar just the two chocolate pieces (~8 g — tiny treat, well inside cap). THE BREAST: 277 g cooked = ~86 P, the third-largest single protein item ever logged (after the 246 g breakfast and 350 g batch mixes). Tuesday weigh-in tells the truth about Sunday's water — expected back to ~baseline or +0.5. Week now: Sun feast → Mon textbook. Tue-Wed keep boring (mix + breast + eggs), Thu = burger night (4 patties waiting)._
+
 ### 2026-12-06 (Sun) — 🔴 REST (Sunday) — Breakfast/Brunch — EATEN OUT (TK Wu with friend + Washtenaw Dairy double scoop shared 50/50 — everything ~est ±15%)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
