@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-08 (Tue) — 🟡 TRAIN (Push 6:40) — Lunch — CARD (shakshuka-style eggs-in-mix + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Pasta-beef mix, 400 g (finish the container + top from frozen reserve; THIS batch ~176 kcal / 15.4 P per 100 g cooked) | ~704 | ~61.6 | ~14.8 | ~76.6 | ~457 |
+| 3 eggs cracked into the hot mix, lid-on set tops — garlic + black pepper, NO salt | ~210 | ~18.9 | ~15.0 | ~1.0 | ~210 |
+| Olive oil, 1 tsp (waiver, pan) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Collagen sour shot (fiber powder first + 2 scoops + ACV + lemon, ice — breakfast shot re-slotted) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Lunch card** | **~1,024** | **~98.5** | ~34.3 | ~77.6 | **~777** |
+
+_SENT 11:08 → thread (msg 1579892562380980306). EATEN pending. Breakfast actual = yogurt 200 g + blueberries 100 g only (175 kcal / 21.1 P — kumara-scramble card AND sour shot skipped) → lunch carries the window, over the 450-850 band on purpose. Build rotation: yesterday plate + side-eggs → today eggs cooked INTO the mix ✓. RUNNING (bfst+lunch): ~1,199 kcal / ~119.6 P / F ~35.4 / C ~96.6 / Na ~810. Projected close ~180 ✓ conservative (dinner 60 P; band 174.6-184.6 at dinner 55-65) — dinner = normal real meal 55-60 P / 400+ kcal, NO hero (lunch banked 98.5 = three-solid-meals doctrine). Dinner rice/potato → train carbs close ~157-177 ✓. Na outlook ~1,160-1,260 home-lean ✓, garlic-only. Fish oil cap #2 with lunch. Math audited in terminal: items 704+210+40+70 = 1,024 / P 61.6+18.9+18 = 98.5 / Na 457+210+110 = 777; basis sanity vs Monday EATEN 300 g = 518/45.6 (15.2 P/100 g) ✓._
+
 ### 2026-12-08 (Tue) — 🟡 TRAIN (Push 6:40) — Breakfast — CARD (kumara-hash scramble + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
@@ -1569,7 +1580,14 @@ _SENT 11:04 → thread (msg 1579166668779946186). Post-feast sizing: TK Wu brunc
 
 _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter. SUPERSEDED ~11:00 — card NOT eaten: TK Wu brunch out + Washtenaw Dairy instead (see EATEN OUT section); thigh bake moves to the afternoon card._
 
-### 2026-12-07 (Mon) — 🟡 UPPER (Mon Upper) — Breakfast — EATEN (yogurt 213 g + blueberries 170 g — the light Monday reset after Sunday's feast)
+### 2026-12-08 (Tue) — 🟡 TRAIN (Tue Lower? — per split Tue = Lower B) — Breakfast — EATEN (yogurt 200 g + blueberries 100 g)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Greek yogurt, 200 g | ~118 | ~20.4 | ~0.7 | ~5 | ~33 |
+| Blueberries, 100 g | ~57 | ~0.7 | ~0.4 | ~14 | 0 |
+| **Breakfast actual** | **~175** | **~21.1** | ~1.1 | ~19 | **~33** |
+
+_TUESDAY — the yogurt-and-berries opener again (same as Monday's shape, 6% smaller). Na-lean continues (~33 mg), 0 added sugar. Same demand as Monday: lunch must carry the load — mix container 400 g + 3 eggs (~80 P) if following the plan, breast + mix if containers run low. Day-close projection: lunch 80 + dinner breast ~70 + the light opener = ~170 ✓. Tuesday weigh-in = the truth-teller after Sunday's feast: expect ~baseline._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 213 g (weighed) | ~126 | ~21.7 | ~0.8 | ~5 | ~35 |
