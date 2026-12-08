@@ -1573,9 +1573,10 @@ _MONDAY — Na-lean reset day after Sunday (Na 5,842): breakfast runs 35 mg of N
 | Dinner: 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
 | Dinner: chicken breast, 277 g cooked | ~570 | **~85.9** | ~8 | 0 | ~140 |
 | Dinner: 2 Hershey pieces | ~75 | ~1.5 | ~4 | ~8 | ~15 |
-| **Lunch+dinner actual** | **~1,373** | **~152** | ~31 | ~68 | **~722** |
+| Evening: Orion Turtle Chips, 1 serving 28 g (verified: mynetdiary/fooducate label) | ~160 | ~2 | ~10 | ~16 | ~240 |
+| **Lunch+dinner+snack actual** | **~1,533** | **~154** | ~41 | ~84 | **~962** |
 
-**MONDAY FINAL: ~1,596 kcal / ~174.9 P ✓ WINDOW (dead center) / Na ~757 / added sugar ~8 g**
+**MONDAY FINAL (revised): ~1,756 kcal / ~176.9 P ✓ WINDOW (dead center) / Na ~997 / added sugar ~8 g**
 _The perfect feast-recovery day: 174.9 P (window center), Na 757 (a tenth of Sunday), 1,596 kcal (deficit ~900), added sugar just the two chocolate pieces (~8 g — tiny treat, well inside cap). THE BREAST: 277 g cooked = ~86 P, the third-largest single protein item ever logged (after the 246 g breakfast and 350 g batch mixes). Tuesday weigh-in tells the truth about Sunday's water — expected back to ~baseline or +0.5. Week now: Sun feast → Mon textbook. Tue-Wed keep boring (mix + breast + eggs), Thu = burger night (4 patties waiting)._
 
 ### 2026-12-06 (Sun) — 🔴 REST (Sunday) — Breakfast/Brunch — EATEN OUT (TK Wu with friend + Washtenaw Dairy double scoop shared 50/50 — everything ~est ±15%)
