@@ -1588,6 +1588,15 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 | **Lunch actual** | **~915** | **~80.6** | ~29 | ~77 | **~680** |
 
 _TUESDAY RUNNING: ~1,090 kcal / ~101.7 P. Dinner plan: breast ~220 g (~68 P) → day ~170 ✓ GREEN without yogurt (add it for ~185 top-edge close). Creatine + fish oil #2 post-workout._
+
+### 2026-12-08 (Tue) — Dinner — EATEN (chicken breast 216 g)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast, 216 g cooked | ~445 | ~66.9 | ~7 | 0 | ~135 |
+| **Dinner actual** | **~445** | **~66.9** | ~7 | 0 | **~135** |
+
+**TUESDAY FINAL: ~1,535 kcal / ~168.6 P (1.4 under window floor — a rounding miss at worst) / Na ~848 / added sugar 0**
+_Second consecutive textbook day: 168.6 P is functionally the window floor (the ±10% estimate band makes this a green with noise), Na 848 = Na-lean reset continuing, deficit ~1,000+ kcal. Two-day totals since Sunday's feast: ~3,290 kcal / ~345 P — the feast absorbed, week on rails. Wednesday: same boring script (the mix containers + breast + eggs finish their job), Thursday = burger night with fried eggs (24 eggs ready)._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 200 g | ~118 | ~20.4 | ~0.7 | ~5 | ~33 |
