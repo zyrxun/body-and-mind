@@ -1514,6 +1514,18 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-09 (Wed) — 🟡 TRAIN (Pull 6:40) — Breakfast — CARD (garlic potato skillet + 5 soft eggs + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Potatoes, 200 g raw → ~160 g cooked, air-fryer cubes 200 °C 18–22 min, garlic + black pepper, no salt | ~145 | ~4 | ~0.3 | ~33 | ~10 |
+| 5 eggs soft-scrambled over the potatoes, same pan | ~350 | ~31.5 | ~25 | ~1.7 | ~350 |
+| Olive oil, 1 tsp (waiver) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Collagen sour shot (fiber powder first + 2 scoops + ACV + lemon, ice) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Breakfast card** | **~662** | **~54.2** | ~30.4 | ~48.7 | **~470** |
+
+_SENT 7:40 → thread (msg 1580202348012245145). EATEN pending. Context: Tuesday closed textbook again (1,695 kcal / 170.6 P ✓ / Na 1,088 / sugar 0) — third straight in-window day available; no miss, no floors. But the opener pattern shifted: hot cards skipped Mon+Tue both mornings (yogurt+berries openers, 21–23 P) — today is a hot post-Pull skillet with the protein opener doubled (54 vs 21) so lunch no longer needs to carry ~100. Build rotation: yesterday actual cold yogurt-fruit bowl → today hot potato skillet ✓ (rice bowl AND kumara-hash cards both skipped uneaten; white potatoes = confirmed stock). Parm left OUT (jar remainder unverified + Na streak). Projected close: floor 170.8 (mix 400 g alone + light dinner) / mid 177.8 ∈ [170,185]; if lunch stacks 3 eggs AND dinner runs breast-sized it overshoots ~200 — over-top precedent = acceptable, but skip lunch eggs first (eggs 3×/day guard: 5 here → lunch = mix alone). Na outlook ~1,062–1,097 (bfst 470 + mix-400 lunch 457 + dinner 135–170), 1,302 at cap only if Turtle chips return. Garlic-only all day (Mon 997 / Tue 1,088 reset streak). Creatine in water (milk jug unverified). Fish oil cap #1 this meal; D3+K2 here (fattiest). Burgers stay parked for Thu burger night (4 patties). Math audited in terminal: items 145+350+40+57+70 = 662 / P 4+31.5+0.7+18 = 54.2 / Na 10+350+110 = 470 ✓; projection 54.2+61.6+55 = 170.8 floor · 54.2+61.6+62 = 177.8 mid ∈ [170,185]._
+
 ### 2026-12-08 (Tue) — 🟡 TRAIN (Push 6:40) — Lunch — CARD (shakshuka-style eggs-in-mix + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
