@@ -1642,8 +1642,8 @@ _CORRECTED with the actual dishes (was "~650 average"): the real meal was 1,630 
 | McDonald's chicken strips, 3 pc | ~380 | ~26 | ~20 | ~22 | ~880 |
 | **Dinner actual (corrected)** | **~1,953** | **~79** | ~97 | ~193 | **~3,132** |
 
-**SUNDAY FINAL (corrected): ~3,848 kcal / ~145 P ✗ (25-40 under window) / Na ~5,842 / fat ~184 g / carbs ~385 g**
-_The biggest day of the ledger era — after the fry correction. Dinner = burger + fries + strips all official-listed. Na 5,842 = ~4.5× cap → water + Monday Na-lean reset. THE FRAME: one feast day doesn't undo a deficit week (Wed 173.7 / Thu 185.4 / Fri 128.7 / Sat green-ish / Sun 145) — Monday-Wednesday decide that. Monday weigh-in will read +1-1.5 lb water/glycogen — biological, not fat. No punishment moves._
+**SUNDAY FINAL (re-audited, stands): ~3,848 kcal / ~145 P ✗ (25-40 under window) / Na ~5,842 / fat ~184 g / carbs ~385 g**
+_RE-AUDIT (his challenge, verified item-by-item): dinner = burger + fries + strips, all official-listed, solid. TK Wu share is the soft spot — the duck math says a quarter restaurant bird (edible ~250-330 g skin-on) runs 650-1,100 kcal, MORE than my 475 estimate. So 3,848 is plausible-to-SLIGHTLY-UNDERCOUNTED; realistic band 3,850-4,400. I keep the official-ish 3,848 as the logged floor rather than inflate into uncertainty. Na 5,842 = ~4.5× cap → Monday reset executed. THE FRAME: one feast day doesn't undo a deficit week (Wed 173.7 / Thu 185.4 / Fri 128.7 / Sat green-ish / Sun 145) — Mon-Wed decided it, and Mon (174.9 ✓) + Tue (168.6 ✓) closed the chapter._
 
 ### 2026-12-05 (Sat) — 🟢 LEG DAY — Breakfast/Brunch — CARD (mix container + 2 eggs; Red Bull 8.4 oz full sugar already drunk — workout fuel, his call)
 
