@@ -1595,8 +1595,8 @@ _TUESDAY RUNNING: ~1,090 kcal / ~101.7 P. Dinner plan: breast ~220 g (~68 P) →
 | Chicken breast, 216 g cooked | ~445 | ~66.9 | ~7 | 0 | ~135 |
 | **Dinner actual** | **~445** | **~66.9** | ~7 | 0 | **~135** |
 
-**TUESDAY FINAL: ~1,535 kcal / ~168.6 P (1.4 under window floor — a rounding miss at worst) / Na ~848 / added sugar 0**
-_Second consecutive textbook day: 168.6 P is functionally the window floor (the ±10% estimate band makes this a green with noise), Na 848 = Na-lean reset continuing, deficit ~1,000+ kcal. Two-day totals since Sunday's feast: ~3,290 kcal / ~345 P — the feast absorbed, week on rails. Wednesday: same boring script (the mix containers + breast + eggs finish their job), Thursday = burger night with fried eggs (24 eggs ready)._
+**TUESDAY FINAL (revised with chips): ~1,695 kcal / ~170.6 P ✓ WINDOW HIT / Na ~1,088 / added sugar 0**
+_Turtle chips serving (28 g, 160 kcal) added Tuesday evening → day closes 170.6, the window floor crossed for real. Second consecutive textbook day: Na 1,088 (reset complete), deficit ~1,200 kcal. Two-day totals since Sunday's feast: ~3,454 kcal / ~347 P — the feast absorbed, week on rails. Wednesday: same boring script (the mix containers + breast + eggs finish their job), Thursday = burger night with fried eggs (24 eggs ready)._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Greek yogurt, 200 g | ~118 | ~20.4 | ~0.7 | ~5 | ~33 |
