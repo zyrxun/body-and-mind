@@ -1600,6 +1600,15 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 | **Breakfast actual** | **~287** | **~32.3** | ~15.5 | ~4 | **~231** |
 
 _WEDNESDAY — eggs return as the breakfast anchor (the 24-pack era begins). 32.3 P opener, Na-lean, 0 added sugar. Stock check: mix containers retiring today (5-day fridge life done) — last container(s) go into lunch; breast likely finished; Thursday = burger night (4 patties + fried eggs from the 24)._
+
+### 2026-12-09 (Wed) — Lunch — EATEN (chicken breast 307 g + millet/brown-rice noodle cake)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast, 307 g weighed (logged as COOKED — if raw, ~230 g cooked = 474/71.3 P) | ~632 | ~95.2 | ~12 | 0 | ~300 |
+| Millet + brown-rice noodle cake, 1 cake (~100 g dry) | ~350 | ~8 | ~1 | ~70 | ~15 |
+| **Lunch actual** | **~982** | **~103.2** | ~13 | ~70 | **~315** |
+
+_WEDNESDAY RUNNING: ~1,269 kcal / ~135.5 P — the biggest single-item protein day in weeks: a 95 P lunch breast. The noodle cake carries the carbs (~70 g) for the train day. Dinner barely needs to do anything: eggs + yogurt (~35-40 P) closes the window at ~172-175 ✓. THE PHANTOM RULE CHECK: millet/brown-rice noodle cakes are the snack that once faked 25 P/100 g (real ~7-8) — counted at the real ~8 P this time, the lesson holds._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Pasta-beef mix, 400 g | ~705 | ~61.6 | ~14 | ~76 | ~400 |
