@@ -1514,6 +1514,15 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-09 (Wed) — 🟡 TRAIN — Dinner — CARD (mix-container farewell night / eggs+yogurt fallback)
+
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Pasta-beef mix, ~300 g warmed (last container, batch 12-03 — fridge life done today), garlic + black pepper, no added salt, parm dust if jar lives | ~518 | ~45.6 | ~4 | ~59 | ~357 |
+| **Dinner card (plan A)** | **~518** | **~45.6** | ~4 | ~59 | **~357** |
+
+_No lunch card today — lunch was eaten + logged ~10 AM (breast 307 g + noodle cake, 982/103.2 P) before this cron fired. This card = dinner pre-commit with two corrections: (1) the 10:05 dinner plan (3 eggs + yogurt 130 + berries) closes the day at **168.5 — UNDER the 170 floor** (terminal-audited); fix = 4 eggs (174.8 ✓) or yogurt 200 g (175.6 ✓). (2) Mix containers did NOT retire at lunch as planned — if one survives it dies tonight (day 6 of a 4-5-day batch): 250-300 g → day 173.5-181.1 ✓; 400 g → 197.1 (over ceiling, acceptable vs waste). Dessert on mix night = blueberries / 2 Hershey pieces, NOT yogurt (protein ceiling). EATEN pending his report._
+
 ### 2026-12-09 (Wed) — 🟡 TRAIN (Pull 6:40) — Breakfast — CARD (garlic potato skillet + 5 soft eggs + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
