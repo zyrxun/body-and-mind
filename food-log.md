@@ -1617,7 +1617,17 @@ _WEDNESDAY — eggs return as the breakfast anchor (the 24-pack era begins). 32.
 | Millet + brown-rice noodle cake, 1 cake (~100 g dry) | ~350 | ~8 | ~1 | ~70 | ~15 |
 | **Lunch actual** | **~982** | **~103.2** | ~13 | ~70 | **~315** |
 
-_WEDNESDAY RUNNING: ~1,269 kcal / ~135.5 P — the biggest single-item protein day in weeks: a 95 P lunch breast. The noodle cake carries the carbs (~70 g) for the train day. Dinner barely needs to do anything: eggs + yogurt (~35-40 P) closes the window at ~172-175 ✓. THE PHANTOM RULE CHECK: millet/brown-rice noodle cakes are the snack that once faked 25 P/100 g (real ~7-8) — counted at the real ~8 P this time, the lesson holds._
+### 2026-12-09 (Wed) — Dinner — EATEN (burger night arrived early: full lb 90/10 + 2 PF sesame buns + 2 Meijer American + tomato sauce)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Ground beef 90/10, 1 lb raw → cooked, drained (2 half-pounders) | ~700 | ~87.7 | ~35 | 0 | ~180 |
+| 2 Pepperidge Farm sesame buns | ~320 | ~12 | ~5 | ~56 | ~620 |
+| 2 Meijer American Singles (official: 60/3/4.5/Na250 ea) | ~120 | ~6 | ~9 | ~2 | ~500 |
+| Tomato sauce, ~¼ cup on the stacks | ~40 | ~2 | 0 | ~7 | ~320 |
+| **Dinner actual** | **~1,180** | **~107.7** | ~49 | ~65 | **~1,620** |
+
+**WEDNESDAY FINAL: ~2,449 kcal / ~243.2 P ✓✓ (window blown THROUGH the top) / Na ~2,166 / fat ~77 g**
+_Burger night moved up a day — he had the beef, the buns, the cheese, and the appetite, so the week's reward slot ran Wednesday. 243 P = the biggest protein day of the ledger era (old record ~196). Calories 2,449 = right AT train-day TDEE → a maintenance day, zero deficit, zero surplus — legal placement after three straight deficit days. The 90/10's fat + the buns' Na carried the day's totals; no fried extras, no fries — the stacks ran clean. Thursday's plan changes: NO burger night anymore (it happened), the 4 frozen patties stay as the reserve; Thu becomes eggs/breast/yogurt recovery day — light-ish after the 243-pounding. Fri–Sat: normal script. This is the flex the stocked fridge buys: reward night EARLY when the week's already banked three greens._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Pasta-beef mix, 400 g | ~705 | ~61.6 | ~14 | ~76 | ~400 |
