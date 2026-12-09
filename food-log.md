@@ -1592,7 +1592,14 @@ _SENT 11:04 → thread (msg 1579166668779946186). Post-feast sizing: TK Wu brunc
 
 _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter. SUPERSEDED ~11:00 — card NOT eaten: TK Wu brunch out + Washtenaw Dairy instead (see EATEN OUT section); thigh bake moves to the afternoon card._
 
-### 2026-12-08 (Tue) — Lunch — EATEN (mix 400 g + 3 eggs — egg stock restored, 24 new)
+### 2026-12-09 (Wed) — 🟡 TRAIN — Breakfast — EATEN (3 eggs + Greek yogurt 130 g)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
+| Greek yogurt, 130 g | ~77 | ~13.3 | ~0.5 | ~3 | ~21 |
+| **Breakfast actual** | **~287** | **~32.3** | ~15.5 | ~4 | **~231** |
+
+_WEDNESDAY — eggs return as the breakfast anchor (the 24-pack era begins). 32.3 P opener, Na-lean, 0 added sugar. Stock check: mix containers retiring today (5-day fridge life done) — last container(s) go into lunch; breast likely finished; Thursday = burger night (4 patties + fried eggs from the 24)._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Pasta-beef mix, 400 g | ~705 | ~61.6 | ~14 | ~76 | ~400 |
