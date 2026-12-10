@@ -1514,6 +1514,19 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-10 (Thu) — 🟡 TRAIN (Upper 6:40) — Breakfast — CARD (garlic-parm omelette + cinnamon kumara + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 5 eggs, folded omelette, garlic + black pepper, NO salt | ~350 | ~31.5 | ~25 | ~1.7 | ~350 |
+| Kumara, 250 g raw → ~160 g cooked + cinnamon | ~144 | ~3.2 | ~0.6 | ~33 | ~40 |
+| Parm dust ~10 g IF the jar lives (36 g = Na 580 basis) | ~39 | ~3.4 | ~2.6 | 0 | ~160 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Olive oil, 1 tsp (waiver, pan) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Collagen sour shot (fiber powder first + 2 scoops + ACV + lemon, ice) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Breakfast card** | **~700** | **~56.8** | ~33.3 | ~48.7 | **~660** |
+
+_SENT 7:38 → thread (msg 1580564384286122065). EATEN pending. Context: Wednesday closed 2,636 kcal / 247 P ✓✓ (window blown THROUGH the top, biggest protein day ever) / Na 2,578 — burger night arrived early, so today = light recovery train day, NO burger night; 4 patties stay reserve. Na-lean all day (garlic-only; saved popcorn half = the one salt spend → day ~1,650 on the weekly frame). Build rotation: yesterday actual = 3 eggs + cold yogurt bowl → today hot folded omelette + kumara side ✓ (hot skillets carded Mon/Tue/Wed were all partially skipped — rushed fallback line included: 5 boiled eggs + yogurt + berries, same macros). Parm back IN as optional dust (Wed card noted jar unverified — kept conditional). EGG GUARD: 5 here → lunch must NOT stack more eggs (thaw patty + 2–3 thighs, or yogurt 200 + 2 eggs with dinner carrying 70+). Breast gone (307 g finished Wed lunch); thighs family-pack still unverified-thawed. Projected close: floor 161.8 / mid 174.8 ∈ [170,185] → catch-up framing sent (lunch 50+, dinner pre-commit 60+). Math audited in terminal: items 350+144+39+57+40+70 = 700 / P 31.5+3.2+3.4+0.7+18 = 56.8 / F 33.3 / C 48.7 / Na 350+40+160+110 = 660 ✓; no-parm variant 661 / 53.4 / Na 500; Na outlook 660+250+300+412(popcorn) = 1,622–1,672._
+
 ### 2026-12-09 (Wed) — 🟡 TRAIN — Dinner — CARD (mix-container farewell night / eggs+yogurt fallback)
 
 | Item | kcal | Protein | F | C | Na (mg) |
