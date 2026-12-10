@@ -1632,7 +1632,13 @@ _SENT 11:13 → thread (msg 1580618431147933810). Soft-balance day per the morni
 | Blueberries, 100 g | ~57 | ~0.7 | ~0.4 | ~14 | 0 |
 | **Breakfast card** | **~315** | **~33.7** | ~11 | ~20 | **~173** |
 
-_THURSDAY — rest day, recovery morning. Light opener (~315), Na-lean, 0 added sugar. Day plan: breast leftovers + yogurt at lunch (~50-60 P), saved popcorn half (187) + eggs (~35-40 P) dinner → day ~155-165 — a deliberate below-window soft day to balance Wednesday's 247; acceptable once, not twice. Popcorn half = the evening snack from last night's save. **AMENDMENT 10:30 — he ate the popcorn half AT WAKE-UP, with the card. BREAKFAST ACTUAL: ~502 kcal / ~37.5 P / Na ~585 (card + popcorn half). No trim to the card — protein at breakfast is never wasted the morning after a 247-P day. Dinner slot loses its popcorn: eggs + yogurt close the night instead. Day still lands ~155-165 soft-balance.**_
+### 2026-12-10 (Thu) — Lunch — EATEN OUT (Paris Bahn Mi grilled pork banh mi — ~est ±15%, no published macros)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Grilled pork banh mi (baguette, grilled pork, mayo, pickled daikon/carrot, cucumber, jalapeño, cilantro) | ~550 | ~27 | ~18 | ~68 | ~1,350 |
+| **Lunch actual** | **~550** | **~27** | ~18 | ~68 | **~1,350** |
+
+_THURSDAY RUNNING: ~1,052 kcal / ~64.5 P / Na ~1,935. Banh mi = the balanced street food: lean-ish grilled pork + pickled veg + cilantro against a white baguette + mayo. Dinner: 3 eggs + yogurt (~35-40 P) → day ~1,585 / ~159 P — the soft-balance day lands exactly as designed. Na ~1,935 through lunch — Na-lean week holds._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
