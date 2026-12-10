@@ -1614,7 +1614,15 @@ _SENT 11:04 → thread (msg 1579166668779946186). Post-feast sizing: TK Wu brunc
 
 _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter. SUPERSEDED ~11:00 — card NOT eaten: TK Wu brunch out + Washtenaw Dairy instead (see EATEN OUT section); thigh bake moves to the afternoon card._
 
-### 2026-12-09 (Wed) — 🟡 TRAIN — Breakfast — EATEN (3 eggs + Greek yogurt 130 g)
+### 2026-12-10 (Thu) — 🔴 REST — Breakfast — CARD (2 eggs + yogurt 200 g + blueberries 100 g — recovery morning after the 247-P Wednesday)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 2 eggs | ~140 | ~12.6 | ~10 | ~1 | ~140 |
+| Greek yogurt, 200 g | ~118 | ~20.4 | ~0.7 | ~5 | ~33 |
+| Blueberries, 100 g | ~57 | ~0.7 | ~0.4 | ~14 | 0 |
+| **Breakfast card** | **~315** | **~33.7** | ~11 | ~20 | **~173** |
+
+_THURSDAY — rest day, recovery morning. Light opener (~315), Na-lean, 0 added sugar. Day plan: breast leftovers + yogurt at lunch (~50-60 P), saved popcorn half (187) + eggs (~35-40 P) dinner → day ~155-165 — a deliberate below-window soft day to balance Wednesday's 247; acceptable once, not twice. Popcorn half = the evening snack from last night's save._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
