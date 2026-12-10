@@ -2,6 +2,7 @@
 # RULE: crons + assistant check this BEFORE carding. "suggest me to eat the same thing 3 times in a day" = banned (his 11-11 ask).
 # Legend: ✅ stocked · ⚠️ unverified/low · ❌ out · 🚫 embargo (rebuy planned)
 # LAST FULL UPDATE: 12-02 11:00 (lunch cron: breast bag CONSUMED at 10:57 early lunch — 236 g cooked, whole bag · eggs RESOLVED: 3 were left, now truly 0 · sour-shot kit CONFIRMED live · fish-oil protocol = 3/day split)
+# PARTIAL SYNC 12-10 11:10 (lunch cron): breast pack GONE (Wed 307 g finished it) · pasta-beef mix containers DEAD (12-03 batch, day 7 — toss, never card) · 4 reserve patties alive (Wed final note) · thigh family-pack STILL unverified-thawed (12-01 "only eggs and potatoes" never resolved — Thu lunch card carries 2-patty fallback) · yogurt tub alive (200 g Thu bfst, 130 Wed; remainder unknown) · eggs ~15 left (morning bot estimate; dozen on next run) · Act II popcorn: BOTH halves eaten (Wed post-burgers + Thu at wake) → bag done · Thu lunch carded = thigh tray-bake plate + sour shot
 # PARTIAL SYNC 12-04 11:10 (lunch cron): breast rebaked 12-02 night · eggs back, count unknown · 3-lb beef batch + patties live (see PROTEIN section)
 
 ## PROTEIN
@@ -26,7 +27,7 @@
 - ✅ Potatoes/fries — he HAS potatoes (his 11-29 "my potatoes" air-fryer ask; wedges 200 °C 18–22 min, or micro-head-start + 10–12 min)
 - ✅ Plain pasta — see PROTEIN line (one cooked dish with parm = his "pasta" definition lives with mix batches; plain + parm is the new Sun pattern)
 - ⚠️ Sourdough — 3 slices pre-trip; "bread" was on the unconfirmed list half
-- ⚠️ Brioche buns — count UNKNOWN (unconfirmed rebuy). Burger night needs bun-count + beef confirm first
+- ⚠️ Brioche buns — he implied owning ≥1 on 12-10 morning ("pair the eggs with a brioche bun"); count unknown, whether one was EATEN at Thu breakfast unconfirmed (~160 kcal / 5 P / Na ~310 each). Patty-burger nights still need bun-count + beef confirm first
 - ✅ Oats — stocked. USES: recomp oat cookies, blended in shakes, dry topping ONLY (baked slab FAILED 11-21, stovetop PARKED)
 - ✅ Blueberries — CONFIRMED stocked 12-07 (170 g eaten at breakfast); remainder unknown but real
 

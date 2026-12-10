@@ -1614,6 +1614,16 @@ _SENT 11:04 → thread (msg 1579166668779946186). Post-feast sizing: TK Wu brunc
 
 _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close ~164.5 → CATCH-UP DAY (<170): lunch floor 50 (thigh bake — thaw now, 200 °C 35–40 min), dinner pre-commit 60+ (thigh + 2-3 eggs) → ~170. Na-lean day by design (Thu 2,280 / Fri 3,730 / Sat ~1,010 through lunch, Sat dinner unlogged). Added sugar 0. Build rotation: mix+eggs retired after 3 straight mornings (Fri 400 g, Sat 300 g, both +2 eggs). Fat floor watch: 30 g at breakfast → thighs cooked in remaining oil/butter. SUPERSEDED ~11:00 — card NOT eaten: TK Wu brunch out + Washtenaw Dairy instead (see EATEN OUT section); thigh bake moves to the afternoon card._
 
+### 2026-12-10 (Thu) — 🔴 REST (soft-balance) — Lunch — CARD (thigh tray-bake + cinnamon kumara + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken thigh tray-bake, 250 g cooked (whole thawed pack on ONE tray, 200 °C 35–40 min, garlic + black pepper + lemon, NO salt, skin off; today's 250 g off the tray, rest → Fri/Sat containers. Freezer empty? → 2 reserve patties, ~180 g cooked = ~658/66 P variant) | ~475 | ~65 | ~25 | 0 | ~212 |
+| Kumara wedges, 250 g raw → ~160 g cooked + cinnamon | ~145 | ~3.2 | ~0.6 | ~33 | ~40 |
+| Olive oil, 1 tsp (waiver) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Collagen sour shot (fiber powder first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Lunch card** | **~729** | **~86.2** | ~30.1 | ~33 | **~362** |
+
+_SENT 11:12 → thread. Soft-balance day per the morning plan (Wed's 247 P balances through the top — one under-window day, not two); lunch over-delivers 86 P so the day actually LANDS where the morning claimed. AUDIT FIX: the morning's "~150–160" closed only if the sour shot + a REAL dinner were counted — this card includes the shot and pre-shapes dinner (3 eggs + yogurt 130 + rice 100 g = ~417/35 P) to kill the light-dinner→midnight-noodle loop. RUNNING (bfst actual 502/37.5 P/Na 585 incl. popcorn half + lunch): ~1,231 kcal / ~123.7 P / F ~47 / C ~77 / Na ~948. PROJECTED CLOSE: ~1,648 kcal / ~158.7 P (soft by design; 5-day P avg ~180 ✓) / F ~63 ✓ floor / C ~110 = rest tier ✓ / Na ~1,180 ✓. If the brioche bun happened at breakfast: +160/+5 P/+310 Na → day ~1,808 / ~163.7 P / Na ~1,490 (weekly frame; rest of day salt-free). Build rotation: cold yogurt-bowl breakfast vs hot tray-bake plate ✓; chicken 1×/day ✓ (eggs only 2 bfst + 3 dinner). Fish oil cap #2 with the meal; parm parked (Na-lean). Thigh family-pack still unverified-thawed (12-01 "only eggs and potatoes" contradiction unresolved) — patty fallback line carried on the card. EATEN pending his report — ask the cooked thigh weight after._
 ### 2026-12-10 (Thu) — 🔴 REST — Breakfast — CARD (2 eggs + yogurt 200 g + blueberries 100 g — recovery morning after the 247-P Wednesday)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
