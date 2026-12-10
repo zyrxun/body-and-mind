@@ -1626,8 +1626,8 @@ _WEDNESDAY — eggs return as the breakfast anchor (the 24-pack era begins). 32.
 | Tomato sauce, ~¼ cup on the stacks | ~40 | ~2 | 0 | ~7 | ~320 |
 | **Dinner actual** | **~1,180** | **~107.7** | ~49 | ~65 | **~1,620** |
 
-**WEDNESDAY FINAL: ~2,449 kcal / ~243.2 P ✓✓ (window blown THROUGH the top) / Na ~2,166 / fat ~77 g**
-_Burger night moved up a day — he had the beef, the buns, the cheese, and the appetite, so the week's reward slot ran Wednesday. 243 P = the biggest protein day of the ledger era (old record ~196). Calories 2,449 = right AT train-day TDEE → a maintenance day, zero deficit, zero surplus — legal placement after three straight deficit days. The 90/10's fat + the buns' Na carried the day's totals; no fried extras, no fries — the stacks ran clean. Thursday's plan changes: NO burger night anymore (it happened), the 4 frozen patties stay as the reserve; Thu becomes eggs/breast/yogurt recovery day — light-ish after the 243-pounding. Fri–Sat: normal script. This is the flex the stocked fridge buys: reward night EARLY when the week's already banked three greens._
+**WEDNESDAY FINAL (revised + popcorn half): ~2,636 kcal / ~247.0 P ✓✓ (window blown THROUGH the top) / Na ~2,578 / fat ~77 g**
+_Half the Act II bag (~187 kcal / 3.8 P / Na 412) added post-burgers; the other half saved for Thursday — the 50/50 split move that worked at Washtenaw Dairy. Calories 2,636 = slightly OVER train-day TDEE (~2,600 at 15k steps): a true maintenance-to-tiny-surplus day, fully legal after three deficit days. 247 P = the biggest protein day of the ledger era. Thursday's plan: NO burger night (it happened Wed); the saved popcorn half + eggs/breast/yogurt — a light recovery day balances the ledger by Friday. The 4 frozen patties remain the reserve._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Pasta-beef mix, 400 g | ~705 | ~61.6 | ~14 | ~76 | ~400 |
