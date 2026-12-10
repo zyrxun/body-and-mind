@@ -1622,7 +1622,7 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 | Blueberries, 100 g | ~57 | ~0.7 | ~0.4 | ~14 | 0 |
 | **Breakfast card** | **~315** | **~33.7** | ~11 | ~20 | **~173** |
 
-_THURSDAY — rest day, recovery morning. Light opener (~315), Na-lean, 0 added sugar. Day plan: breast leftovers + yogurt at lunch (~50-60 P), saved popcorn half (187) + eggs (~35-40 P) dinner → day ~155-165 — a deliberate below-window soft day to balance Wednesday's 247; acceptable once, not twice. Popcorn half = the evening snack from last night's save._
+_THURSDAY — rest day, recovery morning. Light opener (~315), Na-lean, 0 added sugar. Day plan: breast leftovers + yogurt at lunch (~50-60 P), saved popcorn half (187) + eggs (~35-40 P) dinner → day ~155-165 — a deliberate below-window soft day to balance Wednesday's 247; acceptable once, not twice. Popcorn half = the evening snack from last night's save. **AMENDMENT 10:30 — he ate the popcorn half AT WAKE-UP, with the card. BREAKFAST ACTUAL: ~502 kcal / ~37.5 P / Na ~585 (card + popcorn half). No trim to the card — protein at breakfast is never wasted the morning after a 247-P day. Dinner slot loses its popcorn: eggs + yogurt close the night instead. Day still lands ~155-165 soft-balance.**_
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 3 eggs | ~210 | ~19 | ~15 | ~1 | ~210 |
