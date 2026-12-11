@@ -1635,6 +1635,16 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 | **Lunch card** | **~729** | **~86.2** | ~30.1 | ~33 | **~362** |
 
 _SENT 11:13 → thread (msg 1580618431147933810). Soft-balance day per the morning plan (Wed's 247 P balances through the top — one under-window day, not two); lunch over-delivers 86 P so the day actually LANDS where the morning claimed. AUDIT FIX: the morning's "~150–160" closed only if the sour shot + a REAL dinner were counted — this card includes the shot and pre-shapes dinner (3 eggs + yogurt 130 + rice 100 g = ~417/35 P) to kill the light-dinner→midnight-noodle loop. RUNNING (bfst actual 502/37.5 P/Na 585 incl. popcorn half + lunch): ~1,231 kcal / ~123.7 P / F ~47 / C ~77 / Na ~948. PROJECTED CLOSE: ~1,648 kcal / ~158.7 P (soft by design; 5-day P avg ~180 ✓) / F ~63 ✓ floor / C ~110 = rest tier ✓ / Na ~1,180 ✓. If the brioche bun happened at breakfast: +160/+5 P/+310 Na → day ~1,808 / ~163.7 P / Na ~1,490 (weekly frame; rest of day salt-free). Build rotation: cold yogurt-bowl breakfast vs hot tray-bake plate ✓; chicken 1×/day ✓ (eggs only 2 bfst + 3 dinner). Fish oil cap #2 with the meal; parm parked (Na-lean). Thigh family-pack still unverified-thawed (12-01 "only eggs and potatoes" contradiction unresolved) — patty fallback line carried on the card. EATEN pending his report — ask the cooked thigh weight after._
+### 2026-12-11 (Fri) — 🔴/🟡 — Breakfast — EATEN (8 oz iced latte + A2 whole-milk yogurt 130 g + blueberries 100 g)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Iced latte, 8 oz (milk ~6 oz, assumed whole/2%) | ~110 | ~6 | ~4 | ~8 | ~60 |
+| A2 whole-milk yogurt, 130 g (NOT greek — USDA whole yogurt ~61 kcal/3.5P per 100 g) | ~79 | ~4.6 | ~4.3 | ~8 | ~42 |
+| Blueberries, 100 g | ~57 | ~0.7 | ~0.4 | ~14 | 0 |
+| **Breakfast actual** | **~246** | **~11.3** | ~8.7 | ~30 | **~102** |
+
+_FRIDAY — THE YOGURT SWAP COSTS PROTEIN: greek 130 g carried 13.3 P; A2 whole-milk yogurt carries 4.6 P (same spoonful, a third of the protein — whole-milk yogurt is a fat-carrier, greek is a protein-carrier; straining is what removes the whey water and concentrates the casein). A2/digestion angle is legitimate for comfort but it costs ~9 P per 130 g serving. Fix within the swap: either up the serving to ~300 g A2 whole (~185 kcal/10.6 P) or pair with 2 eggs. Window plan: Friday needs ~50 P lunch + ~60 P dinner to close green on this light opener — the fridge has eggs (~12) + saved popcorn half? (eaten Thu) + patties frozen + breast likely done → shopping run looms: eggs fine, yogurt greek-type, protein for weekend._
+
 ### 2026-12-10 (Thu) — 🔴 REST — Breakfast — CARD (2 eggs + yogurt 200 g + blueberries 100 g — recovery morning after the 247-P Wednesday)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
