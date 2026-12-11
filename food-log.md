@@ -1514,6 +1514,18 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-11 (Fri) — 🔴 REST + CARB-LOAD (Sat Leg A 9:30) — Lunch — CARD (2-patty diner plate + drippings eggs + cinnamon kumara + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 2 beef patties, ~115 g raw ea → ~180 g cooked, hard sear + garlic/black-pepper rub, NO salt | ~404 | ~44.8 | ~23 | 0 | ~150 |
+| 3 eggs, fried in the patty drippings | ~210 | ~18.9 | ~15 | ~1 | ~210 |
+| Kumara home-fries, 250 g raw → ~160 g cooked + cinnamon | ~145 | ~3.2 | ~0.6 | ~33 | ~40 |
+| Olive oil, 1 tsp (waiver) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Collagen sour shot (breakfast's, re-slotted; fiber first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | 0 | ~110 |
+| Greek yogurt, 130 g side (if greek tub remainder ≥130 g — unknown after Thu's 200 g) | ~77 | ~13.3 | ~0.5 | ~3 | ~21 |
+| **Lunch card** | **~946** | **~98.2** | ~43.6 | ~37 | **~531** |
+
+_SENT 11:12 → thread (msg 1580980481556750467). EATEN pending — ask cooked weights (patties + kumara). BREAKFAST CARD SKIPPED (the egg-sandwich never happened): actual = iced latte 8 oz + A2 whole-milk yogurt 130 g + blueberries 100 g = 246 kcal / 11.3 P / Na 102 — opener under 25 P for the 3rd straight morning → lunch over-delivers past the 850 band on purpose (catch-up framing sent). Patty math kept 3×-rule-safe: patties 2× at lunch, ZERO at dinner (variety rule); dinner protein moved to thighs. DINNER PRE-COMMIT (upgraded from the morning's 59.5 — that number went stale once bfst landed at 11.3): thigh 200 g cooked (380/52/Na 170) + pasta 120 g dry → ~276 g cooked (440/15.6/C 87) + parm 15 g (53/5.1/Na 242) = 873 kcal / 72.7 P — carb-load lives at dinner per Fri doctrine, day C ~154 ∈ [150,160] ✓. PROJECTED CLOSE: 2,065 kcal / 182.2 P ✓ window / Na ~1,055 ✓ / fat ~74 g (under the 80 soft cap). FALLBACK (pack still frozen-solid — status unverified since 12-01, thaw reminder #3 sent): dinner swaps to pasta+parm+5 eggs → day closes ~162 soft (2nd soft day after Thu's ~159; acceptable ONLY if Sat's post-Leg-A shop lands greek yogurt + chicken before dinner). Patties: 2 of 4 spent at lunch → 2 reserve + Sat restock = weekend OK. Eggs ~15: 3 here → ~12 left. Fish oil: cap with lunch + dinner (2 today — bfst skipped). Math audited in terminal: lunch items 404+210+145+40+70+77 = 946 / P 44.8+18.9+3.2+18+13.3 = 98.2 / Na 150+210+40+110+21 = 531 ✓; day 246+946+873 = 2,065 / 11.3+98.2+72.7 = 182.2 ✓; no-yogurt variant lunch 869 / 84.9._
 ### 2026-12-11 (Fri) — 🔴 REST + CARB-LOAD (Sat Leg A 9:30) — Breakfast — CARD (brioche egg-sandwich build + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
