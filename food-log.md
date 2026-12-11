@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-11 (Fri) — 🔴 REST + CARB-LOAD (Sat Leg A 9:30) — Breakfast — CARD (brioche egg-sandwich build + sour shot)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Brioche bun, toasted in the egg pan (garlicky drippings; gone → 2 sourdough slices, same build) | ~160 | ~5 | ~5 | ~23 | ~310 |
+| 5 eggs, fried soft-set, stacked on the bun + garlic + black pepper, NO salt | ~350 | ~31.5 | ~25 | ~1.7 | ~350 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Olive oil, 1 tsp (waiver, pan) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Collagen sour shot (fiber powder first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Breakfast card** | **~677** | **~55.2** | ~35.1 | ~38.7 | **~770** |
+
+_SENT 7:40 → thread (msg 1580927315314213006). EATEN pending. Context: Thursday closed soft ~159 (bfst 37.5 + banh mi 27 + eggs/yogurt dinner plan) → post-miss catch-up floors ON: bfst 55.2 ✓, lunch 50+ (yogurt 200 + patty/thigh — NO more eggs, 5 spent here of ~15), dinner pre-commit 60+ = Fri carb-load (pasta 120 g dry + parm ≤15 g + 1 patty ≈ 920/59.5). PROJECTED CLOSE: floor 165.2 / realistic ~168.6 (lunch yogurt+patty 53.4) / mid 180.2 — catch-up framing sent; every meal lands its floor or the window shorts (two soft days running = the 115→133 pattern). Build rotation: Thu actual = cold yogurt-bowl morning → today hot SANDWICH build, first of the week ✓ (cheese skipped: bun = today's Na spend; parm parked until dinner). Bun per his own 12-10 morning words (doubt rule); sourdough fallback named. Rushed fallback: 4 boiled eggs + bun + berries + shot = 567/48.9/Na 700. Na outlook ~1,490 day (Mon 997 / Tue 1,088 / Wed 2,578 / Thu ~1,935 → weekend garlic-only); C day ~167 vs 150–160 target, dinner carries the load. Fish oil cap #1; thigh-pack thaw reminder sent (unverified since 12-01, weekend containers). Math audited in terminal: items 160+350+57+40+70 = 677 / P 5+31.5+0.7+18 = 55.2 / F 35.1 / C 38.7 / Na 310+350+110 = 770 ✓._
 ### 2026-12-10 (Thu) — 🟡 TRAIN (Upper 6:40) — Breakfast — CARD (garlic-parm omelette + cinnamon kumara + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
