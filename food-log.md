@@ -1647,7 +1647,22 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 | **Lunch card** | **~729** | **~86.2** | ~30.1 | ~33 | **~362** |
 
 _SENT 11:13 → thread (msg 1580618431147933810). Soft-balance day per the morning plan (Wed's 247 P balances through the top — one under-window day, not two); lunch over-delivers 86 P so the day actually LANDS where the morning claimed. AUDIT FIX: the morning's "~150–160" closed only if the sour shot + a REAL dinner were counted — this card includes the shot and pre-shapes dinner (3 eggs + yogurt 130 + rice 100 g = ~417/35 P) to kill the light-dinner→midnight-noodle loop. RUNNING (bfst actual 502/37.5 P/Na 585 incl. popcorn half + lunch): ~1,231 kcal / ~123.7 P / F ~47 / C ~77 / Na ~948. PROJECTED CLOSE: ~1,648 kcal / ~158.7 P (soft by design; 5-day P avg ~180 ✓) / F ~63 ✓ floor / C ~110 = rest tier ✓ / Na ~1,180 ✓. If the brioche bun happened at breakfast: +160/+5 P/+310 Na → day ~1,808 / ~163.7 P / Na ~1,490 (weekly frame; rest of day salt-free). Build rotation: cold yogurt-bowl breakfast vs hot tray-bake plate ✓; chicken 1×/day ✓ (eggs only 2 bfst + 3 dinner). Fish oil cap #2 with the meal; parm parked (Na-lean). Thigh family-pack still unverified-thawed (12-01 "only eggs and potatoes" contradiction unresolved) — patty fallback line carried on the card. EATEN pending his report — ask the cooked thigh weight after._
-### 2026-12-11 (Fri) — 🔴/🟡 — Breakfast — EATEN (8 oz iced latte + A2 whole-milk yogurt 130 g + blueberries 100 g)
+### 2026-12-11 (Fri) — Dinner — EATEN OUT (Panda Express, receipt 4:31 PM — 1 Plate: 2× Grilled Teriyaki Chicken + white rice side — sick-day build, eat half / box half)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Grilled Teriyaki Chicken ×2 | ~600 | ~76 | ~24 | ~24 | ~1,220 |
+| White rice, full side (2× halves on the receipt) | ~380 | ~7 | ~1 | ~87 | ~520 |
+| **Dinner actual (full plate)** | **~980** | **~83** | ~25 | ~111 | **~1,740** |
+
+_SICK-DAY UPGRADE: he went DOUBLE teriyaki instead of teriyaki+broccoli beef — actually the better sick pick (leanest protein ×2, no beef fat). $11.45. INSTRUCTION: half now, half boxed for 2-3 h later — small loads on a sick gut. With the half now: Friday running ~946 kcal / ~71.8 P; the boxed half = tomorrow's recovery lunch (~490/41.5 P). Na day ~2,320 — fine, sick days need the salt for electrolytes anyway. The rice = BRAT-compliant carb, exactly right._
+
+### 2026-12-11 (Fri) — Lunch — EATEN (3 eggs) — ⚠️ SUSPECTED FOOD POISONING onset Friday afternoon (diarrhea)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 3 eggs (self-cooked) | ~210 | ~19 | ~15 | ~1 | ~210 |
+| **Lunch actual** | **~210** | **~19** | ~15 | ~1 | **~210** |
+
+_⚠️ FOOD POISONING TRIAGE (Fri 13:10): diarrhea onset hours after self-cooked eggs → eggs themselves UNLIKELY (fully-cooked eggs are rarely the source; onset pattern fits Thursday's banh mi — room-temp mayo/pork — or a 12-48h norovirus, or the Wed burger's tomato sauce jar). PROTOCOL (NIDDK/Yale): (1) HYDRATE — water + electrolytes (Pedialyte/Gatorade/saltine crackers), first 24 h is fluid-critical; (2) BLAND when hungry: bananas, rice, applesauce, toast (BRAT) — skip caffeine, high-fat, high-sugar, DAIRY (the A2 yogurt is OUT until cleared); (3) REST. RED FLAGS → urgent care/ER: bloody or black-tarry stools, ≥6 loose stools/day, fever >39 °C/102 °F, symptoms >3-4 days, signs of dehydration (dizzy, dry mouth, no urine 8 h). FRIDAY'S LEDGER: suspended window — sick-day rules supersede: eat what stays down, hydration > macros. Expected total ~800-1,200 kcal, protein ~40-60 — a wash day. Don't chase the window sick. Patties stay frozen (sick day = no cooking projects)._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Iced latte, 8 oz (milk ~6 oz, assumed whole/2%) | ~110 | ~6 | ~4 | ~8 | ~60 |
