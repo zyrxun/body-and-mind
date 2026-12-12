@@ -1669,7 +1669,14 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 | **Lunch card** | **~729** | **~86.2** | ~30.1 | ~33 | **~362** |
 
 _SENT 11:13 → thread (msg 1580618431147933810). Soft-balance day per the morning plan (Wed's 247 P balances through the top — one under-window day, not two); lunch over-delivers 86 P so the day actually LANDS where the morning claimed. AUDIT FIX: the morning's "~150–160" closed only if the sour shot + a REAL dinner were counted — this card includes the shot and pre-shapes dinner (3 eggs + yogurt 130 + rice 100 g = ~417/35 P) to kill the light-dinner→midnight-noodle loop. RUNNING (bfst actual 502/37.5 P/Na 585 incl. popcorn half + lunch): ~1,231 kcal / ~123.7 P / F ~47 / C ~77 / Na ~948. PROJECTED CLOSE: ~1,648 kcal / ~158.7 P (soft by design; 5-day P avg ~180 ✓) / F ~63 ✓ floor / C ~110 = rest tier ✓ / Na ~1,180 ✓. If the brioche bun happened at breakfast: +160/+5 P/+310 Na → day ~1,808 / ~163.7 P / Na ~1,490 (weekly frame; rest of day salt-free). Build rotation: cold yogurt-bowl breakfast vs hot tray-bake plate ✓; chicken 1×/day ✓ (eggs only 2 bfst + 3 dinner). Fish oil cap #2 with the meal; parm parked (Na-lean). Thigh family-pack still unverified-thawed (12-01 "only eggs and potatoes" contradiction unresolved) — patty fallback line carried on the card. EATEN pending his report — ask the cooked thigh weight after._
-### 2026-12-12 (Sat) — Breakfast — EATEN (boxed teriyaki half + 8 oz coffee with milk)
+### 2026-12-12 (Sat) — Lunch — EATEN (chicken breast 287 g + Pepperidge Farm sesame bun)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast, 287 g cooked | ~591 | ~88.9 | ~9 | 0 | ~287 |
+| Pepperidge Farm sesame bun, 1 | ~160 | ~6 | ~5 | ~26 | ~310 |
+| **Lunch actual** | **~751** | **~94.9** | ~14 | ~26 | **~597** |
+
+_SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the recovery is REAL (day 2 post-poisoning and he's putting away 287 g again). Dinner: 3 eggs + yogurt (~35-40 P) → day ~173-178 ✓ GREEN RE-ENTRY. The bun = the last Pepperidge (buns now gone — grocery list stands)._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Boxed Panda teriyaki chicken + rice, the other half | ~490 | ~41.5 | ~12 | ~55 | ~870 |
