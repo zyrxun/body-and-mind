@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-12 (Sat) — 🟢 LEG A 9:30 (sick-recovery morning after Fri suspected food-poisoning) — Breakfast — CARD (soft rice bowl + 3 eggs — BRAT build, sour shot PARKED)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| White rice, 100 g dry → ~250 g cooked extra-soft (2.5× water) + cinnamon — BRAT carb, leg fuel | ~330 | ~6.8 | ~0.5 | ~73 | ~3 |
+| 3 eggs, soft-scrambled fully cooked, folded in — garlic + black pepper, NO salt | ~210 | ~18.9 | ~15 | ~1.7 | ~210 |
+| Dark soy drizzle, 1 tsp (the electrolyte spend) | ~5 | ~0.3 | 0 | ~0.5 | ~200 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Olive oil, 1 tsp (waiver) | ~40 | 0 | ~4.5 | 0 | 0 |
+| **Breakfast card** | **~642** | **~26.7** | ~20.6 | ~89.2 | **~413** |
+
+_SENT 7:38 → thread (msg 1581289069835587626). EATEN pending. Context: Fri closed as a SICK day (~946 kcal / ~71.8 P / Na ~2,320) — suspected food-poisoning diarrhea onset Fri PM, half the Panda plate eaten + half boxed. TODAY = recovery rules supersede the window: BRAT build (soft rice = the carb), NO sour shot (ACV + fiber on a raw gut — parked until cleared), NO dairy (yogurt out per Fri triage). Lunch anchor = boxed Panda teriyaki half (~490/41.5 P/Na 870). Dinner pre-commit: thigh tray-bake IF pack thawed (52 P; thaw reminder #3 outstanding since 12-11) / fallback 3 eggs + pasta 120 g dry (~40 P). PROJECTED CLOSE: floor ~108 / mid ~114 / gut-cleared + shot back ~138 — window SUSPENDED (recovery day); Na cap suspended (electrolytes > cap, ~1,495 outlook), water 3 L. Leg A 9:30 decision line sent: overnight diarrhea/drained → skip, Sun Leg B becomes the leg day; feel normal → ~70% pace. Rice 2×/day deliberate (recovery). Post-Leg-A shop add-ons: bananas + saltines + electrolyte drink; greek yogurt waits until gut clears. Fish oil cap #1; D3+K2 reminder sent. Math audited in terminal: items 330+210+5+57+40 = 642 / P 6.8+18.9+0.3+0.7 = 26.7 / F 20.6 / C 89.2 / Na 3+210+200 = 413 ✓._
 ### 2026-12-11 (Fri) — 🔴 REST + CARB-LOAD (Sat Leg A 9:30) — Lunch — CARD (2-patty diner plate + drippings eggs + cinnamon kumara + sour shot)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
