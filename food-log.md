@@ -1658,7 +1658,14 @@ _SENT 7:34 → thread (msg 1579113697966563443). EATEN pending. Projected close 
 | **Lunch card** | **~729** | **~86.2** | ~30.1 | ~33 | **~362** |
 
 _SENT 11:13 → thread (msg 1580618431147933810). Soft-balance day per the morning plan (Wed's 247 P balances through the top — one under-window day, not two); lunch over-delivers 86 P so the day actually LANDS where the morning claimed. AUDIT FIX: the morning's "~150–160" closed only if the sour shot + a REAL dinner were counted — this card includes the shot and pre-shapes dinner (3 eggs + yogurt 130 + rice 100 g = ~417/35 P) to kill the light-dinner→midnight-noodle loop. RUNNING (bfst actual 502/37.5 P/Na 585 incl. popcorn half + lunch): ~1,231 kcal / ~123.7 P / F ~47 / C ~77 / Na ~948. PROJECTED CLOSE: ~1,648 kcal / ~158.7 P (soft by design; 5-day P avg ~180 ✓) / F ~63 ✓ floor / C ~110 = rest tier ✓ / Na ~1,180 ✓. If the brioche bun happened at breakfast: +160/+5 P/+310 Na → day ~1,808 / ~163.7 P / Na ~1,490 (weekly frame; rest of day salt-free). Build rotation: cold yogurt-bowl breakfast vs hot tray-bake plate ✓; chicken 1×/day ✓ (eggs only 2 bfst + 3 dinner). Fish oil cap #2 with the meal; parm parked (Na-lean). Thigh family-pack still unverified-thawed (12-01 "only eggs and potatoes" contradiction unresolved) — patty fallback line carried on the card. EATEN pending his report — ask the cooked thigh weight after._
-### 2026-12-11 (Fri) — Dinner — EATEN OUT (Panda Express, receipt 4:31 PM — 1 Plate: 2× Grilled Teriyaki Chicken + white rice side — sick-day build, eat half / box half)
+### 2026-12-12 (Sat) — Breakfast — EATEN (boxed teriyaki half + 8 oz coffee with milk)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Boxed Panda teriyaki chicken + rice, the other half | ~490 | ~41.5 | ~12 | ~55 | ~870 |
+| Coffee, 8 oz with milk (~2 oz) | ~30 | ~1.5 | ~1.5 | ~3 | ~35 |
+| **Breakfast actual** | **~520** | **~43.0** | ~13.5 | ~58 | **~905** |
+
+_SATURDAY — the recovery breakfast as scripted: the boxed half carried 41.5 P of easy protein. COFFEE RULE: acceptable ONLY if stools stopped overnight (caffeine is a gut irritant/stimulant — if still loose, it waits a day; if solid, it's a green light and a morale win). Hunger returning = recovery signal ✓. Saturday shape: light-ish day, Na still moderate (~900 through breakfast), normal-ish lunch (eggs/patty from the freezer if hungry) + dinner to re-enter the window Sunday. FRIDGE: eggs ~8-9, no breast, no mix — patties 4 frozen + eggs are the protein floor → grocery run today or tomorrow: greek yogurt, chicken breast, rice, bananas (recovery), electrolytes._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Grilled Teriyaki Chicken ×2 | ~600 | ~76 | ~24 | ~24 | ~1,220 |
