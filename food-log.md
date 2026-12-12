@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-12 (Sat) — 🟢 LEG A 9:30 (his call; sick-recovery day+1) — Lunch — CARD (patty + 3-egg diner plate + soft rice — bland+lean build, sour shot PARKED)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Beef patty ×1, ~115 g raw → ~90 g cooked, hard sear + garlic/black-pepper rub, NO salt | ~202 | ~22.4 | ~11.5 | 0 | ~75 |
+| 3 eggs, fully cooked, soft-scrambled in the same pan | ~210 | ~18.9 | ~15 | ~1.7 | ~210 |
+| Soft white rice, 100 g cooked + cinnamon (BRAT; rice 2×/day deliberate recovery) | ~130 | ~2.7 | ~0.4 | ~29 | ~2 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Olive oil, 1 tsp (waiver) + garlic/black pepper | ~45 | 0 | ~4.5 | ~1 | ~2 |
+| **Lunch card** | **~644** | **~44.7** | ~32 | ~45.7 | **~289** |
+
+_SENT 11:08 → thread (msg 1581342057690042499). EATEN pending — ask cooked patty weight. BREAKFAST ACTUAL displaced the plan: he ate the BOXED PANDA HALF at breakfast (~520/43/Na 905 incl. coffee w/ milk — COFFEE RULE conditional on stools stopped), so the 7:38 rice-bowl card went uneaten and the Panda lunch anchor is SPENT. Sick-recovery day+1 rules hold: dairy OUT, sour shot parked, Na cap suspended, window suspended (~110-140 close OK). Build rotation: breakfast = saucy restaurant teriyaki-rice → lunch = home diner skillet plate ✓; eggs first use today (~8-9 → 5-6 after), patty 1 of 4 frozen reserve. GUT-IFFY FALLBACK: drop the patty, 4th egg instead (~512 / 28.6 P / Na 284). RUNNING (bfst+lunch): ~1,164 kcal / ~87.7 P / F ~45.5 / C ~103.7 / Na ~1,194. PROJECTED CLOSE: ~139.7 P if thigh tray-bake lands (~430/52) / ~127.7 P on the 3-eggs+pasta-120g-dry fallback — both inside the suspended recovery band; day kcal ~1,594-1,754. Thigh-pack thaw reminder #4 sent (unverified since 12-01; cold-water NOW → tray-bake = tonight + Sat/Sun containers). If Leg A ran 9:30: creatine 5 g in water now, this lunch = the post-lift protein. Fish oil cap #1. Grocery (today/tomorrow, gut permitting): bananas, saltines, electrolyte drink, greek yogurt WHEN CLEARED, chicken breast. Math audited in terminal: lunch 202+210+130+57+45 = 644 / P 22.4+18.9+2.7+0.7 = 44.7 / Na 75+210+2+0+2 = 289 ✓; running 520+644 = 1,164 / 43+44.7 = 87.7 / 905+289 = 1,194 ✓.
 ### 2026-12-12 (Sat) — 🟢 LEG A 9:30 (sick-recovery morning after Fri suspected food-poisoning) — Breakfast — CARD (soft rice bowl + 3 eggs — BRAT build, sour shot PARKED)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
