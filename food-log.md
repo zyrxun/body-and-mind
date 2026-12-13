@@ -1706,7 +1706,7 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 | Honey, 11 g | ~34 | 0 | 0 | ~9 | 0 |
 | **Breakfast actual** | **~229** | **~8.5** | ~9.9 | ~39 | **~90** |
 
-_SUNDAY — the whole-milk yogurt swap again: 220 g carries only 7.7 P (greek 220 g = ~21.8 P — the swap costs ~14 P/day at this serving size). Added sugar 8.6 g (honey) — half the cap, fine. Lightest opener possible on day 1 of the reset week: Friday's sickness is fully behind (Sat 177.9 ✓), Sunday is the week's true start. Day needs ~160-175 P from lunch+dinner — grocery run today is REQUIRED (no breast, no mix, no buns; eggs ~8, patties 4 frozen, A2 yogurt stocked)._
+_SUNDAY — the whole-milk yogurt swap again: 220 g carries only 7.7 P (greek 220 g = ~21.8 P — the swap costs ~14 P/day at this serving size). Added sugar 8.6 g (honey) — half the cap, fine. Lightest opener possible on day 1 of the reset week: Friday's sickness is fully behind (Sat 177.9 ✓), Sunday is the week's true start. Day needs ~160-175 P from lunch+dinner. **FRIDGE CORRECTION: 2 more chicken breasts + 1 lb 90/10 beef still stocked. AND THE CLOCK: he leaves in 1 week (~Dec 20) → NO bulk grocery run; the week is a DRAIN-TO-ZERO plan — breasts first (2-3 days), beef split across 2 nights, eggs as they come, patties LAST (frozen = longest life, burger night(s) Thu/Fri). Grocery = only bananas + electrolytes. Anything still in the fridge Dec 19 = the last-night cleanout meal._**
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Boxed Panda teriyaki chicken + rice, the other half | ~490 | ~41.5 | ~12 | ~55 | ~870 |
