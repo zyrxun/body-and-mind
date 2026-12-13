@@ -1708,6 +1708,17 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 
 **SATURDAY FINAL (estimated): ~2,096 kcal / ~177.9 P ✓ GREEN RE-ENTRY / Na ~2,900.** _The shawarma was small so the dining hall covered the rest — exact items unreported, estimated at ~400/15 P (~est). GREEN: day-2-after-poisoning closed the window. NEXT TIME: name the dining-hall items (or snap the tray) — unlogged halves are how Sunday-feast numbers happen. The 4 frozen patties remain; buns gone._
 
+### 2026-12-13 (Sun) — Dinner — CARD (half-pounder burger + baked potato + 3 eggs + yogurt 200 g — the drain-night build)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 90/10 burger patty, ½ lb raw → cooked (bunless — buns gone) | ~350 | ~43.9 | ~22 | 0 | ~90 |
+| Baked potato, 1 medium (~180 g) | ~160 | ~4 | 0 | ~37 | ~15 |
+| 3 eggs, fried in the beef fat | ~210 | ~28.5 | ~15 | ~1 | ~210 |
+| A2 whole-milk yogurt, 200 g | ~123 | ~7 | ~7 | ~15 | ~60 |
+| **Dinner card** | **~843** | **~83.4** | ~44 | ~53 | **~375** |
+
+_SUNDAY NIGHT — the drain build, approved with additions: burger+potato alone = ~128 P day (40-55 SHORT) → add 3 eggs + yogurt to close the window. SUN PROJECTED: ~1,719 kcal / ~176.9 P ✓ GREEN. The beef clock: tonight's ½ lb pulls Wednesday's slot forward (beef won't keep past ~Wed anyway) — Mon-Tue = breast #2, Thu = ½ lb #2, Fri = patties._
+
 ### 2026-12-13 (Sun) — Lunch — EATEN (chicken breast 171 g + Pepperidge bun 1 + 2 eggs)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
