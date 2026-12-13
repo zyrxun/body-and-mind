@@ -1708,7 +1708,20 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 
 **SATURDAY FINAL (estimated): ~2,096 kcal / ~177.9 P ✓ GREEN RE-ENTRY / Na ~2,900.** _The shawarma was small so the dining hall covered the rest — exact items unreported, estimated at ~400/15 P (~est). GREEN: day-2-after-poisoning closed the window. NEXT TIME: name the dining-hall items (or snap the tray) — unlogged halves are how Sunday-feast numbers happen. The 4 frozen patties remain; buns gone._
 
-### 2026-12-13 (Sun) — Dinner — CARD (half-pounder burger + baked potato + 3 eggs + yogurt 200 g — the drain-night build)
+### 2026-12-13 (Sun) — Dinner — EATEN (½ lb 90/10 burger + PF bun + 2 Meijer American + 3 eggs + 3 Hershey cookies'n'cream pieces — no potato/wedges in the end)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 90/10 burger patty, ½ lb raw → cooked | ~350 | ~43.9 | ~22 | 0 | ~90 |
+| Pepperidge Farm sesame bun, 1 | ~160 | ~6 | ~5 | ~26 | ~310 |
+| 2 Meijer American Singles | ~120 | ~6 | ~9 | ~2 | ~500 |
+| 3 eggs, fried | ~210 | ~28.5 | ~15 | ~1 | ~210 |
+| 3 Hershey cookies'n'cream pieces | ~115 | ~2 | ~6 | ~14 | ~45 |
+| **Dinner actual** | **~955** | **~86.4** | ~57 | ~43 | **~1,155** |
+
+**SUNDAY FINAL: ~1,836 kcal / ~166.5 P (3.5 under window floor — near-green) / Na ~1,952 / added sugar ~22.6 g (honey 8.6 + chocolate ~14 — no Dunkin run in the end)**
+_Drain week day 1 closed near-textbook: the burger stack ran bunless→bun when the last PF appeared, cheese went on, eggs fried clean in the beef fat (the charred-pan fix deployed). The cookies'n'cream pieces = the treat slot instead of the donut — 3 pieces ~14 g sugar, day total ~22.6 g, cap holds. 166.5 vs 170: 3.5 under, functionally green with noise. Week's drain plan: breast #2 Mon-Tue, beef ½ lb #2 Thu, patties Fri, cleanout Sat. ~3.5 P under doesn't chase — Monday fixes it by existing._
+
+### 2026-12-13 (Sun) — Dinner — CARD (superseded by EATEN above — original: half-pounder + baked potato + 3 eggs + yogurt)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 90/10 burger patty, ½ lb raw → cooked (bunless — buns gone) | ~350 | ~43.9 | ~22 | 0 | ~90 |
