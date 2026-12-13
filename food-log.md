@@ -1688,6 +1688,25 @@ _SENT 11:13 → thread (msg 1580618431147933810). Soft-balance day per the morni
 | **Lunch actual** | **~751** | **~94.9** | ~14 | ~26 | **~597** |
 
 _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the recovery is REAL (day 2 post-poisoning and he's putting away 287 g again). Dinner: 3 eggs + yogurt (~35-40 P) → day ~173-178 ✓ GREEN RE-ENTRY. The bun = the last Pepperidge (buns now gone — grocery list stands)._
+
+### 2026-12-12 (Sat) — Dinner — EATEN OUT (Baba Dari chicken shawarma, small + unspecified dining-hall extras — reported Sunday)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken shawarma wrap, small (~est ±15%) | ~425 | ~25 | ~18 | ~45 | ~800 |
+| Dining-hall extras, unspecified ("some food") | ~400 ~est | ~15 | ~12 | ~45 | ~600 ~est |
+| **Dinner actual (estimated)** | **~825** | **~40** | ~30 | ~90 | **~1,400** |
+
+**SATURDAY FINAL (estimated): ~2,096 kcal / ~177.9 P ✓ GREEN RE-ENTRY / Na ~2,900.** _The shawarma was small so the dining hall covered the rest — exact items unreported, estimated at ~400/15 P (~est). GREEN: day-2-after-poisoning closed the window. NEXT TIME: name the dining-hall items (or snap the tray) — unlogged halves are how Sunday-feast numbers happen. The 4 frozen patties remain; buns gone._
+
+### 2026-12-13 (Sun) — Breakfast — EATEN (whole-milk yogurt 220 g + blueberries 107 g + honey 11 g)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Whole-milk yogurt (A2), 220 g | ~134 | ~7.7 | ~9.5 | ~15 | ~90 |
+| Blueberries, 107 g | ~61 | ~0.8 | ~0.4 | ~15 | 0 |
+| Honey, 11 g | ~34 | 0 | 0 | ~9 | 0 |
+| **Breakfast actual** | **~229** | **~8.5** | ~9.9 | ~39 | **~90** |
+
+_SUNDAY — the whole-milk yogurt swap again: 220 g carries only 7.7 P (greek 220 g = ~21.8 P — the swap costs ~14 P/day at this serving size). Added sugar 8.6 g (honey) — half the cap, fine. Lightest opener possible on day 1 of the reset week: Friday's sickness is fully behind (Sat 177.9 ✓), Sunday is the week's true start. Day needs ~160-175 P from lunch+dinner — grocery run today is REQUIRED (no breast, no mix, no buns; eggs ~8, patties 4 frozen, A2 yogurt stocked)._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Boxed Panda teriyaki chicken + rice, the other half | ~490 | ~41.5 | ~12 | ~55 | ~870 |
