@@ -1717,7 +1717,7 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 | A2 whole-milk yogurt, 200 g | ~123 | ~7 | ~7 | ~15 | ~60 |
 | **Dinner card** | **~843** | **~83.4** | ~44 | ~53 | **~375** |
 
-_SUNDAY NIGHT — the drain build, approved with additions: burger+potato alone = ~128 P day (40-55 SHORT) → add 3 eggs + yogurt to close the window. SUN PROJECTED: ~1,719 kcal / ~176.9 P ✓ GREEN. The beef clock: tonight's ½ lb pulls Wednesday's slot forward (beef won't keep past ~Wed anyway) — Mon-Tue = breast #2, Thu = ½ lb #2, Fri = patties._
+_SUNDAY NIGHT — the drain build, approved with additions: burger+potato alone = ~128 P day (40-55 SHORT) → add 3 eggs + yogurt to close the window. SUN PROJECTED: ~1,719 kcal / ~176.9 P ✓ GREEN. The beef clock: tonight's ½ lb pulls Wednesday's slot forward (beef won't keep past ~Wed anyway) — Mon-Tue = breast #2, Thu = ½ lb #2, Fri = patties. **DUNKIN CLEARANCE: 1 Old-Fashioned cake donut (~290/3 P/~14 g sugar) or 2-3 munchkins fits — honey used 8.6 g, cap holds at ~23-25 g total. FROSTED/GLAZED/FILLED = 22-30 g sugar each = blows the cap, no. Day with donut: ~2,010 kcal = still under rest-day TDEE.**_
 
 ### 2026-12-13 (Sun) — Lunch — EATEN (chicken breast 171 g + Pepperidge bun 1 + 2 eggs)
 | Item | kcal | Protein | F | C | Na (mg) |
