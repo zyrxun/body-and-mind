@@ -1708,6 +1708,16 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 
 **SATURDAY FINAL (estimated): ~2,096 kcal / ~177.9 P ✓ GREEN RE-ENTRY / Na ~2,900.** _The shawarma was small so the dining hall covered the rest — exact items unreported, estimated at ~400/15 P (~est). GREEN: day-2-after-poisoning closed the window. NEXT TIME: name the dining-hall items (or snap the tray) — unlogged halves are how Sunday-feast numbers happen. The 4 frozen patties remain; buns gone._
 
+### 2026-12-13 (Sun) — Lunch — EATEN (chicken breast 171 g + Pepperidge bun 1 + 2 eggs)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast, 171 g cooked | ~352 | ~53 | ~7 | 0 | ~257 |
+| Pepperidge Farm sesame bun, 1 (the actual last one) | ~160 | ~6 | ~5 | ~26 | ~310 |
+| 2 eggs | ~140 | ~12.6 | ~10 | ~1 | ~140 |
+| **Lunch actual** | **~652** | **~71.6** | ~22 | ~27 | **~707** |
+
+_SUNDAY RUNNING: ~881 kcal / ~80.1 P / Na ~797. Breast #1 half-down at lunch; dinner = the rest of breast #1 (~250-280 g → ~60-65 P) → day ~175 ✓ GREEN, breast #1 fully drained. Drain plan on schedule: breast #2 Mon-Tue, beef ½+½ Wed-Thu, patties Fri._
+
 ### 2026-12-13 (Sun) — Breakfast — EATEN (whole-milk yogurt 220 g + blueberries 107 g + honey 11 g)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
