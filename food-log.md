@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-13 (Sun) — 🟢 LEG day (Leg B 9:30 if Sat's Leg A skipped) — Breakfast — CARD (kumara-hash skillet + 4 eggs + sour shot BACK)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Kumara, 350 g raw → ~220 g baked cubes + cinnamon | ~198 | ~4.4 | ~0.2 | ~45.5 | ~5 |
+| 4 eggs, soft-scrambled into the hash — garlic + black pepper, NO salt | ~280 | ~25.2 | ~20 | ~2.3 | ~280 |
+| Olive oil, 1 tsp (waiver, pan) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Collagen sour shot, BACK (fiber first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | 0 | ~110 |
+| **Breakfast card** | **~645** | **~48.3** | ~25.3 | ~61.8 | **~395** |
+
+_SENT 7:38 → thread (msg 1581651491490373665). EATEN pending — ask cooked kumara weight. Context: Fri food-poisoning → Sat green re-entry held (bfst Panda half 520/43 + lunch breast 287 g + bun 751/94.9; Sat ~1,271/137.9 through lunch, Sat dinner planned 3 eggs + yogurt → ~173-178 close, UNCONFIRMED). TODAY = window fully back ON (~48 h post-onset), Na cap back on, dairy conditional (greek yogurt = the +13 lever only if the tub lives), sour shot restored. Build rotation: Sat bfst actual = restaurant teriyaki rice bowl → today hot kumara-hash skillet ✓; kumara 1× today (cinnamon = approved booster). EGG GUARD: eggs ~5-6 → 4 spent here, dinner runs chicken/patties NOT eggs (breast remainder after Sat's 287 g / thigh pack STILL unverified-thawed / 4 frozen patties untouched — Sat's patty card was displaced by actuals). PROJECTED CLOSE: mid ~173.3 ✓ (48.3 + lunch 65 + dinner 60) / low 138.3 → catch-up day if anchors slip; Sat's appetite (89 P lunch) says mid is realistic. Leg B 9:30 = the leg day if Sat's Leg A was skipped (his call); 350 g raw kumara carb base either way, leg-tier fries (300-350 g) live at lunch/dinner. Fish oil cap #1. Creatine in water (milk jug unverified). Math audited in terminal: items 198+280+40+57+70 = 645 / P 4.4+25.2+0.7+18 = 48.3 / F 25.3 / C 61.8 / Na 5+280+110 = 395 ✓; projections 48.3+65+60 = 173.3 mid / 48.3+45+45 = 138.3 low._
 ### 2026-12-12 (Sat) — 🟢 LEG A 9:30 (his call; sick-recovery day+1) — Lunch — CARD (patty + 3-egg diner plate + soft rice — bland+lean build, sour shot PARKED)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
