@@ -1514,6 +1514,16 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-13 (Sun) — 🟢 LEG day — Lunch — CARD (garlic-lemon breast bake + cinnamon kumara wedges + sour shot — drain-to-zero: breast #1)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast, 320 g raw → ~240 g cooked — 200 °C ~22 min bake, garlic + lemon + black-pepper rub, NO salt | ~494 | ~74.4 | ~9 | 0 | ~240 |
+| Kumara wedges, 400 g raw → ~250 g baked, cinnamon (shares the breast tray) | ~225 | ~5 | ~0.4 | ~52 | ~12 |
+| Olive oil, 1 tsp (waiver, tray) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Collagen sour shot (fiber first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | ~2 | ~110 |
+| **Lunch card** | **~829** | **~97.4** | ~13.9 | ~54 | **~362** |
+
+_SENT 11:08 → thread (msg 1581704429550444597). BREAKFAST ACTUAL (7:38 skillet card NOT eaten): A2 whole yogurt 220 g + blueberries 107 g + honey 11 g = ~229 / ~8.5 P — post-feast light opener, logged as-is. Build rotation: Sat lunch = breast+bun sandwich → today garlic-lemon bake mix-plate ✓; breast 1× today (dinner = beef night). DRAIN-TO-ZERO live (leaves ~Dec 20, no bulk shop): 2 breasts + 1 lb 90/10 + eggs ~5-6 + 4 patties → breasts first (1 left after this), beef split across 2 nights (tonight + Mon), patties LAST (frozen). Math audited in terminal: 494+225+40+70 = 829 / P 74.4+5+18 = 97.4 / F 13.9 / C 54 / Na 240+12+110 = 362 ✓. RUNNING: 1,058 kcal / 105.9 P / Na 452. PROJECTED CLOSE ~175.5 P ✓ in window (dinner proj = beef ~170 g cooked + 3 eggs + rice 200 g ≈ 69.6 P / 779 kcal — pre-committed, beef + 3 eggs minimum) / Na day proj ~786 ✓ / F 55.5 ✓ floor. Leg-day carbs light (152 proj vs 230-250 tier) — drain week + cut: scale dinner rice up to post-leg hunger, weekly avg is the real target. Fish oil cap #2 rides the meal; ask post-cook breast weight on report._
 ### 2026-12-13 (Sun) — 🟢 LEG day (Leg B 9:30 if Sat's Leg A skipped) — Breakfast — CARD (kumara-hash skillet + 4 eggs + sour shot BACK)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
