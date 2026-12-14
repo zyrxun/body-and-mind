@@ -1730,6 +1730,15 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 
 **SATURDAY FINAL (estimated): ~2,096 kcal / ~177.9 P ✓ GREEN RE-ENTRY / Na ~2,900.** _The shawarma was small so the dining hall covered the rest — exact items unreported, estimated at ~400/15 P (~est). GREEN: day-2-after-poisoning closed the window. NEXT TIME: name the dining-hall items (or snap the tray) — unlogged halves are how Sunday-feast numbers happen. The 4 frozen patties remain; buns gone._
 
+### 2026-12-14 (Mon) — Lunch — EATEN OUT (Jamaican Jerk Pit jerk pork lunch special + 8 oz cappuccino — ~est ±15%, no published macros)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Jerk pork lunch special (pork portion + rice & peas + cabbage/plantain) | ~875 | ~50 | ~40 | ~75 | ~1,800 |
+| Cappuccino, 8 oz medium | ~100 | ~6 | ~5 | ~9 | ~65 |
+| **Lunch actual** | **~975** | **~56** | ~45 | ~84 | **~1,865** |
+
+_MONDAY — 50 P of jerk pork at lunch: the drain plan's breast #2 didn't fire, the Pit did. Jerk pork = decent lean protein under the sauce; rice & peas carries the carbs; jerk marinade = soy-based so Na is the cost (~1,800). BREAKFAST UNREPORTED — if skipped, day shape is fine (975 through lunch, dinner = breast #2 half + eggs → ~155-165); if he ate something, report it. DRAIN PLAN STATUS: breast #1 done Sun, beef ½ #1 done Sun → Mon-Tue = breast #2, Thu = beef ½ #2, Fri = patties, Sat = cleanout. Tonight's close: breast #2 (~250-280 g) + eggs (~60-65 P) → day ~180 GREEN._
+
 ### 2026-12-13 (Sun) — Dinner — EATEN (½ lb 90/10 burger + PF bun + 2 Meijer American + 3 eggs + 3 Hershey cookies'n'cream pieces — no potato/wedges in the end)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
