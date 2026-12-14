@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-14 (Mon) — 🔴 REST + EXAM DAY (MATH 217 final 10:30–12:30) — Lunch — CARD (post-exam parm-pasta chicken bowl — breast other half + plain pasta + parm; rice 2× already)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast other half ~120 g cooked (last bake, split bfst/lunch) — chopped + pan-reheated, garlic + black pepper + 1 tsp olive oil, NO salt | ~287 | ~37.2 | ~7.2 | 0 | ~120 |
+| Plain pasta, 80 g dry → ~200 g cooked — garlic + black pepper, NO salt (rice already 2× today: bfst + dinner) | ~284 | ~10.2 | ~1.3 | ~55 | ~5 |
+| Parmesan 15 g, grated over hot | ~60 | ~5.4 | ~4 | ~0.6 | ~240 |
+| Blueberries, 100 g side (2× today = cap) | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Fish oil cap #2 | ~10 | 0 | ~1 | 0 | 0 |
+| **Lunch card** | **~698** | **~53.5** | ~14.1 | ~69.6 | **~365** |
+
+_SENT 11:08 → thread (msg 1582066766887129283). Lands mid-exam (10:30–12:30); read at walkout ~12:30. Build rotation: bfst = bake plate → lunch = parm-pasta bowl ✓ (skipped the 07:40 sketch's A2-yogurt plate — tub remainder unknown, yogurt stays the Tue+ gap lever; pasta ✅ verified). Rice BANNED at lunch (bfst 150 g + dinner 150 g = 2×); eggs UNTOUCHED until tonight (all earmarked for beef night). Fallback: bfst skipped → whole breast (~200 g ck) into the bowl = ~78 P lunch. Math audited in terminal: 287+40+284+60+57+10 = 698 / P 37.2+10.2+5.4+0.7 = 53.5 / Na 120+5+240 = 365 ✓. RUNNING: 1,277 kcal / 113.4 P / Na 598. PROJECTED CLOSE 175.7 P (2-egg dinner) / 182.0 (3-egg) ✓ window / day ~2,032 kcal / Na ~1,020 ✓ (Sun was ~1,952 — today restores the weekly avg). Ask post-cook whole-breast weight standing. Dinner pre-committed per 07:40 note: ½-lb 90/10 + last 2–3 eggs + rice 150 g + parm 10 g = 755 / 62.3–68.6 P / Na 422._
 ### 2026-12-14 (Mon) — 🔴 REST + EXAM DAY (MATH 217 final 10:30–12:30) — Breakfast — CARD (last-breast bake split bfst/lunch + garlic rice + sour shot — exam-mode timing)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
