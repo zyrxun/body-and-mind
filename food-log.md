@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-14 (Mon) — 🔴 REST + EXAM DAY (MATH 217 final 10:30–12:30) — Breakfast — CARD (last-breast bake split bfst/lunch + garlic rice + sour shot — exam-mode timing)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast HALF ~120 g cooked — LAST breast (320 g raw → ~240 g ck) baked 7:45, 200 °C ~22 min, garlic + black pepper, NO salt; other half = lunch | ~247 | ~37.2 | ~2.7 | 0 | ~120 |
+| Garlic white rice, 150 g cooked — slow-carb, plateau lands on the 10:30 window | ~195 | ~4 | ~0.6 | ~43.5 | ~3 |
+| Blueberries, 100 g side (study snack) | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Collagen sour shot (fiber first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | ~2 | ~110 |
+| Fish oil cap #1 | ~10 | 0 | ~1 | 0 | 0 |
+| **Breakfast card** | **~579** | **~59.9** | ~4.9 | ~59.5 | **~233** |
+
+_SENT 07:40 → thread (cron delivery). EATEN pending — ask cooked breast weight. EXAM MODE (T=10:30 AM): plate ~8:00 = 2.5 h pre-T (protein+fat slot merged into the slow-carb slot — wake/eat converge at this T), NO honey/added sugar this morning, coffee + L-theanine ~9:30 (he doses, timing only). Exam week (from todo.json): MATH 425 final Tue 12-15 7–9 PM · EECS 281 Wed 12-16 1 PM · DATASCI 101 Thu 12-17 1:30 PM. Post-exam lunch proj: breast other half + A2 whole yogurt 300 g + berries 100 g + parm dust 10 g = 563 / 51.9 P / Na 305. Dinner = catch-up slot per protocol: beef night #2 ~170 g ck (90/10) + last eggs (2-3) + rice 150 g ck + parm 10 g = 755 / 62.3 P (2 eg) – 68.6 P (3 eg) / Na 422. PROJECTED CLOSE ~174–180 P ✓ window / floor 156.7 if A2 tub + parm jar dead → thaw patty #1 as the lever (patties = LAST but the reserve lives) / day ~1,897 kcal (dinner catch-up by design) / Na ~960 ✓ / day fat lands ~54.7 = exactly the 55 floor (light by exam design, dinner restores). DRAIN REVISED from Sunday actuals (Sun closed 1,836 / 166.5 P — 3.5 under window / Na ~1,952; PF buns now GONE; breast #1 spent at 171 g eaten): today bakes BREAST #2 (the last one, ~320 g raw → ~240 g ck — ask post-cook weight) split bfst/lunch, and tonight's dinner PULLS the ½ lb beef #2 forward from Thu — raw mince is day-2 safe vs day-5 marginal, and 'Monday fixes it by existing' per his own log (holding beef = ~130-140 P close = second soft day after Sun's miss). Patties stay Fri/frozen. After tonight: eggs 0, beef 0 → Tue+ protein = 4 frozen patties + A2/greek remainders until a mini-shop (his call; bananas + electrolytes were already on the list). Variety: breast 2× / rice 2× / berries 2× — no food 3×. Math audited in terminal: bfst 247+195+57+70+10 = 579 / P 37.2+4+0.7+18 = 59.9 / Na 120+3+110 = 233 ✓._
 ### 2026-12-13 (Sun) — 🟢 LEG day — Lunch — CARD (garlic-lemon breast bake + cinnamon kumara wedges + sour shot — drain-to-zero: breast #1)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
