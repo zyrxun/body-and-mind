@@ -1730,6 +1730,19 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 
 **SATURDAY FINAL (estimated): ~2,096 kcal / ~177.9 P ✓ GREEN RE-ENTRY / Na ~2,900.** _The shawarma was small so the dining hall covered the rest — exact items unreported, estimated at ~400/15 P (~est). GREEN: day-2-after-poisoning closed the window. NEXT TIME: name the dining-hall items (or snap the tray) — unlogged halves are how Sunday-feast numbers happen. The 4 frozen patties remain; buns gone._
 
+### 2026-12-14 (Mon) — Dinner — EATEN (½ lb 90/10 burger #2 + PF bun + butter + 1 American + 213 g potato wedges + 3 marshmallows) — breakfast unreported
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 90/10 burger patty, ½ lb raw → cooked (**beef #2 — fired tonight, Thu slot pulled forward**) | ~350 | ~43.9 | ~22 | 0 | ~90 |
+| Pepperidge Farm sesame bun, 1 + butter | ~195 | ~6 | ~8 | ~28 | ~315 |
+| Meijer American Singles, 1 | ~60 | ~3 | ~4.5 | ~1 | ~250 |
+| Potato wedges, 213 g (oven, skin-on) | ~190 | ~4.8 | ~6 | ~42 | ~90 |
+| Marshmallows, 3 regular | ~70 | 0 | 0 | ~16 | ~5 |
+| **Dinner actual** | **~865** | **~57.7** | ~40.5 | ~87 | **~750** |
+
+**MONDAY FINAL: ~1,840 kcal / ~113.7 P ✗ MISS (56 short — breakfast unreported, beef #2 + buns fired a night early) / Na ~2,615 / added sugar ~16 g (3 marshmallows)**
+_DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. The miss is real but explainable: no breakfast + a dinner built for a hungry day ran ~56 P light. Marshmallows = treat slot (16 g, cap holds). DON'T chase tonight — breast #2 tomorrow erases it._
+
 ### 2026-12-14 (Mon) — Lunch — EATEN OUT (Jamaican Jerk Pit jerk pork lunch special + 8 oz cappuccino — ~est ±15%, no published macros)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
