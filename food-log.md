@@ -1766,7 +1766,18 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 **MONDAY FINAL (REVISED — breakfast reported retroactively Tue): ~2,158 kcal / ~130.8 P ✗ MISS (39 short) / Na ~2,840 / added sugar ~16 g (3 marshmallows)**
 _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. Monday's miss: breakfast WAS eaten (2 eggs + 200 g wedges = 318/17.1 P) but went unreported until Tuesday — the ledger only knows what gets said. ~39 P short with breast #2 due Tuesday: erased by tomorrow._
 
-### 2026-12-15 (Tue) — Lunch — CARD OUT (Cane's 3-Finger Combo chosen over Thai — official macros pulled)
+### 2026-12-15 (Tue) — Lunch — EATEN (Cane's: box meal + 1 extra tender — read as 3-Finger Combo + 1 finger = 4 fingers + fries + toast + sauce)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 4 chicken fingers (3-FG combo + 1 extra) | ~510 | ~48 | ~24 | ~21 | ~920 |
+| Crinkle fries, 5.1 oz | ~420 | ~5 | ~21 | ~53 | ~320 |
+| Texas toast, 1 slice | ~280 | ~5 | ~9 | ~34 | ~490 |
+| Cane's sauce, 1.5 oz | ~190 | 0 | ~18 | ~6 | ~570 |
+| **Lunch actual (assumed build)** | **~1,400** | **~58** | ~72 | ~114 | **~2,300** |
+
+_ORDER READ: 'three box meal and one extra tender' = 3-Finger Combo + 1 extra tender (4 fingers). If it was actually a Box Combo (4 fingers) + 1 extra (5 fingers), add +130/+12 P/+230 Na → 1,530/70 P. SPLIT MANDATE: eat half now, box the rest — even at 4 fingers there's ~600-700 kcal of second-wave material. Na-lean dinner owed (breast #2 + eggs, no sauce)._
+
+### 2026-12-15 (Tue) — Lunch — CARD OUT (superseded by EATEN above — original 3-Finger card)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 3 chicken fingers (1.9 oz each) | ~380 | ~36 | ~18 | ~16 | ~690 |
