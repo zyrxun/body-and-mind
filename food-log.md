@@ -1773,7 +1773,7 @@ _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with
 | Potatoes, 130 g (wedges-style) | ~115 | ~2.9 | ~4 | ~29 | ~60 |
 | **Breakfast actual** | **~255** | **~15.5** | ~14 | ~30 | **~200** |
 
-_TUESDAY RUNNING: ~1,655 kcal / ~73.5 P / Na ~2,500 (breakfast reported same-day — two-day retro streak broken ✓). Cane's lunch (4 fingers, no box-save) + this = the big-eat day. Close: breast #2 ~287 g → day ~2,246 / ~162.4 P — just under window (7.6 short), +3rd egg or yogurt 150 g closes it GREEN. Na-lean close owed (~2,800 day). Drain: beef done ✓, breast #2 fires tonight, patties Fri._
+_TUESDAY RUNNING (AMENDED — he ate only HALF the Cane's, boxing the rest): ~955 kcal / ~44.5 P through lunch-half (bfst 255 + Cane's half ~700/29 P). Second wave tonight = boxed Cane's half (~700/29 P) + breast #2. Close: breast 287 g + 3 eggs + Cane's half → day ~2,456 / ~190.9 P GREEN-LOCK (over window top — legal, drain week, big training appetite). Na ~3,400 — high, one-day, no more salt until Thursday. REHEAT PROTOCOL: fingers 375 °F, 10–12 min on a rack over a tray (airflow = re-crisp); fries 400 °F, 8–10 min; NO microwave — it steams the batter soggy. Drain: beef ✓, Cane's ✓ (split), breast #2 tonight, patties Fri._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 4 chicken fingers (3-FG combo + 1 extra) | ~510 | ~48 | ~24 | ~21 | ~920 |
