@@ -1514,6 +1514,17 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-15 (Tue) — 🟡 TRAIN (Push 6:40) + EXAM NIGHT (MATH 425 final 7–9 PM) — Lunch — CARD (garlic-pepper potato + breast plate — exam shape: normal lunch → 4:45 light plate → post-9 dinner)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast other half ~120 g cooked — chopped + pan-reheated, garlic + black pepper, NO salt | ~247 | ~37.2 | ~2.7 | 0 | ~120 |
+| White potatoes, 450 g raw → ~280 g cooked cubes — crispy in the same pan, garlic + black pepper, NO salt | ~259 | ~6.9 | ~0.3 | ~56 | ~12 |
+| Parmesan 10 g dusted over the hot plate (2× today = cap; bfst had 10 g) | ~40 | ~3.6 | ~2.7 | ~0.4 | ~160 |
+| Olive oil, 1 tsp (waiver, pan) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Fish oil cap #2 | ~10 | 0 | ~1 | 0 | 0 |
+| **Lunch card** | **~596** | **~47.7** | ~11.2 | ~56.4 | **~292** |
+
+_SENT 11:08 → thread. Exam-night shape per 07:42 sync: NORMAL lunch now → LIGHT pre-exam plate ~4:45 (~350 kcal slow-carb + protein; eggs ~8 reserved for it) → coffee + theanine ~6:00 → dinner = catch-up after 9 (3 eggs + patty/yogurt lever, Na-lean). Build rotation: bfst = rice bowl → lunch = potato-protein plate ✓ (rice 1× spent + berries 1× spent; pasta = Mon lunch's build, rotated out; sour shot already done at bfst); chicken 2× (planned halves), parm 2× = cap, potato 1× — nothing 3×. Math audited in terminal: 247+259+40+40+10 = 596 / P 37.2+6.9+3.6 = 47.7 / Na 120+12+160 = 292 ✓. RUNNING (bfst card, eaten pending): 1,215 kcal / 111.2 P / Na 685. PROJECTED CLOSE ~181–189 P ✓ window (pre-exam ~20.6 P + dinner 48.9–57.5 lever). Na day proj ~1,135 ✓ — Mon ran ~2,840, today pulls the weekly avg back down. Added sugar 0. FALLBACK: bfst card skipped → BOTH breast halves into this bowl (~843 / 84.9 P). Standing ask: post-cook WHOLE-BREAST weight (3rd ask).
 ### 2026-12-15 (Tue) — 🟡 TRAIN (Push 6:40) + EXAM NIGHT (MATH 425 final 7–9 PM) — Breakfast — CARD (post-Push garlic-parm rice bowl — breast #2 bakes whole, split bfst/lunch)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
