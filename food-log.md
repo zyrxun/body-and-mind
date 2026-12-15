@@ -1514,6 +1514,18 @@ _SATURDAY: the trip's best protein day — KPOT AYCE meat delivered 110 P and th
 
 _Trip day 4 — the West Loop/Silver Cloud day: Au Cheval (the most famous burger in Chicago, split), Dove's Luncheonette supper, shortbread + cheese board on the walk home. Protein ~113 — trip-soft, Na ~3,800 the real cost of diner food. ~775 under trip TDEE (~2,900 at 15k steps... under IF the steps happened). Trip tally: 2,358 / 3,210 / 2,595 / 2,475._
 
+### 2026-12-15 (Tue) — 🟡 TRAIN (Push 6:40) + EXAM NIGHT (MATH 425 final 7–9 PM) — Breakfast — CARD (post-Push garlic-parm rice bowl — breast #2 bakes whole, split bfst/lunch)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast #2, bake whole (~320 g raw → ~240 g ck, 200 °C ~22 min, garlic + black pepper, NO salt) — HALF ~120 g ck now, other half = lunch | ~247 | ~37.2 | ~2.7 | 0 | ~120 |
+| Garlic white rice, 150 g cooked (post-workout slow carb; rice 1× today) | ~195 | ~4 | ~0.6 | ~43.5 | ~3 |
+| Parmesan 10 g, dusted over the hot bowl | ~40 | ~3.6 | ~2.7 | ~0.4 | ~160 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Collagen sour shot (fiber first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | ~2 | ~110 |
+| Fish oil cap #1 | ~10 | 0 | ~1 | 0 | 0 |
+| **Breakfast card** | **~619** | **~63.5** | ~7.6 | ~59.9 | **~393** |
+
+_SENT 07:42 → thread. Post-Push recovery build (rice+protein+collagen ≤90 min ✓); breast #2 fires at breakfast so it can't get displaced again (Mon it never baked). 40+ P floor beaten WITHOUT eggs — eggs ~8 preserved for the post-exam catch-up dinner. Build rotation: Mon actual = eggs+wedges plate, Sun actual = yogurt bowl → today rice bowl ✓; chicken 2× (bfst+lunch halves), rice 1×, berries 1× — nothing 3×. Exam-day shape: normal lunch (breast half + pasta/potato — NOT rice) → light pre-exam plate ~4:45 (~350 kcal slow-carb + protein) → coffee + theanine ~6:00 → dinner = catch-up after 9 (3 eggs + patty/yogurt lever, Na-lean). Math audited in terminal: 247+195+40+57+70+10 = 619 / P 37.2+4+3.6+0.7+18 = 63.5 / Na 120+3+160+110 = 393 ✓. PROJECTED CLOSE ~180–186 P ✓ (lunch 47.4 + pre-exam 20.6 + dinner 57.5) / low path 141.5 = catch-up flag only if two anchors slip / Na day proj ~1,180 (Mon ~2,840 → today pulls the weekly avg) / added sugar 0 at breakfast. Post-cook whole-breast weight ask (3rd ask standing)._
 ### 2026-12-14 (Mon) — 🔴 REST + EXAM DAY (MATH 217 final 10:30–12:30) — Lunch — CARD (post-exam parm-pasta chicken bowl — breast other half + plain pasta + parm; rice 2× already)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
