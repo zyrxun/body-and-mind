@@ -1766,6 +1766,17 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 **MONDAY FINAL (REVISED — breakfast reported retroactively Tue): ~2,158 kcal / ~130.8 P ✗ MISS (39 short) / Na ~2,840 / added sugar ~16 g (3 marshmallows)**
 _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. Monday's miss: breakfast WAS eaten (2 eggs + 200 g wedges = 318/17.1 P) but went unreported until Tuesday — the ledger only knows what gets said. ~39 P short with breast #2 due Tuesday: erased by tomorrow._
 
+### 2026-12-15 (Tue) — Lunch — CARD OUT (Cane's 3-Finger Combo chosen over Thai — official macros pulled)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 3 chicken fingers (1.9 oz each) | ~380 | ~36 | ~18 | ~16 | ~690 |
+| Crinkle fries, 5.1 oz | ~420 | ~5 | ~21 | ~53 | ~320 |
+| Texas toast, 1 slice | ~280 | ~5 | ~9 | ~34 | ~490 |
+| Cane's sauce, 1.5 oz | ~190 | 0 | ~18 | ~6 | ~570 |
+| **Lunch card (3-Finger Combo, no drink)** | **~1,270 official (incl. drink slot) / ~1,270 without sweet tea** | **~46** | ~66 | ~109 | **~2,070** |
+
+_OFFICIAL NUMBERS (raisingcanes.com): 3-Finger Combo 1,050 kcal / 46 P / Na 1,820 (with reg. lemonade slot per menu build); Box Combo 1,270 / 70 P / Na 2,360. Per-finger: 130 kcal / 12 P / Na 230. THE CHOICE: Cane's (closer) vs Thai (further walk, ~750/38 P lighter). VERDICT: 3-Finger Combo — 46 P > 38 P, and the walk deficit is trivial vs the protein surplus. ORDER HINTS: extra sauce is +190/+570 Na — skip; Box Combo only if a second miss-day can't be afforded. TONIGHT: breast #2 (~88 P) + eggs → day ~170 GREEN, Monday's miss erased._
+
 ### 2026-12-14 (Mon) — Lunch — EATEN OUT (Jamaican Jerk Pit jerk pork lunch special + 8 oz cappuccino — ~est ±15%, no published macros)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
