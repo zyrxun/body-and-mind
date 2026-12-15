@@ -1766,7 +1766,14 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 **MONDAY FINAL (REVISED — breakfast reported retroactively Tue): ~2,158 kcal / ~130.8 P ✗ MISS (39 short) / Na ~2,840 / added sugar ~16 g (3 marshmallows)**
 _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. Monday's miss: breakfast WAS eaten (2 eggs + 200 g wedges = 318/17.1 P) but went unreported until Tuesday — the ledger only knows what gets said. ~39 P short with breast #2 due Tuesday: erased by tomorrow._
 
-### 2026-12-15 (Tue) — Lunch — EATEN (Cane's: box meal + 1 extra tender — read as 3-Finger Combo + 1 finger = 4 fingers + fries + toast + sauce)
+### 2026-12-15 (Tue) — Breakfast — EATEN (2 eggs + potatoes 130 g — reported real-time ✓)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 2 eggs | ~140 | ~12.6 | ~10 | ~1 | ~140 |
+| Potatoes, 130 g (wedges-style) | ~115 | ~2.9 | ~4 | ~29 | ~60 |
+| **Breakfast actual** | **~255** | **~15.5** | ~14 | ~30 | **~200** |
+
+_TUESDAY RUNNING: ~1,655 kcal / ~73.5 P / Na ~2,500 (breakfast reported same-day — two-day retro streak broken ✓). Cane's lunch (4 fingers, no box-save) + this = the big-eat day. Close: breast #2 ~287 g → day ~2,246 / ~162.4 P — just under window (7.6 short), +3rd egg or yogurt 150 g closes it GREEN. Na-lean close owed (~2,800 day). Drain: beef done ✓, breast #2 fires tonight, patties Fri._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 4 chicken fingers (3-FG combo + 1 extra) | ~510 | ~48 | ~24 | ~21 | ~920 |
