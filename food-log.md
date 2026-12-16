@@ -1776,7 +1776,7 @@ _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with
 | **Dinner actual** | **~1,047** | **~39** | ~49 | ~108 | **~1,535** |
 
 **TUESDAY FINAL (as reported): ~2,002 kcal / ~83.5 P ✗ MISS (86.5 short — breast #2 did NOT fire) / Na ~2,885 / added sugar ~12 g**
-_TUESDAY SNACK CLEARANCE (20:05): breakfast WAS logged (2 eggs + 130 g potatoes = 255/15.5 P, real-time). Night snack options from drain stock — protein-first, Na-lean (day at ~2,885): **yogurt 300 g (~185/10.6 P)** or **2-3 hard/scrambled eggs (~270/25 P)**. No salted anything, no chocolate (12 g used, cap holds but the day needs protein not sugar). Best: yogurt + 1-2 eggs together (~400/33 P) → day ~2,400/116 P — still a miss day but the gap shrinks and Wednesday's breast does the erasing._
+_TUESDAY SNACK (20:05, logged real-time ✓): A2 yogurt 220 g + blueberries 50 g + honey ~10 g = **193 / 8.1 P** → **TUESDAY FINAL: ~2,195 kcal / ~91.6 P ✗ MISS (78.4 short) / Na ~2,975 / added sugar ~20 g (cap holds)**. The snack was the comfort pick, not the protein pick — eggs would have tripled the P. Two miss days (Mon 130.8, Tue 91.6) both share the root cause: the protein anchor kept sliding while carbs/sweets filled the gaps. WEDNESDAY'S MANDATE: breast #2 (~88 P) MUST fire, breakfast = eggs + yogurt 300 g, window or bust._
 
 ### 2026-12-15 (Tue) — Breakfast — EATEN (2 eggs + potatoes 130 g — reported real-time ✓)
 | Item | kcal | Protein | F | C | Na (mg) |
