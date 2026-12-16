@@ -1777,7 +1777,18 @@ _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with
 
 _EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb rice + eggs, no heavy fat, zero added sugar. 2-egg variant if only 2 left (count STILL owed): 359/18.9 P/Na 303. bfst uneaten? → double the rice now (+130). Coffee + theanine ~12:00. PROJECTION (bfst card 589/45.3/Na 481 assumed eaten): running 1,018 / 70.6 P / Na 854. Close A (morning pre-commit: 2 patties + A2 300 g + rice) = 1,680 / ~128 P ✗ CATCH-UP. **LEDGER CORRECTION: breast #2 did NOT fire Tue** (Tue final 83.5 P miss — dinner was Cane's half + bun, no breast) despite stock line above saying "SPENT Tue" — state UNKNOWN (baked-Tue-AM per card instruction, or still raw); close B (breast ~240 g cooked + A2 + rice) = 1,824 / ~158 P / Na ~1,210 ✓ under cap even on a 3rd post-heavy day. Whey break-glass legal today per 11-11 rule (projection fails, no other tool): +½ scoop → ~170 / +1 scoop → ~182 — his call._
 
-### 2026-12-16 (Wed) — Lunch — CARD OUT (Chinese restaurant: 爆炒牛肉 chosen over 红烧肉)
+### 2026-12-16 (Wed) — Breakfast — EATEN (breast #2 + udon noodles — the anchor FIRED at breakfast this time) + Lunch SWAP (红烧肉 taken after all)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Chicken breast #2, ~300 g cooked (est — weight not reported) | ~618 | ~93 | ~6 | 0 | ~290 |
+| Udon noodles (Bansyu kit, no soup sachet), ~100 g dry | ~350 | ~9 | ~1 | ~77 | ~5 |
+| **Breakfast actual** | **~968** | **~102** | ~7 | ~77 | **~295** |
+| 红烧肉 (pork belly) + rice — the swap | ~650 | ~16 | ~55 | ~60 | ~900 |
+| **WEDNESDAY RUNNING** | **~1,618** | **~118** | ~62 | ~137 | **~1,195** |
+
+_THE MORNING SWAP THAT WORKED: breast #2 fired AT BREAKFAST — the anchor slot he's been missing all week, finally honored, +102 P before noon. The udon kit noodles went in without the soup sachet (as ruled). THEN the lunch swap: 红烧肉 (pork belly) over the 爆炒牛肉 card — his logic: lamb hotpot tonight is very lean, so the fat slot goes to lunch. ACCEPTED — fat-balancing across the day is a legitimate move; the pork belly's 55 g fat is the day's fat budget spent deliberately, not a slide. Wed still needs ~50 P from hotpot night: 200 g lamb slices (44 P) + egg in broth closes ~168-175 GREEN._
+
+### 2026-12-16 (Wed) — Lunch — CARD OUT (superseded — the 红烧肉 swap won, see Breakfast+EATEN above)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 爆炒牛肉 (flash-fried beef w/ peppers/onion) + rice | ~700 | ~38 | ~30 | ~60 | ~900 |
