@@ -1766,6 +1766,17 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 **MONDAY FINAL (REVISED — breakfast reported retroactively Tue): ~2,158 kcal / ~130.8 P ✗ MISS (39 short) / Na ~2,840 / added sugar ~16 g (3 marshmallows)**
 _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. Monday's miss: breakfast WAS eaten (2 eggs + 200 g wedges = 318/17.1 P) but went unreported until Tuesday — the ledger only knows what gets said. ~39 P short with breast #2 due Tuesday: erased by tomorrow._
 
+### 2026-12-16 (Wed) — EXAM DAY (EECS 281 final 1–3 PM) — Lunch — CARD (exam-light garlic-parm rice bowl + eggs — eat ~11:15, light+slow+protein, Na-lean 3rd day)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Rice, 100 g cooked | ~130 | ~2.7 | ~0.3 | ~29 | ~2 |
+| Eggs ×3, garlic-pepper, 1 tsp oil | ~250 | ~19 | ~19.5 | ~1 | ~210 |
+| Parmesan, 10 g | ~39 | ~3.6 | ~2.6 | ~0.3 | ~161 |
+| Fish oil cap #2 of 3 | ~10 | 0 | ~1 | 0 | 0 |
+| **Lunch card** | **~429** | **~25.3** | ~23.4 | ~30.3 | **~373** |
+
+_EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb rice + eggs, no heavy fat, zero added sugar. 2-egg variant if only 2 left (count STILL owed): 359/18.9 P/Na 303. bfst uneaten? → double the rice now (+130). Coffee + theanine ~12:00. PROJECTION (bfst card 589/45.3/Na 481 assumed eaten): running 1,018 / 70.6 P / Na 854. Close A (morning pre-commit: 2 patties + A2 300 g + rice) = 1,680 / ~128 P ✗ CATCH-UP. **LEDGER CORRECTION: breast #2 did NOT fire Tue** (Tue final 83.5 P miss — dinner was Cane's half + bun, no breast) despite stock line above saying "SPENT Tue" — state UNKNOWN (baked-Tue-AM per card instruction, or still raw); close B (breast ~240 g cooked + A2 + rice) = 1,824 / ~158 P / Na ~1,210 ✓ under cap even on a 3rd post-heavy day. Whey break-glass legal today per 11-11 rule (projection fails, no other tool): +½ scoop → ~170 / +1 scoop → ~182 — his call._
+
 ### 2026-12-15 (Tue) — Dinner — EATEN (Cane's other half + 85 g wedges + toasted PF bun + 3 Hershey pieces — breast #2 NOT reported)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
