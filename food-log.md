@@ -1776,7 +1776,7 @@ _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with
 | **Dinner actual** | **~1,047** | **~39** | ~49 | ~108 | **~1,535** |
 
 **TUESDAY FINAL (as reported): ~2,002 kcal / ~83.5 P ✗ MISS (86.5 short — breast #2 did NOT fire) / Na ~2,885 / added sugar ~12 g**
-_THE BREAST STANDS UNFIRED — dinner was reheated Cane's + wedges + a bun + chocolate, and breast #2 is STILL in the fridge untouched. Drain board: breast #2 → Wed, eggs ~7, patties ×4 Fri, A2 yogurt. Wednesday MUST be breast day (~88 P) + eggs or Wednesday misses too. If the breast did get eaten tonight, report the weight — the ledger's Tuesday would jump to ~2,593 / ~172.4 P GREEN. The Hershey pieces = treat slot again (12 g, cap holds). The bun that 'was gone' reappearing = count what's actually in the fridge, not memory._
+_TUESDAY SNACK CLEARANCE (20:05): breakfast WAS logged (2 eggs + 130 g potatoes = 255/15.5 P, real-time). Night snack options from drain stock — protein-first, Na-lean (day at ~2,885): **yogurt 300 g (~185/10.6 P)** or **2-3 hard/scrambled eggs (~270/25 P)**. No salted anything, no chocolate (12 g used, cap holds but the day needs protein not sugar). Best: yogurt + 1-2 eggs together (~400/33 P) → day ~2,400/116 P — still a miss day but the gap shrinks and Wednesday's breast does the erasing._
 
 ### 2026-12-15 (Tue) — Breakfast — EATEN (2 eggs + potatoes 130 g — reported real-time ✓)
 | Item | kcal | Protein | F | C | Na (mg) |
