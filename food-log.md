@@ -1777,7 +1777,8 @@ _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with
 
 _EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb rice + eggs, no heavy fat, zero added sugar. 2-egg variant if only 2 left (count STILL owed): 359/18.9 P/Na 303. bfst uneaten? → double the rice now (+130). Coffee + theanine ~12:00. PROJECTION (bfst card 589/45.3/Na 481 assumed eaten): running 1,018 / 70.6 P / Na 854. Close A (morning pre-commit: 2 patties + A2 300 g + rice) = 1,680 / ~128 P ✗ CATCH-UP. **LEDGER CORRECTION: breast #2 did NOT fire Tue** (Tue final 83.5 P miss — dinner was Cane's half + bun, no breast) despite stock line above saying "SPENT Tue" — state UNKNOWN (baked-Tue-AM per card instruction, or still raw); close B (breast ~240 g cooked + A2 + rice) = 1,824 / ~158 P / Na ~1,210 ✓ under cap even on a 3rd post-heavy day. Whey break-glass legal today per 11-11 rule (projection fails, no other tool): +½ scoop → ~170 / +1 scoop → ~182 — his call._
 
-### 2026-12-16 (Wed) — Breakfast — EATEN (breast #2 + udon noodles — the anchor FIRED at breakfast this time) + Lunch SWAP (红烧肉 taken after all)
+### 2026-12-16 (Wed) — Hotpot dipping sauce — RULING (lean build after the pork-belly lunch)
+_THE SAUCE: lean-lamb day after a 55 g-fat pork belly lunch → LEAN BUILD: **1 tbsp black vinegar (陈醋) + 1 tsp light soy + minced garlic + scallion + ginger + a few drops chili oil = ~320 mg Na / ~25 kcal.** The classic 麻酱 sesame-paste build (~350 kcal / ~600 mg Na for the full stack) sits OUT tonight — that's the fat-on-fat mistake. The vinegar-garlic cut is the Northern lamb pairing anyway: acid + raw garlic sharpens lamb better than sesame paste dulls it. Sauce discipline: mix once, dip briefly, don't drink it._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Chicken breast #2, ~300 g cooked (est — weight not reported) | ~618 | ~93 | ~6 | 0 | ~290 |
