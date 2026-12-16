@@ -1776,7 +1776,7 @@ _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with
 | **Dinner actual** | **~1,047** | **~39** | ~49 | ~108 | **~1,535** |
 
 **TUESDAY FINAL (as reported): ~2,002 kcal / ~83.5 P ✗ MISS (86.5 short — breast #2 did NOT fire) / Na ~2,885 / added sugar ~12 g**
-_TUESDAY SNACK (20:05, logged real-time ✓): A2 yogurt 220 g + blueberries 50 g + honey ~10 g = **193 / 8.1 P** → **TUESDAY FINAL: ~2,195 kcal / ~91.6 P ✗ MISS (78.4 short) / Na ~2,975 / added sugar ~20 g (cap holds)**. The snack was the comfort pick, not the protein pick — eggs would have tripled the P. Two miss days (Mon 130.8, Tue 91.6) both share the root cause: the protein anchor kept sliding while carbs/sweets filled the gaps. WEDNESDAY'S MANDATE: breast #2 (~88 P) MUST fire, breakfast = eggs + yogurt 300 g, window or bust._
+_TUESDAY SNACK #2 (late night, tired/bad sleep): instant-noodle request → the millet & brown-rice noodle cakes ARE instant noodles in his pantry (Lotus Foods, USDA-verified): **343 kcal/100 g dry / ~11.4 P / 0 mg Na / 0 sugar** — the Na-free ramen. Approved as a DRAIN item if that's the stock: 1 cake (70 g dry) = ~240 kcal / 8 P / Na ~36 mg, broth-style warm bowl aids sleep (carbs → serotonin pathway). If he means a STORE ramen pack: NO — the seasoning packet is a 1,500–1,800 mg Na bomb on a day already at ~2,975. Late-day carbs on a short-sleep night = fine, no guilt. Day closes ~2,435 / ~100 P._
 
 ### 2026-12-15 (Tue) — Breakfast — EATEN (2 eggs + potatoes 130 g — reported real-time ✓)
 | Item | kcal | Protein | F | C | Na (mg) |
