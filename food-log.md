@@ -1766,6 +1766,18 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 **MONDAY FINAL (REVISED — breakfast reported retroactively Tue): ~2,158 kcal / ~130.8 P ✗ MISS (39 short) / Na ~2,840 / added sugar ~16 g (3 marshmallows)**
 _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. Monday's miss: breakfast WAS eaten (2 eggs + 200 g wedges = 318/17.1 P) but went unreported until Tuesday — the ledger only knows what gets said. ~39 P short with breast #2 due Tuesday: erased by tomorrow._
 
+### 2026-12-15 (Tue) — Dinner — EATEN (Cane's other half + 85 g wedges + toasted PF bun + 3 Hershey pieces — breast #2 NOT reported)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Cane's half #2 (2 fingers + fries + toast + sauce, reheated) | ~700 | ~29 | ~35 | ~55 | ~1,150 |
+| Potato wedges, 85 g | ~77 | ~2 | ~3 | ~15 | ~40 |
+| Pepperidge Farm bun, toasted | ~160 | ~6 | ~5 | ~26 | ~310 |
+| 3 Hershey milk chocolate pieces | ~110 | ~2 | ~6 | ~12 | ~35 |
+| **Dinner actual** | **~1,047** | **~39** | ~49 | ~108 | **~1,535** |
+
+**TUESDAY FINAL (as reported): ~2,002 kcal / ~83.5 P ✗ MISS (86.5 short — breast #2 did NOT fire) / Na ~2,885 / added sugar ~12 g**
+_THE BREAST STANDS UNFIRED — dinner was reheated Cane's + wedges + a bun + chocolate, and breast #2 is STILL in the fridge untouched. Drain board: breast #2 → Wed, eggs ~7, patties ×4 Fri, A2 yogurt. Wednesday MUST be breast day (~88 P) + eggs or Wednesday misses too. If the breast did get eaten tonight, report the weight — the ledger's Tuesday would jump to ~2,593 / ~172.4 P GREEN. The Hershey pieces = treat slot again (12 g, cap holds). The bun that 'was gone' reappearing = count what's actually in the fridge, not memory._
+
 ### 2026-12-15 (Tue) — Breakfast — EATEN (2 eggs + potatoes 130 g — reported real-time ✓)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
