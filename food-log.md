@@ -1766,6 +1766,19 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 **MONDAY FINAL (REVISED — breakfast reported retroactively Tue): ~2,158 kcal / ~130.8 P ✗ MISS (39 short) / Na ~2,840 / added sugar ~16 g (3 marshmallows)**
 _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. Monday's miss: breakfast WAS eaten (2 eggs + 200 g wedges = 318/17.1 P) but went unreported until Tuesday — the ledger only knows what gets said. ~39 P short with breast #2 due Tuesday: erased by tomorrow._
 
+### 2026-12-17 (Thu) — EXAM DAY (DATASCI 101 final 1:30 PM) — Breakfast — CARD (garlic-pepper kumara-hash + 4-egg scramble + parm + sour shot — exam shape, Prime can = post-exam bridge)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Eggs ×4, garlic-pepper scramble | ~280 | ~25.2 | ~21 | ~1 | ~280 |
+| Kumara, 300 g raw → ~210 g baked hash | ~189 | ~4.2 | ~0.6 | ~43.5 | ~30 |
+| Parmesan, 10 g | ~39 | ~3.6 | ~2.6 | ~0.3 | ~161 |
+| Olive oil, 1 tsp | ~40 | 0 | ~4.5 | 0 | 0 |
+| Sour shot (collagen 2 scoops + fiber + ACV + lemon) | ~70 | ~18 | 0 | ~5 | ~110 |
+| Fish oil cap #1 of 3 | ~10 | 0 | ~1 | 0 | 0 |
+| **Breakfast card (audited)** | **~628** | **~51.0** | ~29.7 | ~49.8 | **~581** |
+
+_EXAM SHAPE (T=1:30 PM): light lunch ~11:30 → coffee+theanine 12:30 → lamb hotpot dinner finally fires (drain plan: never happened Wed — Steak n Shake chaos instead, Na-lean water+ginger/scallion broth, vinegar-garlic dip, no packets). 3-egg fallback = 558/44.7 P/Na 511 (egg count STILL owed — the 1–2 dozen from the Chinese-grocery run unverified). PROJECTION (audited): 628/51 + lunch ~350/20 + hotpot lamb 300 g + 2 eggs + veg ~930/82.6 + Prime can 150/32 = **~2,058 kcal / ~185.6 P ✓ / Na ~1,231** — 4th lean day (Mon 2,840 / Tue 2,885 / Wed ~3,400). W/o Prime can → ~154 ✗ catch-up → 2-3 eggs at dinner close it. Post-exam protection = the Wed lesson: Prime can in the bag BEFORE leaving. Zero added sugar today (Wed ran 62 g = 2× cap); dessert tonight = max 3 tangyuan, no brown sugar. Sent as msg 1583101342107303957._
+
 ### 2026-12-16 (Wed) — EXAM DAY (EECS 281 final 1–3 PM) — Lunch — CARD (exam-light garlic-parm rice bowl + eggs — eat ~11:15, light+slow+protein, Na-lean 3rd day)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
