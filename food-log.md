@@ -1766,6 +1766,17 @@ _SATURDAY RUNNING: ~1,271 kcal / ~137.9 P — the 89-P breast announces the reco
 **MONDAY FINAL (REVISED — breakfast reported retroactively Tue): ~2,158 kcal / ~130.8 P ✗ MISS (39 short) / Na ~2,840 / added sugar ~16 g (3 marshmallows)**
 _DRAIN PLAN RESHUFFLE: beef ½ #2 was scheduled Thu — he fired it tonight with bun+cheese+wedges. The stock now: **breast #2 (untouched — Mon-Tue slot still owed), eggs ~8, patties ×4, A2 yogurt.** New shape: Tue-Wed = breast #2, Thu = eggs/yogurt gap day, Fri = patties ×2 (+×2 Sat?), cleanout before departure. Monday's miss: breakfast WAS eaten (2 eggs + 200 g wedges = 318/17.1 P) but went unreported until Tuesday — the ledger only knows what gets said. ~39 P short with breast #2 due Tuesday: erased by tomorrow._
 
+### 2026-12-17 (Thu) — EXAM DAY (DATASCI 101 final 1:30 PM) — Lunch — CARD (udon egg-drop bowl — exam-light, Na-lean day 4; sent 11:08, msg 1583154029679222827)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Udon, 1 block ~100 g dry, NO sachet | ~350 | ~9 | ~1 | ~77 | ~5 |
+| Eggs ×2, drop-style in the hot broth | ~140 | ~12.6 | ~20 | ~1 | ~140 |
+| Scallion + garlic + black pepper, no soy | 0 | 0 | 0 | 0 | 0 |
+| Fish oil cap #2 of 3 | ~10 | 0 | ~1 | 0 | 0 |
+| **Lunch card (audited)** | **~500** | **~21.6** | ~22 | ~78 | **~145** |
+
+_EXAM SHAPE (T=1:30): soup build ≠ breakfast's kumara-hash plate (variety ✓, also ≠ Wed's rice-bowl lunch), liquid volume sits light for the seat. Eat by ~11:30 → coffee+theanine ~12:30 → caffeine peak on the 1:30 start. Fallbacks: 1 egg = ~430/15.3 P/Na 75 · bfst skipped = +2 eggs here → ~640/34.2 P/Na 285. RUNNING (bfst card 628/51.0/Na 581 assumed eaten): **~1,128 kcal / ~72.6 P / Na ~726**. PROJECTION (audited): + lamb hotpot ~930/82.6 P/Na ~470 + Prime 150/32/Na 80 = **~2,208 kcal / ~187.2 P ✓ / Na ~1,276** — 4th lean day holds (Mon 2,840 / Tue 2,885 / Wed ~3,400); zero added sugar until the ≤3-tangyuan dessert slot. Prime can in the bag BEFORE leaving (the Wed lesson). Udon kit drains with this block (Wed bfst used the first, sachets stay dead — Na bomb ruled 12-15)._
+
 ### 2026-12-17 (Thu) — EXAM DAY (DATASCI 101 final 1:30 PM) — Breakfast — CARD (garlic-pepper kumara-hash + 4-egg scramble + parm + sour shot — exam shape, Prime can = post-exam bridge)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
