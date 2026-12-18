@@ -1790,6 +1790,19 @@ _EXAM SHAPE (T=1:30): soup build ≠ breakfast's kumara-hash plate (variety ✓,
 
 _EXAM SHAPE (T=1:30 PM): light lunch ~11:30 → coffee+theanine 12:30 → lamb hotpot dinner finally fires (drain plan: never happened Wed — Steak n Shake chaos instead, Na-lean water+ginger/scallion broth, vinegar-garlic dip, no packets). 3-egg fallback = 558/44.7 P/Na 511 (egg count STILL owed — the 1–2 dozen from the Chinese-grocery run unverified). PROJECTION (audited): 628/51 + lunch ~350/20 + hotpot lamb 300 g + 2 eggs + veg ~930/82.6 + Prime can 150/32 = **~2,058 kcal / ~185.6 P ✓ / Na ~1,231** — 4th lean day (Mon 2,840 / Tue 2,885 / Wed ~3,400). W/o Prime can → ~154 ✗ catch-up → 2-3 eggs at dinner close it. Post-exam protection = the Wed lesson: Prime can in the bag BEFORE leaving. Zero added sugar today (Wed ran 62 g = 2× cap); dessert tonight = max 3 tangyuan, no brown sugar. Sent as msg 1583101342107303957._
 
+### 2026-12-18 (Fri) — 🔴 REST + CARB-LOAD (post-finals — last final was Thu; drain week D-3, burger finale tonight) — Breakfast — CARD (garlic-pepper 5-egg FOLDED omelette + parm + berries + sour shot — carbs light by design, dinner carries the load)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 5 eggs, FOLDED omelette (≠ Thu's hash-scramble), garlic + black pepper, NO salt | ~350 | ~31.5 | ~25 | ~1.7 | ~350 |
+| Parmesan, 10 g, melted through + dusted on top (if jar lives) | ~39 | ~3.6 | ~2.6 | ~0.3 | ~161 |
+| Olive oil, 1 tsp (waiver, pan) | ~40 | 0 | ~4.5 | 0 | 0 |
+| Blueberries, 100 g side | ~57 | ~0.7 | ~0.6 | ~14 | 0 |
+| Collagen sour shot (fiber first + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | ~2 | ~110 |
+| Fish oil cap #1 of 3 | ~10 | 0 | ~1 | 0 | 0 |
+| **Breakfast card (audited)** | **~566** | **~53.8** | ~33.7 | ~18 | **~621** |
+
+_SENT 07:45 → thread. EATEN pending. Context: exams DONE (DATASCI 101 Thu 1:30 was the LAST final) → first free day; Fri 🔴 rest + carb-load, dinner = biggest carb meal (pasta/potato beside the patty finale, day C ~150-160 — breakfast deliberately C-light ~18). Thu actuals UNREPORTED (bfst 628/51 + lunch 500/21.6 + hotpot night all EATEN pending — lamb state unknown: fired Thu or still frozen). Build rotation: Thu bfst = kumara-hash + scrambled → today FOLDED omelette ✓; berries 1×; parm 1× (condiment, 2nd day running OK). EGG GUARD: 5 spent here → lunch/dinner rotate NON-egg protein (lamb / A2 tubs / patties). PROJECTION (audited): mid ~188.8 ✓ (lunch ~50 + burger finale 4 patties ~85); 2-patty finale → ~156 ✗ catch-up → A2 300 g (+10.6) and/or Prime can (+32) close it (~199 both, over-top legal). Day ~2,050 incl. finale; Na ~621 + lunch ~300 + burger ~450 ≈ 1,370 — hair over cap but Thu ran lean ~1,230, weekly frame holds (salt on patty OUTSIDE only, ketchup-light). DRAIN tonight: patties ×4 finale + brioche bun count + lamb hotpot status. Standing asks: Thursday report + egg count owed. Math audited in terminal: 350+39+40+57+70+10 = 566 / P 31.5+3.6+0.7+18 = 53.8 / Na 350+161+110 = 621 ✓; 3-egg fallback 426/41.2 P/Na 481._
+
 ### 2026-12-16 (Wed) — EXAM DAY (EECS 281 final 1–3 PM) — Lunch — CARD (exam-light garlic-parm rice bowl + eggs — eat ~11:15, light+slow+protein, Na-lean 3rd day)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
