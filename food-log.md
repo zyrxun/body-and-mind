@@ -1818,7 +1818,7 @@ _EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb ri
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Leftover pork belly + rice, 70 g cooked | ~440 | ~10 | ~30 | ~40 | ~450 |
-| El Tapatio #14 pollo asado burrito combinacion (grilled chicken + guac + salsa) | ~750 | ~40 | ~25 | ~80 | ~1,400 |
+| El Tapatio #14 combination plate (CORRECTED per user: 1 enchilada + 1 burrito + 1 taquito combo — not the pollo asado burrito listed online) | ~800 | ~35 | ~30 | ~90 | ~1,500 |
 | **THURSDAY (estimated)** | **~1,190** | **~50** | ~55 | ~120 | **~1,850** |
 
 _THURSDAY retro-logged Fri morning: a light day — 50 P total, the leftover pork belly finished (drain ✓) and the #14 was grilled chicken (the lean pick on that menu). No breakfast reported, hotpot STILL unfired (lamb in freezer since Wed). FRIDGE AT T-1: lamb slices frozen ✓, eggs ~6, patties ×4, A2 yogurt, udon kit, jiuniang base. Today's (Fri) shape: patties or lamb hotpot + eggs, ~170 P to close green before Saturday's travel-eve cleanout._
