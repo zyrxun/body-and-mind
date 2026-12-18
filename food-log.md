@@ -1814,6 +1814,15 @@ _SENT 07:45 → thread (msg 1583463806007517207). EATEN pending. Context: exams 
 
 _EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb rice + eggs, no heavy fat, zero added sugar. 2-egg variant if only 2 left (count STILL owed): 359/18.9 P/Na 303. bfst uneaten? → double the rice now (+130). Coffee + theanine ~12:00. PROJECTION (bfst card 589/45.3/Na 481 assumed eaten): running 1,018 / 70.6 P / Na 854. Close A (morning pre-commit: 2 patties + A2 300 g + rice) = 1,680 / ~128 P ✗ CATCH-UP. **LEDGER CORRECTION: breast #2 did NOT fire Tue** (Tue final 83.5 P miss — dinner was Cane's half + bun, no breast) despite stock line above saying "SPENT Tue" — state UNKNOWN (baked-Tue-AM per card instruction, or still raw); close B (breast ~240 g cooked + A2 + rice) = 1,824 / ~158 P / Na ~1,210 ✓ under cap even on a 3rd post-heavy day. Whey break-glass legal today per 11-11 rule (projection fails, no other tool): +½ scoop → ~170 / +1 scoop → ~182 — his call._
 
+### 2026-12-18 (Thu) — retro-logged Fri: Lunch (leftover 红烧肉 + 70 g rice) + Dinner (El Tapatio #14 Pollo Asado Burrito Combinacion)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Leftover pork belly + rice, 70 g cooked | ~440 | ~10 | ~30 | ~40 | ~450 |
+| El Tapatio #14 pollo asado burrito combinacion (grilled chicken + guac + salsa) | ~750 | ~40 | ~25 | ~80 | ~1,400 |
+| **THURSDAY (estimated)** | **~1,190** | **~50** | ~55 | ~120 | **~1,850** |
+
+_THURSDAY retro-logged Fri morning: a light day — 50 P total, the leftover pork belly finished (drain ✓) and the #14 was grilled chicken (the lean pick on that menu). No breakfast reported, hotpot STILL unfired (lamb in freezer since Wed). FRIDGE AT T-1: lamb slices frozen ✓, eggs ~6, patties ×4, A2 yogurt, udon kit, jiuniang base. Today's (Fri) shape: patties or lamb hotpot + eggs, ~170 P to close green before Saturday's travel-eve cleanout._
+
 ### 2026-12-16 (Wed) — Dinner — EATEN (Steak n Shake 4-meal deal: garlic burger + fries, ½ Christmas shake, gingerbread house piece, 1.5 servings Doritos, 1 Pop-Tart, Prime protein drink) — the lamb hotpot DIDN'T happen
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
