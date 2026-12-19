@@ -1843,18 +1843,17 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | Honey, ~10 g est | ~31 | 0 | 0 | ~8 | 0 |
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
-### 2026-12-20 (Sat) — Lunch — EATEN (Moses Mexican: steak stack + cheese + chipotle ranch + beans + brown rice) — the hotpot slipped AGAIN
+### 2026-12-20 (Sat) — Lunch — EATEN (Moe's Southwest Grill THE STACK, steak + cheese + chipotle ranch + beans + brown rice — official base + add-ons) — the hotpot slipped AGAIN
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
-| Steak, ~4 oz grilled | ~200 | ~26 | ~10 | 0 | ~150 |
-| Stack tortillas ×2 (quesadilla-style) | ~300 | ~8 | ~9 | ~44 | ~600 |
-| Cheese added | ~90 | ~5 | ~7 | ~1 | ~180 |
-| Beans | ~120 | ~7 | ~1 | ~22 | ~240 |
-| Brown rice | ~120 | ~2.5 | ~1 | ~25 | ~5 |
-| Chipotle ranch | ~120 | ~1 | ~12 | ~2 | ~380 |
-| **Lunch actual (est ±15%, no published macros)** | **~950** | **~49.5** | ~40 | ~94 | **~1,855** |
+| Moe's The Stack w/ steak (official standard build) | ~780 | ~41 | ~35 | ~75 | ~2,055 |
+| + beans add-on | ~130 | ~7 | ~1 | ~22 | ~260 |
+| + brown rice add-on | ~130 | ~2.5 | ~1 | ~25 | ~5 |
+| + cheese add-on | ~100 | ~6 | ~8 | ~1 | ~180 |
+| + chipotle ranch | ~120 | ~1 | ~12 | ~2 | ~380 |
+| **Lunch actual (official base, ±est adds)** | **~1,260** | **~57.5** | ~57 | ~125 | **~2,880** |
 
-_THE HOTPOT SLIPPED AGAIN — Mexican called louder. Steak + beans + rice is legit protein work (49.5 P) but the chipotle ranch is a fat+salt sauce (~380 mg Na, 12 g fat) and the stack tortillas add 600. SAT RUNNING: ~1,440 / ~82.8 P / Na ~2,275. THE REAL DEADLINE: capsicums + napa cabbage die TONIGHT — hotpot fires for dinner or the veg goes to trash with nothing wasted but pride. Egg arithmetic updated: 11 eggs → 3 dinner + 2 Sunday + 4 boiled-for-road + 2 wherever-possible; the 2-in-hotpot slots shift to dinner._
+_THE HOTPOT SLIPPED AGAIN — Moe's called louder. The Stack is a double-tortilla quesadilla build; official base alone is 2,055 mg Na, his four add-ons stacked another ~825 → the single saltiest meal of the drain era (~2,880 mg). Protein is legit (57.5 P) but this lunch = the day's entire Na budget and then some. SAT RUNNING: ~1,750 / ~90.8 P / Na ~3,300. THE DEADLINE STANDS: capsicums + napa die TONIGHT — hotpot fires for dinner or the veg hits trash. Egg arithmetic: 11 eggs → 3 dinner + 2 Sunday + 4 boiled-for-road + 2 wherever. Tonight's pot must be the lean half-sachet build — the day's Na is already spent._
 
 ### 2026-12-19 (Sat) — 🟢 LEG A recovery + travel-eve drain (departs the 21st) — Lunch — CARD (post-Leg-A HOTPOT finally fires — lamb + napa + capsicums drain; sent 11:12, msg 1583879633558835372)
 | Item | kcal | Protein | F | C | Na (mg) |
