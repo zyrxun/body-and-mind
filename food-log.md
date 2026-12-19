@@ -1834,7 +1834,18 @@ _EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb ri
 
 _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust = 370 kcal/16 P/Na 990 per slice cheese-only; +pepperoni ≈ 400/17/1,000 — 3 slices = ~1,200 kcal, the entire day's Na in one order). York half sandwich adds ~19 P legit. LAMB RESOLUTION: freezer STAYS RUNNING (same place in January) → the lamb STAYS FROZEN — January hotpot night one, no cook-or-trash decision needed; drain scope = fridge items only (eggs/yogurt/buns). Also today: a Prime × Pop-Tart protein drink — LABEL-VERIFIED 150 kcal / 32 P / 3 g sugar — the single best protein-per-kcal item of the week. FRI RUNNING (dinner + drink): ~1,675 / ~101 P; with the 5-egg omelette card assumed fired: ~2,264 / ~146.3 P — near-window but ~24 short. Breakfast/lunch confirmation owed. Pizza night = treat night accepted; Saturday = cleanout + fly._
 
-### 2026-12-18 (Thu) — retro-logged Fri: Lunch (leftover 红烧肉 + 70 g rice) + Dinner (El Tapatio #14 combination plate)
+### 2026-12-19 (Fri) — FINAL day accounting (six eggs total: 4 breakfast + 2 lunch + 70 g rice + tomato paste)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Breakfast: 4-egg omelette (card said 5 — actual 4, total confirmed by user) | ~280 | ~25.2 | ~20 | ~2 | ~280 |
+| Lunch: 2 eggs + rice 70 g + tomato paste (negligible) | ~245 | ~14.6 | ~11 | ~25 | ~20 |
+| Prime × Pop-Tart protein drink (label: 150/32P/3g sugar) | ~150 | ~32 | ~3 | ~10 | ~80 |
+| Dinner: pizza ×3 + York pulled pork half (above) | ~1,525 | ~69 | ~67 | ~155 | ~3,650 |
+| **FRIDAY FINAL** | **~2,200** | **~140.8 ✗ (29 short)** | ~101 | ~192 | **~4,030** |
+| + Genius Gourmet Sparkling Protein, Citrus Frost (can shown; official 130/30P/0 sugar) | ~130 | ~30 | 0 | ~1 | ~100 |
+| **FRIDAY AMENDED** | **~2,330** | **~170.8 ✓ GREEN (by 0.8)** | ~101 | ~193 | **~4,130** |
+
+_FRIDAY CLOSE (amended after can photo): the Genius Gourmet Sparkling Protein Citrus Frost — official 130 kcal / 30 P / 0 sugar / 1 g carb per 355 ml (carbonated water + whey isolate + collagen + sucralose) — flipped the day: **170.8 P ✓ GREEN by 0.8**, the slimmest green in ledger history. Two protein drinks tonight (Prime × Pop-Tart + Genius) = 62 P of the day from cans. Na ~4,130 stays the week high (pizza owns it) — water tomorrow. EGGS: ~1 left; fridge purge nearly self-executing. SATURDAY (fly day): last egg + yogurt + buns, trash the rest, lamb + patties ride the freezer into January._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Leftover pork belly + rice, 70 g cooked | ~440 | ~10 | ~30 | ~40 | ~450 |
