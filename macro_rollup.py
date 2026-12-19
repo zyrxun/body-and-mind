@@ -90,16 +90,46 @@ def main():
         "",
         f"_Source: food-log.md day totals — run `python3 macro_rollup.py` after closing a day._",
         "",
-        "| Date | kcal | Protein g | Fat g | Carbs g | Na mg | P% | F% | C% | Source |",
-        "|---|---|---|---|---|---|---|---|---|---|",
+        "| Date | Tag | Carb band | Carbs g | Δ | kcal | Protein g | Fat g | Na mg | P% | F% | C% | Source |",
+        "|---|---|---|---|---|---|---|---|---|---|---|---|---|",
     ]
+    BANDS = {"🔴": (100, 120), "🟡": (160, 180), "🟢": (230, 250)}
+    tags = {}
+    tf = ROOT / "carb-cycle-tags.csv"
+    if tf.exists():
+        for r in csv.DictReader(tf.read_text().splitlines()):
+            tags[r["Date"]] = (r["Tag"], r.get("Source", ""))
     for date, (k, p, f, c, na, src) in days.items():
+        tag, tsrc = tags.get(date, ("❓", "untagged"))
+        lo, hi = BANDS.get(tag, (0, 0))
+        if lo:
+            delta = c - (lo + hi) / 2
+            verdict = "✓" if lo <= c <= hi else ("↑" if c > hi else "↓")
+            band_txt = f"{lo}-{hi} {verdict} ({delta:+.0f})"
+        else:
+            band_txt = "—"
         kcal_p = p * 4 / k * 100 if k else 0
         kcal_f = f * 9 / k * 100 if k else 0
         kcal_c = c * 4 / k * 100 if k else 0
         lines.append(
-            f"| {date} | ~{k:.0f} | ~{p:.1f} | ~{f:.0f} | ~{c:.0f} | ~{na:.0f} | {kcal_p:.0f}% | {kcal_f:.0f}% | {kcal_c:.0f}% | {src} |"
+            f"| {date} | {tag} | {band_txt} | ~{c:.0f} | | ~{k:.0f} | ~{p:.1f} | ~{f:.0f} | ~{na:.0f} | {kcal_p:.0f}% | {kcal_f:.0f}% | {kcal_c:.0f}% | {src} |"
         )
+
+    # lift-macro correlation: tagged lift days (🟢 hard / 🟡 light) vs 🔴 rest
+    lift_days = [(d, v) for d, v in days.items() if tags.get(d, ("",))[0] in ("🟢", "🟡")]
+    rest_days = [(d, v) for d, v in days.items() if tags.get(d, ("",))[0] == "🔴"]
+    if lift_days and rest_days:
+        def m(pairs, i):
+            return sum(v[1][i] for v in pairs) / len(pairs)
+        lines += [
+            "",
+            "## Lift-day vs rest-day macros (carb-cycle correlation)",
+            "",
+            f"- **Lift days (🟢🟡, n={len(lift_days)}):** carbs ~{m(lift_days,3):.0f} g · protein ~{m(lift_days,1):.1f} g · kcal ~{m(lift_days,0):.0f}",
+            f"- **Rest days (🔴, n={len(rest_days)}):** carbs ~{m(rest_days,3):.0f} g · protein ~{m(rest_days,1):.1f} g · kcal ~{m(rest_days,0):.0f}",
+            f"- **Carb differential:** {m(lift_days,3) - m(rest_days,3):+.0f} g on lift days",
+            "_Correlation matures as lift sessions get logged (tag = 🟢 hard / 🟡 light / 🔴 rest in carb-cycle-tags.csv). Next step: date-stamped lift performance from lifts/ CSVs → carb intake vs actual load moved._",
+        ]
 
     # weekly averages (last 7 days with data)
     recent = list(days.items())[-7:]
