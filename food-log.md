@@ -1843,7 +1843,18 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | Honey, ~10 g est | ~31 | 0 | 0 | ~8 | 0 |
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
-_DATE CORRECTION + STOCK CORRECTION: departure is TOMORROW (Sun Dec 21) — today is a full extra day. And the fridge was NOT drained: **11 more eggs** (the count has been chaos all week — Friday's '6 eggs' was real but the carton was deeper than estimated), **hotpot supplies, 2 capsicums, napa cabbage** to finish. HE'S DIGGING INTO HOTPOT FOR LUNCH — day 4 after purchase, it finally fires. CARD: lamb ~150 g (from frozen, 15 s swish — if the lamb fires today, January's hotpot goes patty-broth; his call, green light either way) + napa + capsicums + 2 eggs cracked in + half-sachet broth max = **~560 kcal / ~49 P / Na ~750**. VINEGAR-GARLIC DIP RULING STANDS (320 mg). EGG DRAIN PLAN (11 by Sunday morning): 2 in the hotpot + 3 with tonight's dinner + 2 in Sunday breakfast + **4 hard-boiled for the road** (they travel perfectly, airport protein). Udon kit shifts to dinner or stays for January — dry goods keep._
+### 2026-12-20 (Sat) — Lunch — EATEN (Moses Mexican: steak stack + cheese + chipotle ranch + beans + brown rice) — the hotpot slipped AGAIN
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Steak, ~4 oz grilled | ~200 | ~26 | ~10 | 0 | ~150 |
+| Stack tortillas ×2 (quesadilla-style) | ~300 | ~8 | ~9 | ~44 | ~600 |
+| Cheese added | ~90 | ~5 | ~7 | ~1 | ~180 |
+| Beans | ~120 | ~7 | ~1 | ~22 | ~240 |
+| Brown rice | ~120 | ~2.5 | ~1 | ~25 | ~5 |
+| Chipotle ranch | ~120 | ~1 | ~12 | ~2 | ~380 |
+| **Lunch actual (est ±15%, no published macros)** | **~950** | **~49.5** | ~40 | ~94 | **~1,855** |
+
+_THE HOTPOT SLIPPED AGAIN — Mexican called louder. Steak + beans + rice is legit protein work (49.5 P) but the chipotle ranch is a fat+salt sauce (~380 mg Na, 12 g fat) and the stack tortillas add 600. SAT RUNNING: ~1,440 / ~82.8 P / Na ~2,275. THE REAL DEADLINE: capsicums + napa cabbage die TONIGHT — hotpot fires for dinner or the veg goes to trash with nothing wasted but pride. Egg arithmetic updated: 11 eggs → 3 dinner + 2 Sunday + 4 boiled-for-road + 2 wherever-possible; the 2-in-hotpot slots shift to dinner._
 
 ### 2026-12-19 (Sat) — 🟢 LEG A recovery + travel-eve drain (departs the 21st) — Lunch — CARD (post-Leg-A HOTPOT finally fires — lamb + napa + capsicums drain; sent 11:12, msg 1583879633558835372)
 | Item | kcal | Protein | F | C | Na (mg) |
