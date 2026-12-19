@@ -1834,7 +1834,7 @@ _EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb ri
 
 _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust = 370 kcal/16 P/Na 990 per slice cheese-only; +pepperoni ≈ 400/17/1,000 — 3 slices = ~1,200 kcal, the entire day's Na in one order). York half sandwich adds ~19 P legit. LAMB RESOLUTION: freezer STAYS RUNNING (same place in January) → the lamb STAYS FROZEN — January hotpot night one, no cook-or-trash decision needed; drain scope = fridge items only (eggs/yogurt/buns). Also today: a Prime × Pop-Tart protein drink — LABEL-VERIFIED 150 kcal / 32 P / 3 g sugar — the single best protein-per-kcal item of the week. FRI RUNNING (dinner + drink): ~1,675 / ~101 P; with the 5-egg omelette card assumed fired: ~2,264 / ~146.3 P — near-window but ~24 short. Breakfast/lunch confirmation owed. Pizza night = treat night accepted; Saturday = cleanout + fly._
 
-### 2026-12-20 (Sat) — NOT fly day (corrected: departs the 21st) — Breakfast — EATEN (4 eggs + honey + blueberries + A2 whole yogurt 200 g, real-time ✓)
+### 2026-12-19 (Sat) — NOT fly day (corrected: departs the 21st) — Breakfast — EATEN (4 eggs + honey + blueberries + A2 whole yogurt 200 g, real-time ✓)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 4 eggs | ~280 | ~25.2 | ~20 | ~2 | ~280 |
@@ -1844,6 +1844,20 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
 _DATE CORRECTION + STOCK CORRECTION: departure is TOMORROW (Sun Dec 21) — today is a full extra day. And the fridge was NOT drained: **11 more eggs** (the count has been chaos all week — Friday's '6 eggs' was real but the carton was deeper than estimated), **hotpot supplies, 2 capsicums, napa cabbage** to finish. HE'S DIGGING INTO HOTPOT FOR LUNCH — day 4 after purchase, it finally fires. CARD: lamb ~150 g (from frozen, 15 s swish — if the lamb fires today, January's hotpot goes patty-broth; his call, green light either way) + napa + capsicums + 2 eggs cracked in + half-sachet broth max = **~560 kcal / ~49 P / Na ~750**. VINEGAR-GARLIC DIP RULING STANDS (320 mg). EGG DRAIN PLAN (11 by Sunday morning): 2 in the hotpot + 3 with tonight's dinner + 2 in Sunday breakfast + **4 hard-boiled for the road** (they travel perfectly, airport protein). Udon kit shifts to dinner or stays for January — dry goods keep._
+
+### 2026-12-19 (Sat) — 🟢 LEG A recovery + travel-eve drain (departs the 21st) — Lunch — CARD (post-Leg-A HOTPOT finally fires — lamb + napa + capsicums drain; sent 11:12, msg 1583879633558835372)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Lamb slices, 150 g (frozen → 15 s swish) | ~345 | ~33 | ~19.5 | 0 | ~38 |
+| Eggs ×3, poached straight in the broth | ~210 | ~19 | ~15 | ~1 | ~210 |
+| Napa cabbage ~200 g + capsicums ×2 (drain-the-veg — they don't fly) | ~73 | ~3 | ~0.5 | ~14 | ~27 |
+| Broth: water + garlic + scallion + black pepper + ½ Bansyu sachet MAX (udon block stays frozen for January) | ~10 | 0 | 0 | ~1 | ~750 |
+| Garlic-scallion rice, 150 g cooked (65 g dry), NO salt | ~195 | ~4 | ~0.4 | ~43.5 | ~2 |
+| Collagen sour shot (fiber FIRST + 2 scoops + ACV + lemon, ice; rinse, no brush 30 min) | ~70 | ~18 | 0 | ~2 | ~110 |
+| Fish oil cap #2 of 3 | ~10 | 0 | ~1 | 0 | 0 |
+| **Lunch card (audited)** | **~913** | **~77** | ~36.4 | ~61.5 | **~1,137** |
+
+_SENT 11:12 → thread (msg 1583879633558835372). EATEN pending. Post-Leg-A refuel + travel-eve drain: his own morning call ("digging into hotpot for lunch"), carded with 3 eggs in the pot (morning map said 2 — +1 for the window). Flavor choice stated: ½ sachet (~750 Na) OR vinegar-garlic dip (~320), pick one. WATER-BROTH SWAP → lunch Na ~387 / day ~1,374 ≈ cap ✓. RUNNING (bfst actual 490/33.3/Na 420): **~1,403 kcal / ~110.3 P / Na ~1,557**. PROJECTED CLOSE: dinner pre-commit 60+ = patty ×2 + 3 eggs (690 / 70.5 P / Na 390) → **~180.8 P ✓ GREEN mid-window** — A2 300 g lever → ~191 over-top legal, Prime can optional. Na day (sachet route) ~2,124 — week already ~3,000/day avg (Fri 4,130 = pizza), not worsened much; sugar 8/30 (honey only). EGG MATH: 3+3+2+4 = 12 vs 11 in the carton → tonight runs 2, not 3. TONIGHT prep: hard-boil the 4 road eggs + pack Mg · minoxidil · creatine. DATE FIX: morning bfst was filed under "12-20" — machine date = Sat 12-19; header corrected, content unchanged. Math audited in terminal: 345+210+73+10+195+70+10 = 913 / 33+19+3+0+4+18+0 = 77 / 38+210+27+750+2+110 = 1,137 ✓; close 110.3 + 70.5 = 180.8 ✓._
 
 ### 2026-12-19 (Fri) — FINAL day accounting (six eggs total: 4 breakfast + 2 lunch + 70 g rice + tomato paste)
 | Item | kcal | Protein | F | C | Na (mg) |
