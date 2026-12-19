@@ -1834,7 +1834,7 @@ _EXAM SHAPE (T=1 PM): plate at 11:15 = ~1.9 h pre-T ✓ light ~430, slow-carb ri
 
 _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust = 370 kcal/16 P/Na 990 per slice cheese-only; +pepperoni ≈ 400/17/1,000 — 3 slices = ~1,200 kcal, the entire day's Na in one order). York half sandwich adds ~19 P legit. LAMB RESOLUTION: freezer STAYS RUNNING (same place in January) → the lamb STAYS FROZEN — January hotpot night one, no cook-or-trash decision needed; drain scope = fridge items only (eggs/yogurt/buns). Also today: a Prime × Pop-Tart protein drink — LABEL-VERIFIED 150 kcal / 32 P / 3 g sugar — the single best protein-per-kcal item of the week. FRI RUNNING (dinner + drink): ~1,675 / ~101 P; with the 5-egg omelette card assumed fired: ~2,264 / ~146.3 P — near-window but ~24 short. Breakfast/lunch confirmation owed. Pizza night = treat night accepted; Saturday = cleanout + fly._
 
-### 2026-12-20 (Sat) — FLY DAY — Breakfast — EATEN (4 eggs + honey + blueberries + A2 whole yogurt 200 g, real-time ✓)
+### 2026-12-20 (Sat) — NOT fly day (corrected: departs the 21st) — Breakfast — EATEN (4 eggs + honey + blueberries + A2 whole yogurt 200 g, real-time ✓)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 4 eggs | ~280 | ~25.2 | ~20 | ~2 | ~280 |
@@ -1843,7 +1843,7 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | Honey, ~10 g est | ~31 | 0 | 0 | ~8 | 0 |
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
-_FINAL PURGE BREAKFAST: the classic — 4 eggs (the carton had more than the ~1 estimated; count mystery resolved by eating them) + the yogurt mug + berries + honey = 33 P before the airport. FRIDGE STATUS: eggs DONE, yogurt DONE, blueberries DONE, buns = report; lamb + patties ride the freezer into January. DRAIN ERA: COMPLETE pending trash-out confirmation. TRAVEL-DAY RULE: window goes opportunistic — airport/road food = grilled chicken anything, wraps over fried, water over soda, skip the Na bombs; target ~120-150 P by whatever's clean, no forced eating before security._
+_DATE CORRECTION: departure is TOMORROW (Sun Dec 21) — today is a full extra day, not fly day. The drain gets one last chapter: **udon night is ON** (the Bansyu kit fires tonight — noodles + half-sachet broth as ruled, ~500/17 P) and the **jiuniang-tangyuan dessert** can close the pantry properly (~25 g sugar budget). Sunday breakfast = whatever survives, then trash-out, then airport. Freezer (lamb + patties) untouched for January either way._
 
 ### 2026-12-19 (Fri) — FINAL day accounting (six eggs total: 4 breakfast + 2 lunch + 70 g rice + tomato paste)
 | Item | kcal | Protein | F | C | Na (mg) |
