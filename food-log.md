@@ -1843,7 +1843,7 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | Honey, ~10 g est | ~31 | 0 | 0 | ~8 | 0 |
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
-_DATE CORRECTION: departure is TOMORROW (Sun Dec 21) — today is a full extra day, not fly day. The drain gets one last chapter: **udon night is ON** (the Bansyu kit fires tonight — noodles + half-sachet broth as ruled, ~500/17 P) and the **jiuniang-tangyuan dessert** can close the pantry properly (~25 g sugar budget). Sunday breakfast = whatever survives, then trash-out, then airport. Freezer (lamb + patties) untouched for January either way._
+_DATE CORRECTION + STOCK CORRECTION: departure is TOMORROW (Sun Dec 21) — today is a full extra day. And the fridge was NOT drained: **11 more eggs** (the count has been chaos all week — Friday's '6 eggs' was real but the carton was deeper than estimated), **hotpot supplies, 2 capsicums, napa cabbage** to finish. HE'S DIGGING INTO HOTPOT FOR LUNCH — day 4 after purchase, it finally fires. CARD: lamb ~150 g (from frozen, 15 s swish — if the lamb fires today, January's hotpot goes patty-broth; his call, green light either way) + napa + capsicums + 2 eggs cracked in + half-sachet broth max = **~560 kcal / ~49 P / Na ~750**. VINEGAR-GARLIC DIP RULING STANDS (320 mg). EGG DRAIN PLAN (11 by Sunday morning): 2 in the hotpot + 3 with tonight's dinner + 2 in Sunday breakfast + **4 hard-boiled for the road** (they travel perfectly, airport protein). Udon kit shifts to dinner or stays for January — dry goods keep._
 
 ### 2026-12-19 (Fri) — FINAL day accounting (six eggs total: 4 breakfast + 2 lunch + 70 g rice + tomato paste)
 | Item | kcal | Protein | F | C | Na (mg) |
