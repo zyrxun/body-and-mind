@@ -7,7 +7,7 @@ Date,Phase,Weight_kg,Avg_7day_kg,Calories,Protein_g,Fiber_g,Sodium_mg,Potassium_
 2026-06-22,Cut,71.10,71.28,1974,149,29,1899,5194,2.74,8.12,,67,10391,No,71.10 fasted; DAY 1 cut; 1hr walk ~545cal (Fitbit off part-session — steps undercounted); no coffee/caffeine
 2026-06-23,Cut,71.35,71.30,1827,126,22,1989,3477,1.75,8.03,79,68,11172,No,Day 2 cut; weight not clean fasted (noise); basketball ~11k steps; Chinese home dinner; protein short — no whey; sodium over from Chinese cooking; no coffee
 2026-06-24,Cut,70.75,71.30,2048,178,20,1839,3581,1.95,8.98,81,68,7140,No,Day 3 cut; 70.75 fasted ✅; training Day 1 Wk3 — squat 102.5×8; bench 75×4; galbi dinner; fibre short; Na over (family dinner); no coffee
-2026-06-25,Cut,70.50,71.19,,,,,,,7.58,73,68,13126,,Day 4 cut; 70.50 fasted ✅; food untracked (out of credits)
+2026-06-25,Cut,70.50,71.19,0,392.0,,825,,,7.58,73,68,13126,,Day 4 cut; 70.50 fasted ✅; food untracked (out of credits)
 2026-06-26,Cut,,,,,,,,,8.63,,68,1357,,Sick day; rest; food untracked
 2026-06-27,Cut,71.50,71.09,1490,71,3.5,1771,1290,0.73,9.8,,69,13749,,Day 6 cut; sick water retention (was 70.50 Jun 25); throat sore; no dairy/whey; curry katsu lunch + Chinese home dinner
 2026-06-28,Cut,71.90,71.18,1497,76,10,3991,1440,0.36,5.63,49,67,59,,Day 7 cut; sick; sleep 5.6h score 49; pho + 泡馍; sodium high from broths (sick day)
@@ -26,7 +26,7 @@ Date,Phase,Weight_kg,Avg_7day_kg,Calories,Protein_g,Fiber_g,Sodium_mg,Potassium_
 2026-07-11,Cut,72.0,71.35,1492,123,18,1194,4171,3.50,8.03,78,68,9994,,Day 20 cut; 72.0 ⚠️ water retention; Hainan chicken rice + beef + tomato egg dinner; protein short 123g; fat below floor 45g; fibre low 18g; no omega-3
 2026-07-12,Cut,72.1,71.43,1928,168,18.75,3043,3181,1.05,6.77,71,67,861,,Day 21 cut; 72.1 post-drink not fasted; breakfast+chia+egg; steamed beef+broccoli+pizza lunch; 石锅鸡+土豆牛腩+香辣肚丝+椒盐排条 dinner; calories+protein ✅; Na 3043mg ❌ (pizza+salty dishes); fibre short
 2026-07-13,Cut,72.2,71.50,1892,128,10.2,2520,2053,0.81,7.03,71,65,2852,,Day 22 cut; 72.2 water retention; pie + HeyTea + chicken skewer lunch; Hanoi chicken rice + McD soft serve dinner; protein short 128g; Na 2520mg ❌ 3rd consecutive day over; fibre 10.2g very short
-2026-07-14,Cut,72.3,71.62,,,,,,,8.33,,66,498,,Day 23 cut; 72.3 water retention from 3 consecutive high-Na days; eating out with friend for next few days
+2026-07-14,Cut,72.3,71.62,0,395.0,,855,,,8.33,,66,498,,Day 23 cut; 72.3 water retention from 3 consecutive high-Na days; eating out with friend for next few days
 2026-07-15,Cut,,,,,,,,,6.37,,66,16524,,Fiji Day 1; food untracked; 16.5k steps
 2026-07-16,Cut,,,,,,,,,9.82,,64,20247,,Fiji Day 2; food untracked; 20.2k steps — most active day
 2026-07-17,Cut,,,,,,,,,6.68,,64,7143,,Fiji Day 3; food untracked; 7.1k steps
@@ -40,25 +40,25 @@ Date,Phase,Weight_kg,Avg_7day_kg,Calories,Protein_g,Fiber_g,Sodium_mg,Potassium_
 2026-07-25,Cut,71.74,,1994,134,13.9,1279,2873,2.25,,,81,,,Day 34 cut; 71.74 water weight; glutinous rice bf + Athena wrap + lamb hot pot; protein short 134g; fat 93g (lamb); Na ✅ 1279mg; no evening shake
 2026-07-26,Cut,71.45,,2168,178,18.0,1335,2855,2.14,,,72,,,Day 35 cut; 71.45 ↓; 油泼面+150g beef lunch; chicken+broccoli dinner ✅; 400kcal cardio (net 1768); protein 178g ✅; Na 1335mg slightly over (soy sauce); fibre low 18g
 2026-07-27,Cut,71.9,,1770,124.3,16.1,1424,2568,1.80,,,82,,,Day 36 cut; 71.9 ↑ carb/water from noodles (Jul 26); sleep 82 ✅; lamb wrap lunch (Na hit); protein short 124.3g; fibre low 16.1g; half chicken wrap eaten Jul 28
-2026-07-28,Cut,71.5,,,,,,,,,,82,,,Day 37 cut; 71.5 ↓; sleep 82 ✅
+2026-07-28,Cut,71.5,,0,1147.0,,1842,,,,,82,,,Day 37 cut; 71.5 ↓; sleep 82 ✅
 2026-07-29,Cut,,,,,,,,,8.25,,64,11310,,Day 38 cut; food/weigh-in untracked (no data given)
 2026-07-30,Cut,,,,,,,,,6.63,,63,23321,,Day 39 cut; food/weigh-in untracked (no data given); highest non-Fiji step day of the cut; sleep only 6.63h
 2026-07-31,Cut,,,,,,,,,,,,1784,,Day 40 cut; food/weigh-in untracked (no data given)
 2026-08-01,Cut,72.2,,1577,117.1,16.5,1456,2965,2.04,,,,3952,,Day 41 cut; 72.2 water/carb retention vs 71.5 Jul 28; lunch rice+beef/egg/onion+broccoli + coconut water + cashews; dinner rice+prawns+kumera+小炒鸡+pork; protein short 117g; fibre short 16.5g; Na over 1456mg (小炒鸡 sauce); sleep/RHR missing (gh_sync auth expired ~Jul 31); coffee not reported
-2026-08-02,Cut,71.90,,,,,,,,,,,96,,Day 42 cut; 71.90 ↓ vs 72.2 Aug 1; breakfast logged  day in progress; sleep score/coffee not yet reported
+2026-08-02,Cut,71.90,,0,2467.0,,1976,,,,,,96,,Day 42 cut; 71.90 ↓ vs 72.2 Aug 1; breakfast logged  day in progress; sleep score/coffee not yet reported
 2026-08-03,Cut,72.4,,3557,232.3,14.4,2612,3917,1.50,7.8,,64,888,,Day 43 cut; 72.4 ↑ vs 71.90 Aug 2 (expected — Aug 2 was high-Na high-fat day  water not fat); big cheat dinner (~1kg fried eggs/steak/rice + 2 custard donuts  ~est); calories +1 600 over  fat 167.5g (2x cap)  Na 2 612mg (2x cap); protein 232g excellent; one-day event not a trend
-2026-08-04,Cut,72.45,,,,,,,,,,,,,Day 44 cut; 72.45 ~flat vs 72.4 Aug 3 — likely still carrying water from yesterday's big Na/carb day; breakfast logged  day in progress
+2026-08-04,Cut,72.45,,0,232.0,,556,,,,,,,,Day 44 cut; 72.45 ~flat vs 72.4 Aug 3 — likely still carrying water from yesterday's big Na/carb day; breakfast logged  day in progress
 2026-08-05,Cut,,,,,,,,,,,,3362,,Day 45 cut; food/weigh-in untracked (no data given)
 2026-08-06,Cut,,,,,,,,,,,,12077,,Day 46 cut; food/weigh-in untracked (no data given)
 2026-08-07,Cut,,,,,,,,,,,,4087,,Day 47 cut; food/weigh-in untracked (no data given)
-2026-08-08,Cut,,,,,,,,,,,,669,,Day 48 cut; no weigh-in given; breakfast logged  day in progress
+2026-08-08,Cut,,,0,888.0,,1136,,,,,,669,,Day 48 cut; no weigh-in given; breakfast logged  day in progress
 2026-08-09,Cut,,,,,,,,,6.97,,65,20399,,Day 49 cut; food/weigh-in untracked (no data given)
 2026-08-10,Cut,,,,,,,,,5.95,,66,24163,,Day 50 cut; food/weigh-in untracked (no data given)
 2026-08-11,Cut,,,,,,,,,7.02,,65,14316,,Day 51 cut; food/weigh-in untracked (no data given)
 2026-08-12,Cut,,,,,,,,,8.92,,65,15294,,Day 52 cut; food/weigh-in untracked (no data given)
 2026-08-13,Cut,,,,,,,,,8.2,,65,4301,,Day 53 cut; food/weigh-in untracked (no data given)
 2026-08-14,Cut,,,,,,,,,8.48,,64,1033,,Day 54 cut; food/weigh-in untracked (no data given)
-2026-08-15,Cut,70.85,,,,,,,,,,,,,Day 55 cut; 70.85kg fasted-ish (reported first thing) vs 72.45 Aug 4 (last recorded) after an 11-day untracked gap (Aug 5-14  activity-only); breakfast logged  day in progress
+2026-08-15,Cut,70.85,,0,457.0,,625,,,,,,,,Day 55 cut; 70.85kg fasted-ish (reported first thing) vs 72.45 Aug 4 (last recorded) after an 11-day untracked gap (Aug 5-14  activity-only); breakfast logged  day in progress
 2026-09-19,Cut,,,,,,,,,,,,,,
 2026-09-20,Cut,,,,,,,,,,,,11719,,
 2026-09-21,Cut,,,,,,,,,,,61,27366,,
@@ -91,12 +91,12 @@ Date,Phase,Weight_kg,Avg_7day_kg,Calories,Protein_g,Fiber_g,Sodium_mg,Potassium_
 2026-10-18,Cut,,,,,,,,,,,,,,
 2026-10-19,Cut,,,,,,,,,,,,,,
 2026-10-20,Cut,,,,,,,,,,,,,,
-2026-12-11,Cut,,,,,,,,,8.2,,65,12747,,
-2026-12-12,Cut,,,,,,,,,,,,9246,,
-2026-12-13,Cut,,,,,,,,,8.32,,65,20030,,
-2026-12-14,Cut,,,,,,,,,8.7,,65,11160,,
-2026-12-15,Cut,,,,,,,,,6.83,,64,11434,,
-2026-12-16,Cut,,,,,,,,,8.93,,64,15943,,
-2026-12-17,Cut,,,,,,,,,,,65,19785,,
-2026-12-18,Cut,,,,,,,,,6.97,,68,12873,,
-2026-12-19,Cut,,,,,,,,,,,,137,,
+2026-12-11,Cut,,,620,66.0,,800,,,8.2,,65,12747,,
+2026-12-12,Cut,,,585,31.0,,1110,,,,,,9246,,
+2026-12-13,Cut,,,160,6.0,,310,,,8.32,,65,20030,,
+2026-12-14,Cut,,,1330,80.0,,2295,,,8.7,,65,11160,,
+2026-12-15,Cut,,,3807,161.0,,6015,,,6.83,,64,11434,,
+2026-12-16,Cut,,,4333,215.0,,4300,,,8.93,,64,15943,,
+2026-12-17,Cut,,,440,27.0,,115,,,,,65,19785,,
+2026-12-18,Cut,,,900,71.0,,165,,,6.97,,68,12873,,
+2026-12-19,Cut,,,4901,282.0,,10500,,,,,,137,,
