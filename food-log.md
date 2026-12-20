@@ -1843,7 +1843,16 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | Honey, ~10 g est | ~31 | 0 | 0 | ~8 | 0 |
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
-### 2026-12-20 (Sat) — Dinner — CARD (Thai menu, photo: best macro pick P3 Garlic Chicken + rice; alt SL5 Yum Nua beef salad)
+### 2026-12-20 (Sat) — Dinner — EATEN (half the Thai fried rice — the P3 card went uneaten) → SATURDAY FINAL
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Thai fried rice, half portion (chicken est) | ~480 | ~20 | ~16 | ~60 | ~950 |
+| **Dinner actual (est ±15%)** | **~480** | **~20** | ~16 | ~60 | **~950** |
+
+**SATURDAY FINAL: ~2,230 kcal / ~110.8 P ✗ (57 short) / Na ~4,250 — week high**
+_The garlic-chicken play didn't happen; half a fried rice did — the exact oil-carrier the avoid list flagged, but half-portion discipline kept it to ~480. Travel-eve honest close: 110.8 P miss, Na at the week high (4,250 — Moe's lunch + fried rice), calories fine. No panic: tomorrow is airport+travel, deficit week absorbs it, and the January restart resets the macro architecture with the new dashboard tracking. EGG DRAIN: 4 boiled tonight for the road = tomorrow's airport protein; 2 + remaining = Sunday breakfast. Freezer: lamb + patties ride to January. THE DRAIN ERA CLOSES TONIGHT._
+
+### 2026-12-20 (Sat) — Dinner — CARD superseded (Thai menu photo: P3 Garlic Chicken + rice was the pick; alt SL5 Yum Nua; fried rice won instead — see EATEN above)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | P3 Garlic (chicken), light oil, steamed-veg base + white rice | ~725 | ~48 | ~22 | ~70 | ~1,400 |
