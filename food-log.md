@@ -1852,6 +1852,18 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 **SATURDAY 12-19 FINAL: ~2,230 kcal / ~110.8 P ✗ (57 short) / Na ~4,250 — week high**
 _The garlic-chicken play didn't happen; half a fried rice did — the exact oil-carrier the avoid list flagged, but half-portion discipline kept it to ~480. Travel-eve honest close: 110.8 P miss, Na at the week high (4,250 — Moe's lunch + fried rice), calories fine. No panic: tomorrow is airport+travel, deficit week absorbs it, and the January restart resets the macro architecture with the new dashboard tracking. EGG DRAIN: 4 boiled tonight for the road = tomorrow's airport protein; 2 + remaining = Sunday breakfast. Freezer: lamb + patties ride to January. THE DRAIN ERA CLOSES TONIGHT._
 
+### 2026-12-20 (Sun) — 🟢 LEG B optional (his call) + LAST HOME DAY (flies Mon the 21st) — Lunch — CARD (fly-eve cleanout: garlic-parm pasta plate + Prime can + sour shot — pantry-only build, Na-lean; sent 11:09, msg 1584241277862674520)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Plain pasta 100 g DRY (~230 g cooked), garlic + scallion + black pepper, NO salt | ~375 | ~12 | ~1.5 | ~77 | ~10 |
+| Parmesan 15 g + olive oil 1 tsp | ~99 | ~5.1 | ~8.4 | ~0.3 | ~240 |
+| Prime × Pop-Tarts can (label: 150 / 32 P / 3 g sugar) | ~150 | ~32 | ~3 | ~10 | ~80 |
+| Collagen sour shot (fiber FIRST + 2 scoops + ACV + lemon, ice) | ~70 | ~18 | 0 | ~2 | ~110 |
+| Fish oil cap #2 of 3 | ~10 | 0 | ~1 | 0 | 0 |
+| **Lunch card (audited)** | **~704** | **~67.1** | ~13.9 | ~89.3 | **~440** |
+
+_SENT 11:09 → thread (msg 1584241277862674520). EATEN pending. Build = hot pasta plate, different format from bfst's cleanout bowl; eggs excluded (carton spent at bfst, road-4 airport-reserved), lamb + patties stay frozen for January → pantry protein carries: pasta + parm + Prime + shot. Floors live post-Sat-miss: lunch 50+ ✓ (67.1). Leg B fired? → + rice 150 g cooked (lunch ~899, flexed for the session). RUNNING (bfst card 819/59.3/842, eaten pending): ~1,523 / ~126.4 P / Na ~1,282. PROJECTED CLOSE ~186.4 ✓ with dinner pre-commit 60+ (last Ann Arbor dinner — order a protein anchor, not rice-only); dinner <40 P → 2nd Prime can closes ~178. Na outlook ~2,080–2,780 with dinner out — travel-eve, weekly framing absorbs; sugar 3/30. Pack reminder on card: Mg · minoxidil · creatine · road eggs boiled._
+
 ### 2026-12-20 (Sun) — 🟢 LEG B optional (his call) + LAST HOME DAY (flies Mon the 21st) — Breakfast — CARD (cleanout plate: eggs + last sourdough + A2 tub drain + sour shot — sent 07:38, msg 1584188322320744518)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
