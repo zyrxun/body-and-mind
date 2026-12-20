@@ -1843,6 +1843,14 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | Honey, ~10 g est | ~31 | 0 | 0 | ~8 | 0 |
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
+### 2026-12-20 (Sat) — Dinner — CARD (Thai menu, photo: best macro pick P3 Garlic Chicken + rice; alt SL5 Yum Nua beef salad)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| P3 Garlic (chicken), light oil, steamed-veg base + white rice | ~725 | ~48 | ~22 | ~70 | ~1,400 |
+| **Dinner card (est ±15%)** | **~725** | **~48** | ~22 | ~70 | **~1,400** |
+
+_MENU SCAN (photo): the pick is P3 Garlic — stir-fried lean chicken, garlic + black pepper, served ON steamed vegetables, rice included: protein + carbs (toward the 🟡 160-180 band, today at ~125) + veg in one dish. Order asks: light oil / less sauce. ALT: SL5 Grilled Beef Salad (Yum Nua) — grilled beef, chili, lime, ~500/40P, the leanest thing on the menu but no carbs. AVOID LIST: all CURRIES (coconut = 25-35 g fat), Pad Thai (sugar + peanut + oil ≈ 1,300), fried rice (oil carrier), sweet & sour + peanut curry (sugar bombs), everything deep-fried in APPETIZER. After-dinner bridge to green: boiled eggs from the road-4 or a protein can → Sat can still reach ~160-170 P._
+
 ### 2026-12-20 (Sat) — Lunch — EATEN (Moe's Southwest Grill THE STACK, steak + cheese + chipotle ranch + beans + brown rice — official base + add-ons) — the hotpot slipped AGAIN
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
