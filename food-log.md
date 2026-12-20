@@ -1843,13 +1843,13 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 | Honey, ~10 g est | ~31 | 0 | 0 | ~8 | 0 |
 | **Breakfast actual** | **~490** | **~33.3** | ~27 | ~33 | **~420** |
 
-### 2026-12-20 (Sat) — Dinner — EATEN (half the Thai fried rice — the P3 card went uneaten) → SATURDAY FINAL
+### 2026-12-19 (Sat) — Dinner — EATEN (half the Thai fried rice — the P3 card went uneaten) → SATURDAY FINAL
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Thai fried rice, half portion (chicken est) | ~480 | ~20 | ~16 | ~60 | ~950 |
 | **Dinner actual (est ±15%)** | **~480** | **~20** | ~16 | ~60 | **~950** |
 
-**SATURDAY FINAL: ~2,230 kcal / ~110.8 P ✗ (57 short) / Na ~4,250 — week high**
+**SATURDAY 12-19 FINAL: ~2,230 kcal / ~110.8 P ✗ (57 short) / Na ~4,250 — week high**
 _The garlic-chicken play didn't happen; half a fried rice did — the exact oil-carrier the avoid list flagged, but half-portion discipline kept it to ~480. Travel-eve honest close: 110.8 P miss, Na at the week high (4,250 — Moe's lunch + fried rice), calories fine. No panic: tomorrow is airport+travel, deficit week absorbs it, and the January restart resets the macro architecture with the new dashboard tracking. EGG DRAIN: 4 boiled tonight for the road = tomorrow's airport protein; 2 + remaining = Sunday breakfast. Freezer: lamb + patties ride to January. THE DRAIN ERA CLOSES TONIGHT._
 
 ### 2026-12-20 (Sun) — 🟢 LEG B optional (his call) + LAST HOME DAY (flies Mon the 21st) — Breakfast — CARD (cleanout plate: eggs + last sourdough + A2 tub drain + sour shot — sent 07:38, msg 1584188322320744518)
@@ -1866,7 +1866,7 @@ _The garlic-chicken play didn't happen; half a fried rice did — the exact oil-
 
 _SENT 07:38 → thread (msg 1584188322320744518). 3-egg math; 2-egg variant ~749/~53 P. No honey — berries + cinnamon carry sweet, 0 added sugar. CATCH-UP DAY flagged: Sat closed 110.8 P (miss) → per-meal floors live (bfst 40+ ✓ this card, lunch 50+, dinner pre-commit 60+). PROJECTED CLOSE ~164 ✗ → +1 Prime can (32 P) anytime = ~196 ✓. Na-lean by design (Sat ~4,250 week high): today outlook ~2,040 with a dinner out. Pack check on card: Mg · minoxidil · creatine · road eggs. Freezer (lamb + patties ×4) rides to January; today = last fridge-perishable day (eggs/yogurt/last bread)._
 
-### 2026-12-20 (Sat) — Dinner — CARD superseded (Thai menu photo: P3 Garlic Chicken + rice was the pick; alt SL5 Yum Nua; fried rice won instead — see EATEN above)
+### 2026-12-19 (Sat) — Dinner — CARD superseded (Thai menu photo: P3 Garlic Chicken + rice was the pick; alt SL5 Yum Nua; fried rice won instead — see EATEN above)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | P3 Garlic (chicken), light oil, steamed-veg base + white rice | ~725 | ~48 | ~22 | ~70 | ~1,400 |
@@ -1874,7 +1874,7 @@ _SENT 07:38 → thread (msg 1584188322320744518). 3-egg math; 2-egg variant ~749
 
 _MENU SCAN (photo): the pick is P3 Garlic — stir-fried lean chicken, garlic + black pepper, served ON steamed vegetables, rice included: protein + carbs (toward the 🟡 160-180 band, today at ~125) + veg in one dish. Order asks: light oil / less sauce. ALT: SL5 Grilled Beef Salad (Yum Nua) — grilled beef, chili, lime, ~500/40P, the leanest thing on the menu but no carbs. AVOID LIST: all CURRIES (coconut = 25-35 g fat), Pad Thai (sugar + peanut + oil ≈ 1,300), fried rice (oil carrier), sweet & sour + peanut curry (sugar bombs), everything deep-fried in APPETIZER. After-dinner bridge to green: boiled eggs from the road-4 or a protein can → Sat can still reach ~160-170 P._
 
-### 2026-12-20 (Sat) — Lunch — EATEN (Moe's Southwest Grill THE STACK, steak + cheese + chipotle ranch + beans + brown rice — official base + add-ons) — the hotpot slipped AGAIN
+### 2026-12-19 (Sat) — Lunch — EATEN (Moe's Southwest Grill THE STACK, steak + cheese + chipotle ranch + beans + brown rice — official base + add-ons) — the hotpot slipped AGAIN
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Moe's The Stack w/ steak (official standard build) | ~780 | ~41 | ~35 | ~75 | ~2,055 |
@@ -1900,7 +1900,9 @@ _THE HOTPOT SLIPPED AGAIN — Moe's called louder. The Stack is a double-tortill
 
 _SENT 11:12 → thread (msg 1583879633558835372). EATEN pending. Post-Leg-A refuel + travel-eve drain: his own morning call ("digging into hotpot for lunch"), carded with 3 eggs in the pot (morning map said 2 — +1 for the window). Flavor choice stated: ½ sachet (~750 Na) OR vinegar-garlic dip (~320), pick one. WATER-BROTH SWAP → lunch Na ~387 / day ~1,374 ≈ cap ✓. RUNNING (bfst actual 490/33.3/Na 420): **~1,403 kcal / ~110.3 P / Na ~1,557**. PROJECTED CLOSE: dinner pre-commit 60+ = patty ×2 + 3 eggs (690 / 70.5 P / Na 390) → **~180.8 P ✓ GREEN mid-window** — A2 300 g lever → ~191 over-top legal, Prime can optional. Na day (sachet route) ~2,124 — week already ~3,000/day avg (Fri 4,130 = pizza), not worsened much; sugar 8/30 (honey only). EGG MATH: 3+3+2+4 = 12 vs 11 in the carton → tonight runs 2, not 3. TONIGHT prep: hard-boil the 4 road eggs + pack Mg · minoxidil · creatine. DATE FIX: morning bfst was filed under "12-20" — machine date = Sat 12-19; header corrected, content unchanged. Math audited in terminal: 345+210+73+10+195+70+10 = 913 / 33+19+3+0+4+18+0 = 77 / 38+210+27+750+2+110 = 1,137 ✓; close 110.3 + 70.5 = 180.8 ✓._
 
-### 2026-12-19 (Fri) — FINAL day accounting (six eggs total: 4 breakfast + 2 lunch + 70 g rice + tomato paste)
+### 2026-12-17 (Thu) — Lunch + Dinner — EATEN (leftover 红烧肉 + 70 g rice; El Tapatio #14 combination plate — retro-logged Fri)
+
+### 2026-12-18 (Fri) — FINAL day accounting (six eggs total: 4 breakfast + 2 lunch + 70 g rice + tomato paste)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Breakfast: 4-egg omelette (card said 5 — actual 4, total confirmed by user) | ~280 | ~25.2 | ~20 | ~2 | ~280 |
