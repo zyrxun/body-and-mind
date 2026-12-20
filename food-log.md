@@ -1852,6 +1852,20 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 **SATURDAY FINAL: ~2,230 kcal / ~110.8 P ✗ (57 short) / Na ~4,250 — week high**
 _The garlic-chicken play didn't happen; half a fried rice did — the exact oil-carrier the avoid list flagged, but half-portion discipline kept it to ~480. Travel-eve honest close: 110.8 P miss, Na at the week high (4,250 — Moe's lunch + fried rice), calories fine. No panic: tomorrow is airport+travel, deficit week absorbs it, and the January restart resets the macro architecture with the new dashboard tracking. EGG DRAIN: 4 boiled tonight for the road = tomorrow's airport protein; 2 + remaining = Sunday breakfast. Freezer: lamb + patties ride to January. THE DRAIN ERA CLOSES TONIGHT._
 
+### 2026-12-20 (Sun) — 🟢 LEG B optional (his call) + LAST HOME DAY (flies Mon the 21st) — Breakfast — CARD (cleanout plate: eggs + last sourdough + A2 tub drain + sour shot — sent 07:38, msg 1584188322320744518)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Eggs ×2-3 (carton holds 2-3; road-4 boiled RESERVED for airport) | ~210 | ~19 | ~15 | ~1 | ~210 |
+| Sourdough last slice ~40 g + butter 1 tsp | ~135 | ~3 | ~4.5 | ~20 | ~150 |
+| Parmesan 10 g (in scramble, no added salt) | ~39 | ~3.4 | ~2.6 | ~0.3 | ~160 |
+| A2 whole yogurt 300 g — TUB DRAIN + oats 30 g dry stirred in + cinnamon | ~298 | ~15.5 | ~12.8 | ~33.2 | ~212 |
+| Blueberries 100 g | ~57 | ~0.4 | 0 | ~14 | 0 |
+| Collagen sour shot (fiber FIRST + 2 scoops + ACV + lemon, ice) | ~70 | ~18 | 0 | ~2 | ~110 |
+| Fish oil cap #1 of 3 | ~10 | 0 | ~1 | 0 | 0 |
+| **Breakfast card (audited)** | **~819** | **~59.3** | ~35.9 | ~70.5 | **~842** |
+
+_SENT 07:38 → thread (msg 1584188322320744518). 3-egg math; 2-egg variant ~749/~53 P. No honey — berries + cinnamon carry sweet, 0 added sugar. CATCH-UP DAY flagged: Sat closed 110.8 P (miss) → per-meal floors live (bfst 40+ ✓ this card, lunch 50+, dinner pre-commit 60+). PROJECTED CLOSE ~164 ✗ → +1 Prime can (32 P) anytime = ~196 ✓. Na-lean by design (Sat ~4,250 week high): today outlook ~2,040 with a dinner out. Pack check on card: Mg · minoxidil · creatine · road eggs. Freezer (lamb + patties ×4) rides to January; today = last fridge-perishable day (eggs/yogurt/last bread)._
+
 ### 2026-12-20 (Sat) — Dinner — CARD superseded (Thai menu photo: P3 Garlic Chicken + rice was the pick; alt SL5 Yum Nua; fried rice won instead — see EATEN above)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
