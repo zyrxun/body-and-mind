@@ -2915,3 +2915,17 @@ _Sat FINAL came in ~2,715 kcal / ~145 P / Na ~2,970 (pho + chips). Today: protei
 
 **Saturday FINAL (Halloween): ~2,715 kcal · ~145 g P · Na ~2,970 mg.**
 _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho broth + chips = ~2,500 of it) — weekly-average framing applies, Monday leans low-Na. Protein ~145 g under the 170–185 window: no whey, pho meat is modest, chips aren't protein. Donut plan unchanged: #1 today (Sun) post-Leg-B with fries trimmed to 150 g, #2 Mon lunch replacing rice/toast._
+
+---
+
+# 🏠 NEW ERA: HOME (departs Ann Arbor Mon Dec 21) — family cooking, plain hotpots, gym TBD
+
+### 2026-12-21 (Mon) — TRAVEL/HOME DAY — steak family dinner + plain hotpot + half-pint Ben & Jerry's
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Ben & Jerry's, ½ pint (the travel treat) | ~525 | ~10 | ~30 | ~60 | ~150 |
+| Shared 1-lb bone-in steak — his share ~170 g cooked (friend ate 240 g boneless) | ~425 | ~46 | ~25 | 0 | ~95 |
+| Plain hotpot: beef ~130 g cooked (¾ lb raw) + 2 eggs, no base packet | ~430 | ~46.6 | ~28 | ~4 | ~100 |
+| **DAY TOTAL (est ±15%)** | **~1,380** | **~102.6** | ~83 | ~64 | **~345** |
+
+_FIRST ENTRY OF THE HOME ERA — and the contrast is the story: Na 345 mg. The day after a 5,405-mg farewell tour, the family serves PLAIN hotpot (no base packet — the home style) and a shared bone-in steak, and the ledger records the lightest-sodium day since early December. Protein ~103 P — under window (travel + jet lag, fine), calories 1,380 — deficit sized for tomorrow's recovery. The sugar line: half-pint B&J ~50 g = the one treat, over cap, accepted as travel-day mechanics. THE PLAIN HOTPOT FINALLY FIRED — in a different city with different beef. The Ann Arbor lamb remains frozen, awaiting its 2027 debut. RESUME NORMAL SCHEDULE: water hard (two 4k+ Na days + flight dehydration), sleep local, creatine 5 g, and the window chases again tomorrow._
