@@ -1864,14 +1864,14 @@ _The garlic-chicken play didn't happen; half a fried rice did — the exact oil-
 
 _SENT 11:09 → thread (msg 1584241277862674520). EATEN pending. Build = hot pasta plate, different format from bfst's cleanout bowl; eggs excluded (carton spent at bfst, road-4 airport-reserved), lamb + patties stay frozen for January → pantry protein carries: pasta + parm + Prime + shot. Floors live post-Sat-miss: lunch 50+ ✓ (67.1). Leg B fired? → + rice 150 g cooked (lunch ~899, flexed for the session). RUNNING (bfst card 819/59.3/842, eaten pending): ~1,523 / ~126.4 P / Na ~1,282. PROJECTED CLOSE ~186.4 ✓ with dinner pre-commit 60+ (last Ann Arbor dinner — order a protein anchor, not rice-only); dinner <40 P → 2nd Prime can closes ~178. Na outlook ~2,080–2,780 with dinner out — travel-eve, weekly framing absorbs; sugar 3/30. Pack reminder on card: Mg · minoxidil · creatine · road eggs boiled._
 
-### 2026-12-20 (Sun) — LAST HOME DAY — Lunch (S_nS Double Garlic Burger) + Dinner (Khan's Hot Chicken + loaded fries) → SUNDAY FINAL
+### 2026-12-20 (Sun) — LAST HOME DAY — CORRECTED: fried-rice+cabbage+2-eggs meal + Khan's dinner (the S_nS burger was a misremember — removed) → SUNDAY FINAL
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
-| Steak n Shake Double Garlic Burger (official ~610) | ~610 | ~24 | ~34 | ~44 | ~1,100 |
+| Half fried rice + fried cabbage + 2 eggs (the planned cleanout, executed) | ~650 | ~34.6 | ~20 | ~75 | ~1,105 |
 | Khan's hot chicken tenders + loaded fries | ~1,300 | ~45 | ~60 | ~115 | ~3,200 |
-| **SUNDAY 12-20 FINAL (est ±15%)** | **~1,910** | **~69 ✗** | ~94 | ~159 | **~4,300 — new week high** |
+| **SUNDAY 12-20 FINAL (est ±15%)** | **~1,950** | **~79.6 ✗** | ~80 | ~190 | **~4,305 — week high** |
 
-_THE HOTPOT NEVER FIRED — final chapter: bought Wednesday, died a pantry-orphan Thursday through Sunday. The lamb + patties + ¾ tomato-broth packet ride the freezer/pantry to January (their plan was always real); the CABBAGE is the drain era's only true casualty — it dies tonight unless cooked in the next hour, and realistically: trash it, zero guilt, it was $3. Eggs unreported today (road-boil still owed tonight). Sunday read: calories fine (~1,910), protein 69 P — the third structure-miss day of drain week, all the same signature: the planned anchor dish gets replaced by fast-casual gravitas. THE WEEK CLOSES TOMORROW WITH AIRPORT FOOD; January's ledger opens with the macro dashboard live and zero backlog._
+_THE HOTPOT NEVER FIRED — final chapter: bought Wednesday, orphaned through Sunday. BUT the correction redeems the day: he DID run the cleanout plate — half fried rice + fried cabbage + 2 eggs (the planned meal, executed, minus the pot). Cabbage: EATEN not trashed ✓ — the drain era's only intended casualty survived as dinner-side. Lamb + patties + ¾ tomato broth ride to January. Sunday read: calories ~1,950 fine, protein 79.6 — miss, but the cleanout discipline showed up. THE WEEK CLOSES TOMORROW WITH AIRPORT FOOD; January's ledger opens with the macro dashboard live and zero backlog._
 
 ### 2026-12-20 (Sun) — 🟢 LEG B optional (his call) + LAST HOME DAY (flies Mon the 21st) — Breakfast — CARD (cleanout plate: eggs + last sourdough + A2 tub drain + sour shot — sent 07:38, msg 1584188322320744518; EATEN-unconfirmed — Sunday FINAL above counts reported items only)
 | Item | kcal | Protein | F | C | Na (mg) |
