@@ -1852,6 +1852,15 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 **SATURDAY 12-19 FINAL: ~2,230 kcal / ~110.8 P ✗ (57 short) / Na ~4,250 — week high**
 _The garlic-chicken play didn't happen; half a fried rice did — the exact oil-carrier the avoid list flagged, but half-portion discipline kept it to ~480. Travel-eve honest close: 110.8 P miss, Na at the week high (4,250 — Moe's lunch + fried rice), calories fine. No panic: tomorrow is airport+travel, deficit week absorbs it, and the January restart resets the macro architecture with the new dashboard tracking. EGG DRAIN: 4 boiled tonight for the road = tomorrow's airport protein; 2 + remaining = Sunday breakfast. Freezer: lamb + patties ride to January. THE DRAIN ERA CLOSES TONIGHT._
 
+### 2026-12-21 (Mon) — ✈️ TRAVEL DAY — Lunch — CARD (mid-travel checkpoint: gate plan = lunch, airline-dinner routing A/B; sent 15:33, msg 1584670174156562656)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Gate plan carried from 07:38 card (EATEN pending): shake + road-4 eggs + Primes #1-2 | ~970 | ~117.3 | ~24.3 | ~65.5 | ~585 |
+| Airline dinner (Pacific leg): CHICKEN option, skip roll + dessert ~est ±15% | ~550 | ~32 | ~22 | ~50 | ~1,100 |
+| **Route A running (airline eaten, audited)** | **~1,520** | **~149.3** | ~46.3 | ~115.5 | **~1,685** |
+
+_SENT 15:33 → thread (msg 1584670174156562656). TRAVEL CHECKPOINT CARD: the gate plan already banks ~117.3 P, so lunch adds nothing by default — no gate buys (Na pull-down day after Sun's 5,405). ROUTE A (airline meal eaten): running ~1,520/149.3 P → landing meal 25-35 P closes ~174-184 ✓. ROUTE B (airline skipped/asleep): landing dinner = the standing 60+ P pre-commit, close ~177 ✓; Prime #3 = break-glass ONLY if dinner looks <25 P (+150/32 → ~174 ✓ — would be the 3rd can today, variety-flagged). Na outlook ~1,700-2,000 travel-day, weekly frame absorbs. Sugar 14/30 (+3 if Prime #3). Eggs/Prime counted once from the 07:38 card — no double-count; both routes audited in terminal python._
+
 ### 2026-12-21 (Mon) — ✈️ TRAVEL DAY (flies out today; airport walking = the day's movement) — Breakfast + travel plan — CARD (pantry-only travel build: cinnamon-honey oat shake + gate eggs/Prime; sent 07:38, msg 1584550557119553628)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
