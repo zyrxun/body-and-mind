@@ -1852,6 +1852,17 @@ _THE PIZZA NIGHT: official Papa Johns numbers pulled (Garlic Epic Stuffed Crust 
 **SATURDAY 12-19 FINAL: ~2,230 kcal / ~110.8 P ✗ (57 short) / Na ~4,250 — week high**
 _The garlic-chicken play didn't happen; half a fried rice did — the exact oil-carrier the avoid list flagged, but half-portion discipline kept it to ~480. Travel-eve honest close: 110.8 P miss, Na at the week high (4,250 — Moe's lunch + fried rice), calories fine. No panic: tomorrow is airport+travel, deficit week absorbs it, and the January restart resets the macro architecture with the new dashboard tracking. EGG DRAIN: 4 boiled tonight for the road = tomorrow's airport protein; 2 + remaining = Sunday breakfast. Freezer: lamb + patties ride to January. THE DRAIN ERA CLOSES TONIGHT._
 
+### 2026-12-21 (Mon) — ✈️ TRAVEL DAY (flies out today; airport walking = the day's movement) — Breakfast + travel plan — CARD (pantry-only travel build: cinnamon-honey oat shake + gate eggs/Prime; sent 07:38, msg 1584550557119553628)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Oat shake: oats 60 g dry + collagen 2 scoops + honey 10 g + cinnamon, cold water (drinkable, NOT porridge) | ~333 | ~28.1 | ~4.1 | ~49.8 | ~111 |
+| Blueberries 100 g (only if any survived the pack-out) | ~57 | ~0.4 | 0 | ~14.1 | 0 |
+| Gate: boiled road eggs ×4 (airport-reserved) + Prime can | ~430 | ~56.8 | ~19.7 | ~1.6 | ~379 |
+| Layover/plane: 2nd Prime can | ~150 | ~32 | ~0.5 | ~0 | ~95 |
+| **Card total (audited; berries counted)** | **~970** | **~117.3** | ~24.3 | ~65.5 | **~585** |
+
+_SENT 07:38 → thread (msg 1584550557119553628). TRAVEL DAY: fridge drained Sunday → pantry-only build; oat bucket drains via the shake (legal format — drink, never porridge); road-4 eggs stay airport protein, NOT carded at home. Yesterday closed 103.6 P MISS → floors live; the shake alone is ~28.5 P (under the 40 floor on its own — travel-morning reality), so the floor lands as home+gate combined: 85.3 P banked by boarding ✓. DAY-CLOSE PROJECT: ~117.3 P banked pre-dinner → the destination dinner pre-commit (60+ P, protein anchor ordered FIRST, not rice-only) lands ~177 ✓; dinner <~55 P = day misses — this slot decides the window. Na ~585 pre-dinner, skip salty gate food (yesterday's 5,405 era-high needs the pull-down; Prime Na ~95/can ~est). Added sugar 14/30 (honey 8 + Prime 3×2). Pack check on card: Mg · minoxidil · creatine (in water — jug presumed packed/dead) · passport/wallet._
+
 ### 2026-12-20 (Sun) — 🟢 LEG B optional (his call) + LAST HOME DAY (flies Mon the 21st) — Lunch — CARD (fly-eve cleanout: garlic-parm pasta plate + Prime can + sour shot — pantry-only build, Na-lean; sent 11:09, msg 1584241277862674520)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
