@@ -2920,16 +2920,19 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 # 🏠 NEW ERA: HOME (departs Ann Arbor Mon Dec 21) — family cooking, plain hotpots, gym TBD
 
-### 2026-12-22 (Tue) — IN FLIGHT DFW→AUCKLAND (AA economy) — full service day: 2 pretzel packs + all three meal services (reconstructed from AA's standard long-haul pattern)
+### 2026-12-22 (Tue) — IN FLIGHT DFW→AUCKLAND (AA economy) — CONFIRMED build: chicken dinner + eggs-breakfast + Goldfish + cookies + David bar
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 2 pretzel packs (main cabin snack basket) | ~160 | ~4 | ~2 | ~34 | ~500 |
-| Main dinner tray: entrée + roll/butter + salad + brownie | ~800 | ~28 | ~30 | ~95 | ~1,600 |
+| Main dinner: CHICKEN entrée + roll/butter + salad + brownie (user-confirmed) | ~780 | ~30 | ~30 | ~92 | ~1,550 |
 | Mid-flight snack service | ~350 | ~12 | ~14 | ~42 | ~900 |
-| Pre-arrival breakfast (egg croissant/pancakes + yogurt) | ~450 | ~15 | ~20 | ~50 | ~700 |
-| **FLIGHT DAY (reconstructed, ±20%)** | **~1,760** | **~59** | ~66 | ~221 | **~3,700** |
+| Pre-arrival breakfast: eggs w/ mushroom + tomato (user-confirmed) | ~350 | ~16 | ~18 | ~12 | ~550 |
+| Mini pack Goldfish | ~120 | ~3 | ~5 | ~17 | ~250 |
+| AA cookies (the offered pack) | ~160 | ~2 | ~6 | ~25 | ~150 |
+| David protein bar, cookie batter flavor | ~250 | ~20 | ~16 | ~8 | ~75 |
+| **FLIGHT DAY v2 (±15%)** | **~2,170** | **~87** | ~91 | ~230 | **~3,975** |
 
-_RECONSTRUCTED from AA's standard international economy service rhythm (he ate everything offered: 2 pretzels leg 1, then dinner + snack + breakfast on the long haul). Travel-day mechanics: protein light (59 P), Na heavy (3,700 — airline food is brine with a boarding pass), calories actually fine. ±20% band is honest — exact trays vary. WATER is the counter-move: two salty days in a row means the flush is mandatory. AUCKLAND ARRIVAL: back on the 170-185 P chase from tomorrow — NZ groceries reset the whole board._
+_CONFIRMED DETAILS (user follow-up): dinner entrée = chicken ✓, breakfast = eggs w/ mushroom & tomato, plus a mini Goldfish pack, the AA cookies, and a David cookie-batter protein bar (the day's protein MVP at 20 g). Flight day upgraded: 2,170 kcal / ~87 P — the David bar + chicken dinner kept the protein respectable for a 15-hour travel day. Na ~3,975 — airline brine, water remains the counter-move. The reconstruction ±20% band now tightened to ±15% confirmed._
 
 ### 2026-12-24 (Wed, NZ local) — DAY 1 HOME (NZ) — holiday plate: white bread + wicked wing + fried chicken + 2 Krispy Kremes + chips
 | Item | kcal | Protein | F | C | Na (mg) |
