@@ -2931,6 +2931,18 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 _RECONSTRUCTED from AA's standard international economy service rhythm (he ate everything offered: 2 pretzels leg 1, then dinner + snack + breakfast on the long haul). Travel-day mechanics: protein light (59 P), Na heavy (3,700 — airline food is brine with a boarding pass), calories actually fine. ±20% band is honest — exact trays vary. WATER is the counter-move: two salty days in a row means the flush is mandatory. AUCKLAND ARRIVAL: back on the 170-185 P chase from tomorrow — NZ groceries reset the whole board._
 
+### 2026-12-24 (Wed, NZ local) — DAY 1 HOME (NZ) — holiday plate: white bread + wicked wing + fried chicken + 2 Krispy Kremes + chips
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Standard white bread ×3 slices | ~240 | ~8 | ~3 | ~45 | ~450 |
+| Wicked wing ×1 | ~130 | ~11 | ~8 | ~2 | ~350 |
+| Fried chicken piece ×1 (normal) | ~280 | ~20 | ~15 | ~8 | ~500 |
+| Krispy Kreme donuts ×2 | ~380 | ~4 | ~20 | ~44 | ~250 |
+| Chips ×2 servings | ~500 | ~6 | ~25 | ~60 | ~800 |
+| **DAY TOTAL (est ±20%, holiday mode)** | **~1,530** | **~49 ✗** | ~71 | ~159 | **~2,350** |
+
+_DAY 1 IN NZ: holiday mode fully engaged — bread, fried chicken, donuts, chips. Protein 49 P = the lowest logged day since the sick era; calories 1,530 fine; sugar ~30 g at cap. NO LECTURE: day one home, family food, Christmas-week eating is SUPPOSED to look like this for a day or two. The one flag: two straight low-protein days (59 flight + 49 today) — the body will ask for meat soon, and NZ summer BBQ season delivers it cheap. When the appetite normalizes: eggs or mince at breakfast, meat at dinner, back toward 150+. The ledger rides along either way — holiday entries get logged, not judged._
+
 ### 2026-12-21 (Mon) — TRAVEL/HOME DAY — steak family dinner + plain hotpot + half-pint Ben & Jerry's
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
