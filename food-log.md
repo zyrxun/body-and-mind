@@ -2920,6 +2920,17 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 # 🏠 NEW ERA: HOME (departs Ann Arbor Mon Dec 21) — family cooking, plain hotpots, gym TBD
 
+### 2026-12-22 (Tue) — IN FLIGHT DFW→AUCKLAND (AA economy) — full service day: 2 pretzel packs + all three meal services (reconstructed from AA's standard long-haul pattern)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 2 pretzel packs (main cabin snack basket) | ~160 | ~4 | ~2 | ~34 | ~500 |
+| Main dinner tray: entrée + roll/butter + salad + brownie | ~800 | ~28 | ~30 | ~95 | ~1,600 |
+| Mid-flight snack service | ~350 | ~12 | ~14 | ~42 | ~900 |
+| Pre-arrival breakfast (egg croissant/pancakes + yogurt) | ~450 | ~15 | ~20 | ~50 | ~700 |
+| **FLIGHT DAY (reconstructed, ±20%)** | **~1,760** | **~59** | ~66 | ~221 | **~3,700** |
+
+_RECONSTRUCTED from AA's standard international economy service rhythm (he ate everything offered: 2 pretzels leg 1, then dinner + snack + breakfast on the long haul). Travel-day mechanics: protein light (59 P), Na heavy (3,700 — airline food is brine with a boarding pass), calories actually fine. ±20% band is honest — exact trays vary. WATER is the counter-move: two salty days in a row means the flush is mandatory. AUCKLAND ARRIVAL: back on the 170-185 P chase from tomorrow — NZ groceries reset the whole board._
+
 ### 2026-12-21 (Mon) — TRAVEL/HOME DAY — steak family dinner + plain hotpot + half-pint Ben & Jerry's
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
