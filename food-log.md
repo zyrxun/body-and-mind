@@ -2929,10 +2929,10 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 | Pre-arrival breakfast: eggs w/ mushroom + tomato (user-confirmed) | ~350 | ~16 | ~18 | ~12 | ~550 |
 | Mini pack Goldfish | ~120 | ~3 | ~5 | ~17 | ~250 |
 | AA cookies (the offered pack) | ~160 | ~2 | ~6 | ~25 | ~150 |
-| David protein bar, cookie batter flavor | ~250 | ~20 | ~16 | ~8 | ~75 |
-| **FLIGHT DAY v2 (±15%)** | **~2,170** | **~87** | ~91 | ~230 | **~3,975** |
+| David protein bar, cookie batter (OFFICIAL: 150 kcal/20-28P — user was right, my 250 est was wrong) | ~150 | ~20 | ~5 | ~14 | ~75 |
+| **FLIGHT DAY v2 (±15%, David corrected 250→150)** | **~2,070** | **~87** | ~80 | ~236 | **~3,975** |
 
-_CONFIRMED DETAILS (user follow-up): dinner entrée = chicken ✓, breakfast = eggs w/ mushroom & tomato, plus a mini Goldfish pack, the AA cookies, and a David cookie-batter protein bar (the day's protein MVP at 20 g). Flight day upgraded: 2,170 kcal / ~87 P — the David bar + chicken dinner kept the protein respectable for a 15-hour travel day. Na ~3,975 — airline brine, water remains the counter-move. The reconstruction ±20% band now tightened to ±15% confirmed._
+_CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar — CALORIE CORRECTION via user check: David = **150 kcal official** (20-28 g protein), my 250 est was wrong. Flight day v2: 2,070 kcal / ~87 P. The David bar remains the protein MVP — 20 g at 150 kcal is elite density._
 
 ### 2026-12-24 (Wed, NZ local) — DAY 1 HOME (NZ) — holiday plate: white bread + wicked wing + fried chicken + 2 Krispy Kremes + chips
 | Item | kcal | Protein | F | C | Na (mg) |
