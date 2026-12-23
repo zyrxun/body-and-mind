@@ -2935,7 +2935,7 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar (150 kcal official — user check won), and 1 L UFC coconut water. THE COCONUT WATER LEDGER: +~2,000 mg potassium — a third of the 4,700-5,500 K goal in one bottle, legit rehydration after 15 h of cabin air — BUT ~52 g natural sugar (the day's biggest sugar hit; natural ≠ free, it still lands). Verdict: right drink for the wrong reason — as rehydration after travel it works, as a daily habit it's a sugar pipe. Flight day v2 final: 2,300 kcal / ~87 P / Na ~4,075._
 
-### 2026-12-24 (Wed, NZ local) — DAY 1 HOME (NZ) — holiday plate: white bread + wicked wing + fried chicken + 2 Krispy Kremes + chips
+### 2026-12-23 (Wed, NZ local) — DAY 1 HOME (NZ) — holiday plate: white bread + wicked wing + fried chicken + 2 Krispy Kremes + chips
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Standard white bread ×3 slices | ~240 | ~8 | ~3 | ~45 | ~450 |
