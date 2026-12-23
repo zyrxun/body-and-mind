@@ -90,19 +90,23 @@ _Source: food-log.md day totals — run `python3 macro_rollup.py` after closing 
 | 2026-12-17 | 🟢 | 230-250 ↓ (-112) | ~128 | | ~1128 | ~72.6 | ~52 | ~726 | 26% | 41% | 45% | sum-items |
 | 2026-12-18 | 🔴 | 100-120 ↑ (+83) | ~193 | | ~2330 | ~170.8 | ~101 | ~4130 | 29% | 39% | 33% | day-total |
 | 2026-12-19 | 🟢 | 230-250 ↑ (+133) | ~373 | | ~3755 | ~179.8 | ~167 | ~7900 | 19% | 40% | 40% | sum-actuals |
-| 2026-12-20 | 🟡 | 160-180 ↓ (-11) | ~159 | | ~1910 | ~69.0 | ~94 | ~4300 | 14% | 44% | 33% | day-total |
+| 2026-12-20 | 🟡 | 160-180 ↑ (+64) | ~234 | | ~2560 | ~103.6 | ~114 | ~5405 | 16% | 40% | 37% | day-total |
+| 2026-12-21 | ❓ | — | ~64 | | ~1380 | ~102.6 | ~83 | ~345 | 30% | 54% | 19% | day-total |
+| 2026-12-22 | ❓ | — | ~576 | | ~4600 | ~174.0 | ~160 | ~8150 | 15% | 31% | 50% | sum-items |
+| 2026-12-23 | ❓ | — | ~159 | | ~1530 | ~49.0 | ~71 | ~2350 | 13% | 42% | 42% | day-total |
+| 2026-12-24 | ❓ | — | ~60 | | ~560 | ~9.0 | ~15 | ~200 | 6% | 24% | 43% | sum-items |
 
 ## Lift-day vs rest-day macros (carb-cycle correlation)
 
-- **Lift days (🟢🟡, n=7):** carbs ~245 g · protein ~143.9 g · kcal ~2543
+- **Lift days (🟢🟡, n=7):** carbs ~255 g · protein ~148.8 g · kcal ~2636
 - **Rest days (🔴, n=1):** carbs ~193 g · protein ~170.8 g · kcal ~2330
-- **Carb differential:** +52 g on lift days
+- **Carb differential:** +62 g on lift days
 _Correlation matures as lift sessions get logged (tag = 🟢 hard / 🟡 light / 🔴 rest in carb-cycle-tags.csv). Next step: date-stamped lift performance from lifts/ CSVs → carb intake vs actual load moved._
 
-## 7-day averages (2026-12-14 → 2026-12-20, n=7)
+## 7-day averages (2026-12-18 → 2026-12-24, n=7)
 
-- **kcal:** ~2377
-- **Protein:** ~125.6 g/day
-- **Fat:** ~103 g/day
-- **Carbs:** ~229 g/day
-- **Na:** ~3764 mg/day
+- **kcal:** ~2388
+- **Protein:** ~112.7 g/day
+- **Fat:** ~102 g/day
+- **Carbs:** ~237 g/day
+- **Na:** ~4069 mg/day

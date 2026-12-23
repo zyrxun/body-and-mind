@@ -2935,6 +2935,13 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar (150 kcal official — user check won), and 1 L UFC coconut water. THE COCONUT WATER LEDGER: +~2,000 mg potassium — a third of the 4,700-5,500 K goal in one bottle, legit rehydration after 15 h of cabin air — BUT ~52 g natural sugar (the day's biggest sugar hit; natural ≠ free, it still lands). Verdict: right drink for the wrong reason — as rehydration after travel it works, as a daily habit it's a sugar pipe. Flight day v2 final: 2,300 kcal / ~87 P / Na ~4,075._
 
+### 2026-12-24 (Wed, NZ local) — BREAKFAST — EATEN (sister's homemade mango roll cake, 2 thick slices ~200 g)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Mango roll cake, 2 slices ~200 g (sponge + real mango + cream, homemade) | ~560 | ~9 | ~15 | ~60 | ~200 |
+
+_HOMEMADE = better ingredients, not lighter macros: real mango + real cream still means sponge + sugar + fat — ~560 kcal / ~36 g sugar for the two slices. But the ledger's official position on sister-baked goods: family baking is the GOOD kind of sugar spend — made with real fruit and cream, not stabilizer sludge. Logged as breakfast, holiday rules apply, protein chase resumes at the next real meal._
+
 ### 2026-12-23 (Wed, NZ local) — DAY 1 HOME (NZ) — holiday plate: white bread + wicked wing + fried chicken + 2 Krispy Kremes + chips
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
