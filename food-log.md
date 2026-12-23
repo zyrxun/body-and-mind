@@ -2930,9 +2930,10 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 | Mini pack Goldfish | ~120 | ~3 | ~5 | ~17 | ~250 |
 | AA cookies (the offered pack) | ~160 | ~2 | ~6 | ~25 | ~150 |
 | David protein bar, cookie batter (OFFICIAL: 150 kcal/20-28P — user was right, my 250 est was wrong) | ~150 | ~20 | ~5 | ~14 | ~75 |
-| **FLIGHT DAY v2 (±15%, David corrected 250→150)** | **~2,070** | **~87** | ~80 | ~236 | **~3,975** |
+| UFC coconut water, 1 L (natural sugars ~52 g, potassium ~2,000 mg) | ~230 | 0 | 0 | ~52 | ~100 |
+| **FLIGHT DAY v2 (±15%, David corrected 250→150)** | **~2,300** | **~87** | ~80 | ~288 | **~4,075** |
 
-_CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar — CALORIE CORRECTION via user check: David = **150 kcal official** (20-28 g protein), my 250 est was wrong. Flight day v2: 2,070 kcal / ~87 P. The David bar remains the protein MVP — 20 g at 150 kcal is elite density._
+_CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar (150 kcal official — user check won), and 1 L UFC coconut water. THE COCONUT WATER LEDGER: +~2,000 mg potassium — a third of the 4,700-5,500 K goal in one bottle, legit rehydration after 15 h of cabin air — BUT ~52 g natural sugar (the day's biggest sugar hit; natural ≠ free, it still lands). Verdict: right drink for the wrong reason — as rehydration after travel it works, as a daily habit it's a sugar pipe. Flight day v2 final: 2,300 kcal / ~87 P / Na ~4,075._
 
 ### 2026-12-24 (Wed, NZ local) — DAY 1 HOME (NZ) — holiday plate: white bread + wicked wing + fried chicken + 2 Krispy Kremes + chips
 | Item | kcal | Protein | F | C | Na (mg) |
