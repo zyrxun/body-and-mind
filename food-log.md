@@ -2935,6 +2935,18 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar (150 kcal official — user check won), and 1 L UFC coconut water. THE COCONUT WATER LEDGER: +~2,000 mg potassium — a third of the 4,700-5,500 K goal in one bottle, legit rehydration after 15 h of cabin air — BUT ~52 g natural sugar (the day's biggest sugar hit; natural ≠ free, it still lands). Verdict: right drink for the wrong reason — as rehydration after travel it works, as a daily habit it's a sugar pipe. Flight day v2 final: 2,300 kcal / ~87 P / Na ~4,075._
 
+### 2026-12-25 (Thu, NZ local) — 🎄 CHRISTMAS DAY — egg breakfast + feast lunch (lobster noodles, brisket, focaccia) + Famous Eddie's Mt Eden dinner (steak + tomato pasta / grilled chicken + creamy garlic pasta)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Breakfast: 1 egg | ~70 | ~6.3 | ~5 | ~1 | ~70 |
+| Christmas feast: lobster noodles (share) | ~350 | ~18 | ~12 | ~40 | ~600 |
+| Brisket portion | ~350 | ~30 | ~22 | ~5 | ~500 |
+| Focaccia ×2 pieces | ~400 | ~8 | ~12 | ~58 | ~550 |
+| Famous Eddie's: MR steak + tomato pasta half + grilled chicken + creamy garlic pasta half | ~1,150 | ~85 | ~45 | ~95 | ~1,500 |
+| **CHRISTMAS FINAL (est ±15%)** | **~2,320** | **~147.3** | ~96 | ~199 | **~3,220** |
+
+ CHRISTMAS VERDICT: 147.3 P on Christmas Day — 23 under the floor and the closest any holiday has come. Steak medium-rare + grilled chicken + lobster = triple protein engines; the feast was genuinely well-built (no sugar bomb in sight, the dessert slot never fired). Calories 2,320 — inside the train-day band. For a holiday in holiday week, this is effectively a GREEN. The egg at breakfast was cute but irrelevant — the feast carried it._
+
 ### 2026-12-24 (Wed, NZ local) — BREAKFAST — EATEN (sister's homemade mango roll cake, 2 thick slices ~200 g)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
