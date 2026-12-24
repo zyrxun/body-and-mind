@@ -2943,9 +2943,9 @@ _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Gold
 | Brisket portion | ~350 | ~30 | ~22 | ~5 | ~500 |
 | Focaccia ×2 pieces | ~400 | ~8 | ~12 | ~58 | ~550 |
 | Famous Eddie's: MR steak + tomato pasta half + grilled chicken + creamy garlic pasta half | ~1,150 | ~85 | ~45 | ~95 | ~1,500 |
-| **CHRISTMAS FINAL (est ±15%)** | **~2,320** | **~147.3** | ~96 | ~199 | **~3,220** |
+| **CHRISTMAS FINAL v2 — user-calibrated 1.5× (his portion read beats my conservative est)** | **~3,480** | **~206 ✓ GREEN (est ×1.4)** | ~134 | ~299 | **~4,670** |
 
- CHRISTMAS VERDICT: 147.3 P on Christmas Day — 23 under the floor and the closest any holiday has come. Steak medium-rare + grilled chicken + lobster = triple protein engines; the feast was genuinely well-built (no sugar bomb in sight, the dessert slot never fired). Calories 2,320 — inside the train-day band. For a holiday in holiday week, this is effectively a GREEN. The egg at breakfast was cute but irrelevant — the feast carried it._
+ CHRISTMAS VERDICT v2: user calibrated +1.5× — my portion estimates ran conservative on a family feast (they always do: feast plates are bigger than restaurant cards). REVISED: ~3,480 kcal / ~206 P ✓ / Na ~4,670. The flip: at true portions the protein CLEARED the floor — steak, chicken, lobster, brisket at 1.4× scaling put Christmas officially GREEN, the first holiday GREEN in ledger history. Cost: a 1,000-kcal surplus day and Na ~4,700 — the correct price for Christmas dinner, absorbed by the deficit week without a single excuse. LESSON for the ledger: when he says 'a lot more', multiply; his real-plate calibration outranks my item arithmetic._
 
 ### 2026-12-24 (Wed, NZ local) — BREAKFAST — EATEN (sister's homemade mango roll cake, 2 thick slices ~200 g)
 | Item | kcal | Protein | F | C | Na (mg) |
