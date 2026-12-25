@@ -2935,6 +2935,17 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar (150 kcal official — user check won), and 1 L UFC coconut water. THE COCONUT WATER LEDGER: +~2,000 mg potassium — a third of the 4,700-5,500 K goal in one bottle, legit rehydration after 15 h of cabin air — BUT ~52 g natural sugar (the day's biggest sugar hit; natural ≠ free, it still lands). Verdict: right drink for the wrong reason — as rehydration after travel it works, as a daily habit it's a sugar pipe. Flight day v2 final: 2,300 kcal / ~87 P / Na ~4,075._
 
+### 2026-12-26 (Fri, NZ local) — Breakfast — EATEN (half banana + 1 egg + latte with milk + pink grapefruit/pomelo segments — photo ✓)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Half banana | ~45 | ~0.5 | 0 | ~12 | ~1 |
+| 1 egg | ~70 | ~6.3 | ~5 | ~1 | ~70 |
+| Latte with milk (~300 ml milk) | ~170 | ~9 | ~7 | ~14 | ~120 |
+| Pink grapefruit/pomelo segments, ~150 g flesh (photo) | ~55 | ~1 | 0 | ~14 | ~10 |
+| **Breakfast actual** | **~340** | **~16.8** | ~12 | ~41 | **~200** |
+
+_NZ summer citrus in the bowl — big pink segments, thick pith: grapefruit or pomelo (summer season). Light travel-recovery breakfast: ~340/16.8 P — the latte is carrying half the protein. Protein chase note: need ~150 more P from lunch+dinner; the NZ grill/BBQ proteins deliver when the family cooks._
+
 ### 2026-12-25 (Thu, NZ local) — 🎄 CHRISTMAS DAY — egg breakfast + feast lunch (lobster noodles, brisket, focaccia) + Famous Eddie's Mt Eden dinner (steak + tomato pasta / grilled chicken + creamy garlic pasta)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
