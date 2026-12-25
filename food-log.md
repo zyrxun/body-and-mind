@@ -2935,7 +2935,7 @@ _Sober-friendly zero-sugar mixer = great call. Sodium blew the 1,300 cap (pho br
 
 _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Goldfish, AA cookies, David cookie-batter bar (150 kcal official — user check won), and 1 L UFC coconut water. THE COCONUT WATER LEDGER: +~2,000 mg potassium — a third of the 4,700-5,500 K goal in one bottle, legit rehydration after 15 h of cabin air — BUT ~52 g natural sugar (the day's biggest sugar hit; natural ≠ free, it still lands). Verdict: right drink for the wrong reason — as rehydration after travel it works, as a daily habit it's a sugar pipe. Flight day v2 final: 2,300 kcal / ~87 P / Na ~4,075._
 
-### 2026-12-26 (Fri, NZ local) — Breakfast — EATEN (half banana + 1 egg + latte with milk + pink grapefruit/pomelo segments — photo ✓)
+### 2026-12-26 (Fri, NZ local) — SKEWER DAY (family BBQ skewers) — Breakfast — EATEN (half banana + 1 egg + latte with milk + pink grapefruit/pomelo segments — photo ✓)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Half banana | ~45 | ~0.5 | 0 | ~12 | ~1 |
@@ -2946,17 +2946,22 @@ _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Gold
 
 _NZ summer citrus in the bowl — big pink segments, thick pith: grapefruit or pomelo (summer season). Light travel-recovery breakfast: ~340/16.8 P — the latte is carrying half the protein. Protein chase note: need ~150 more P from lunch+dinner; the NZ grill/BBQ proteins deliver when the family cooks._
 
-### 2026-12-25 (Thu, NZ local) — 🎄 CHRISTMAS DAY — egg breakfast + feast lunch (lobster noodles, brisket, focaccia) + Famous Eddie's Mt Eden dinner (steak + tomato pasta / grilled chicken + creamy garlic pasta)
+### 2026-12-24 (Thu, NZ local) — 🎄 CHRISTMAS EVE FEAST — egg breakfast + family feast lunch (lobster noodles, brisket, focaccia — dates corrected per user: feast was the 24th)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Breakfast: 1 egg | ~70 | ~6.3 | ~5 | ~1 | ~70 |
 | Christmas feast: lobster noodles (share) | ~350 | ~18 | ~12 | ~40 | ~600 |
 | Brisket portion | ~350 | ~30 | ~22 | ~5 | ~500 |
 | Focaccia ×2 pieces | ~400 | ~8 | ~12 | ~58 | ~550 |
+| **EVE FEAST subtotal (×1.5 user calibration)** | **~1,755** | **~92** | ~66 | ~157 | ~2,000 |
+
+### 2026-12-25 (Thu, NZ local) — 🎄 CHRISTMAS DAY — Famous Eddie's Mt Eden dinner (MR steak + tomato pasta half / grilled chicken + creamy garlic pasta half) + Gocha milk tea
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
 | Famous Eddie's: MR steak + tomato pasta half + grilled chicken + creamy garlic pasta half | ~1,150 | ~85 | ~45 | ~95 | ~1,500 |
 | **CHRISTMAS FINAL v2 — user-calibrated 1.5× (his portion read beats my conservative est)** | **~3,480** | **~206 ✓ GREEN (est ×1.4)** | ~134 | ~299 | **~4,670** |
 | Gocha milk tea "3J" (boba + pudding + grass jelly), regular, 50% sugar / 50% ice | ~400 | ~5 | ~10 | ~60 | ~150 |
-| **CHRISTMAS GRAND TOTAL v3** | **~3,880** | **~211 ✓ GREEN** | ~144 | ~359 | **~4,820** |
+| **FEAST GRAND TOTAL v3 (spans 12-24 + 12-25)** | **~3,880** | **~211 ✓ GREEN** | ~144 | ~359 | **~4,820** |
 
  CHRISTMAS VERDICT v2: user calibrated +1.5× — my portion estimates ran conservative on a family feast (they always do: feast plates are bigger than restaurant cards). REVISED: ~3,480 kcal / ~206 P ✓ / Na ~4,670. The flip: at true portions the protein CLEARED the floor — steak, chicken, lobster, brisket at 1.4× scaling put Christmas officially GREEN, the first holiday GREEN in ledger history. Cost: a 1,000-kcal surplus day and Na ~4,700 — the correct price for Christmas dinner, absorbed by the deficit week without a single excuse. LESSON for the ledger: when he says 'a lot more', multiply; his real-plate calibration outranks my item arithmetic. AND the dessert slot DID fire — Gocha milk tea 3J at 50% sugar (boba+pudding+grass jelly, ~400 kcal / ~45 g sugar): the 50/50 order was textbook harm-reduction, half the sugar of full-sweet without losing the drink. GRAND TOTAL v3: ~3,880 kcal / ~211 P ✓ / Na ~4,820 — the biggest, greenest holiday in ledger history._
 
