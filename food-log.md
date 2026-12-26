@@ -2944,9 +2944,10 @@ _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Gold
 | Pink grapefruit/pomelo segments, ~150 g flesh (photo) | ~55 | ~1 | 0 | ~14 | ~10 |
 | Toblerone, 1 triangle (~12 g) | ~64 | ~0.8 | ~4 | ~7 | ~10 |
 | Weilong Fengchi Kelp hot&spicy (official label: 38 kcal/100 g, salt 3.28 g → Na ~1,310 mg/100 g), half bag est 55 g | ~21 | ~0.8 | ~0.5 | ~2 | ~720 |
-| **Known intake (skewers unreported, kelp bag size est)** | **~1,101** | **~44.4** | ~76 | ~290 | **~4,010** |
+| Lunch plate (photo): baked salmon ~240 g + braised dark meat ~80 g + roast kabocha ~150 g + steamed cabbage ~150 g | ~785 | ~78 | ~40 | ~30 | ~105 |
+| **Known intake (dinner pending)** | **~1,986** | **~122.4** | ~116 | ~322 | **~4,140** |
 
-_SNACK AUDIT: the kelp is the best snack find of the month — official label 38 kcal/100 g, ~1.4 P, and crunchy spicy for essentially free calories; its only debt is sodium (~720 mg for half a bag). The Toblerone is its usual 64-kcal sugar triangle. If he crushed the WHOLE kelp bag (110 g), it's still just 42 kcal — add Na ~720 more. Known-day intake ~1,101 with skewer counts still owed from yesterday._
+_SNACK AUDIT: the kelp is the best snack find of the month — official label 38 kcal/100 g; its only debt is sodium (~720 mg per half bag). The Toblerone is its usual 64-kcal sugar triangle. LUNCH PLATE (photo) = the home-era template dish: baked salmon (~240 g, ~53 P) + braised dark meat + roast kabocha + steamed cabbage — 785 kcal / 78 P at Na ~105. Whole-food, protein-dense, restaurant-free: THIS is what a 170-P day is built from. Day at ~1,986 / 122.4 P / Na ~4,140 — dinner with ~50 P closes GREEN even after the kelp salt._
 
 ### 2026-12-26 (Fri, NZ local) — SKEWER DAY — Breakfast — EATEN (half banana + 1 egg + latte with milk + pink grapefruit/pomelo segments — photo ✓); skewer counts never reported — family BBQ logged as breakfast-only
 | Item | kcal | Protein | F | C | Na (mg) |
