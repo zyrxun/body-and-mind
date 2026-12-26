@@ -2945,9 +2945,12 @@ _CONFIRMED DETAILS: chicken dinner ✓, eggs-mushroom-tomato breakfast ✓, Gold
 | Toblerone, 1 triangle (~12 g) | ~64 | ~0.8 | ~4 | ~7 | ~10 |
 | Weilong Fengchi Kelp hot&spicy (official label: 38 kcal/100 g, salt 3.28 g → Na ~1,310 mg/100 g), half bag est 55 g | ~21 | ~0.8 | ~0.5 | ~2 | ~720 |
 | Lunch plate (photo): baked salmon ~240 g + braised dark meat ~80 g + roast kabocha ~150 g + steamed cabbage ~150 g | ~785 | ~78 | ~40 | ~30 | ~105 |
-| **Known intake (dinner pending)** | **~1,986** | **~122.4** | ~116 | ~322 | **~4,140** |
+| Bluebird Chicken Thin Cut chips ×3.5 servings (official ~145 kcal/serving, Na 131/serving) | ~508 | ~7 | ~31 | ~49 | ~459 |
+| Shamiana (Westfield Albany food court) butter chicken + rice combo, HALF (venue identified via UberEats listing) | ~675 | ~30 | ~38 | ~55 | ~1,200 |
+| HunGryTEA Berrylicious Mulberry Yogurt (桑葚莓酪酪), large, minimal sugar 少糖 | ~270 | ~8 | ~6 | ~40 | ~150 |
+| **SATURDAY FINAL (est ±15%)** | **~2,663** | **~141.4 ✗ (29 short)** | ~101 | ~297 | **~2,845** |
 
-_SNACK AUDIT: the kelp is the best snack find of the month — official label 38 kcal/100 g; its only debt is sodium (~720 mg per half bag). The Toblerone is its usual 64-kcal sugar triangle. LUNCH PLATE (photo) = the home-era template dish: baked salmon (~240 g, ~53 P) + braised dark meat + roast kabocha + steamed cabbage — 785 kcal / 78 P at Na ~105. Whole-food, protein-dense, restaurant-free: THIS is what a 170-P day is built from. Day at ~1,986 / 122.4 P / Na ~4,140 — dinner with ~50 P closes GREEN even after the kelp salt._
+_SNACK AUDIT: kelp = best snack find of the month (38 kcal/100 g official). LUNCH PLATE (photo) = the home-era template: baked salmon + braised meat + kabocha + cabbage = 785/78P at Na ~105. EVENING STACK: Bluebird chicken chips ×3.5 servings (official 145 kcal/serving — the '3.5 health star' thin cut is actually the lighter chip), Shamiana butter chicken + rice combo HALF (venue FOUND: Shamiana, Westfield Albany food court — full combo runs the $26 meal-deal tier), and HunGryTEA Berrylicious Mulberry Yogurt with minimal sugar (the 少糖 order was the right call — a full-sugar version would add ~25 g). SAT FINAL: ~2,663 / ~141.4 P — 29 short of the floor, Na ~2,845 is HALF of last Saturday's 5,405. The salmon lunch carried the day; chips + butter chicken were the holiday tax._
 
 ### 2026-12-26 (Fri, NZ local) — SKEWER DAY — Breakfast — EATEN (half banana + 1 egg + latte with milk + pink grapefruit/pomelo segments — photo ✓); skewer counts never reported — family BBQ logged as breakfast-only
 | Item | kcal | Protein | F | C | Na (mg) |
