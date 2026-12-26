@@ -2,6 +2,7 @@
 # RULE: crons + assistant check this BEFORE carding. "suggest me to eat the same thing 3 times in a day" = banned (his 11-11 ask).
 # Legend: ✅ stocked · ⚠️ unverified/low · ❌ out · 🚫 embargo (rebuy planned)
 # LAST FULL UPDATE: 12-02 11:00 (lunch cron: breast bag CONSUMED at 10:57 early lunch — 236 g cooked, whole bag · eggs RESOLVED: 3 were left, now truly 0 · sour-shot kit CONFIRMED live · fish-oil protocol = 3/day split)
+# PARTIAL SYNC 12-26 11:05 ET (lunch cron, holiday mode): ruling HELD — fires ~05:05 AM NZT SUN Dec 27 (pre-dawn his side) → NO CARD, silent · 12-27 NZ breakfast already logged by chat sessions — chat owns NZ logging · no cron cards until back in Ann Arbor or he asks
 # PARTIAL SYNC 12-26 07:35 ET (breakfast cron, holiday mode): ruling HELD — fires ~01:35 AM NZT SUN Dec 27 (pre-dawn his side) → NO CARD, silent · NZ 12-26 SKEWER DAY + 12-27 breakfast (banana/egg/latte/pomelo, photo ✓) already logged by chat sessions — chat owns NZ logging · no cron cards until back in Ann Arbor or he asks
 # PARTIAL SYNC 12-25 11:05 ET (lunch cron, holiday mode): ruling HELD — fires ~05:05 AM NZT SAT Dec 26 (Boxing Day, pre-dawn his side) → NO CARD, silent · Christmas 12-25 GREEN ~211 P stands · no cron cards until back in Ann Arbor or he asks
 # PARTIAL SYNC 12-25 07:35 ET (breakfast cron, holiday mode): ruling HELD — fires ~01:35 AM NZT SAT Dec 26 (Boxing Day, pre-dawn his side) → NO CARD, silent · Christmas 12-25 already logged GREEN ~211 P by chat sessions (grand total v3) · no cron cards until back in Ann Arbor or he asks
