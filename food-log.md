@@ -2962,7 +2962,27 @@ _SNACK AUDIT: kelp = best snack find of the month (38 kcal/100 g official). LUNC
 | **Known intake (skewers unreported)** | **~340** | **~16.8** | ~12 | ~41 | **~200** |
 
 _Breakfast logged real-time; the day's skewers went unreported — holiday ledger tolerance: known items counted, unknown skewers acknowledged as likely +40-60 P._
-### 2026-12-27 (Sat, NZ local) — day open — eaten through lunch, dinner pending
+### 2026-12-28 (Sun, NZ local) — Breakfast — EATEN (1 egg + 2 light thin pancakes)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 1 egg | ~70 | ~6.3 | ~5 | ~1 | ~70 |
+| 2 light thin pancakes (crepe-style, no syrup/butter reported) | ~220 | ~6 | ~6 | ~34 | ~30 |
+| **Breakfast actual** | **~290** | **~12.3** | ~11 | ~35 | **~100** |
+
+_Light Sunday breakfast: 290 kcal / 12.3 P. The chase stands at ~158 P from lunch + dinner — steak/BBQ/salmon nights close it; bread-and-snack days don't._
+
+### 2026-12-28 (Sun, NZ local) — Lunch + snacks — EATEN (half banh mi from Pho & Co + Bluebird sour cream & chives ×1 serving + peach ring + 2 pineapple candies + a nectarine)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Banh mi (Pho & Co), HALF — the other half boxed for tomorrow | ~315 | ~17 | ~8 | ~35 | ~700 |
+| Bluebird Original Sour Cream & Chives, 1 serving (~25 g) | ~137 | ~2 | ~8 | ~14 | ~150 |
+| Peach ring gummy | ~35 | 0 | 0 | ~8 | ~5 |
+| Pineapple candies ×2 | ~40 | 0 | 0 | ~10 | ~5 |
+| Nectarine, 1 medium | ~63 | ~1.5 | 0 | ~15 | ~2 |
+| **Added at lunch** | **~550** | **~20.5** | ~16 | ~82 | **~860** |
+
+**SUNDAY SO FAR: ~840 kcal / ~32.8 P / Na ~970 — dinner pending**
+_The half-banh-mi play = the other half becomes tomorrow's lunch (the boxed-half strategy that worked for Cane's). Candy = 75 kcal of pure sugar gummies, holiday-legal. The nectarine is NZ summer doing its thing. Day needs ~140 P from dinner — meat anchor required._
 
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
