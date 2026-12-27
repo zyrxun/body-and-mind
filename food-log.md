@@ -2979,11 +2979,11 @@ _Light Sunday breakfast: 290 kcal / 12.3 P. The chase stands at ~158 P from lunc
 | Peach ring gummy | ~35 | 0 | 0 | ~8 | ~5 |
 | Pineapple candies ×2 | ~40 | 0 | 0 | ~10 | ~5 |
 | Nectarine, 1 medium | ~63 | ~1.5 | 0 | ~15 | ~2 |
-| Pho & Co bún bowl (photo): vermicelli + lettuce + sprouts + carrot + egg-shred, sriracha on the side, nuoc-cham dressing | ~430 | ~13 | ~6 | ~60 | ~850 |
-| **Added at lunch** | **~980** | **~33.5** | ~22 | ~142 | **~1,710** |
+| Pho & Co bún bowl (photo): vermicelli + lettuce + sprouts + carrot + egg-shred + CHICKEN ~30 g (user-corrected 15→30), sriracha on the side, nuoc-cham dressing | ~496 | ~21 | ~8 | ~64 | ~880 |
+| **Added at lunch** | **~1,046** | **~41.5** | ~24 | ~146 | **~1,740** |
 
-**SUNDAY SO FAR: ~1,270 kcal / ~45.8 P / Na ~1,820 — dinner pending**
-_The half-banh-mi play = the other half becomes tomorrow's lunch (the boxed-half strategy that worked for Cane's). Candy = 75 kcal of pure sugar gummies, holiday-legal. The nectarine is NZ summer doing its thing. The bun bowl adds volume + veg at light cost (~430/13P). Day at ~1,270 / ~46 P — the chase now needs ~125 P from dinner: a proper meat anchor, no bread-and-snack exits._
+**SUNDAY SO FAR: ~1,336 kcal / ~54.1 P / Na ~1,850 — dinner pending**
+_The half-banh-mi play = the other half becomes tomorrow's lunch (the boxed-half strategy that worked for Cane's). Candy = 75 kcal of pure sugar gummies, holiday-legal. The nectarine is NZ summer doing its thing. The bun bowl's chicken corrected 15→30 g (8 P — the bowl's biggest protein line). Day at ~1,336 / ~54 P — the chase needs ~116 P from dinner: a proper meat anchor, no bread-and-snack exits._
 
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
