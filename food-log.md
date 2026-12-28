@@ -2971,22 +2971,18 @@ _Breakfast logged real-time; the day's skewers went unreported — holiday ledge
 
 _Light Sunday breakfast: 290 kcal / 12.3 P. The chase stands at ~158 P from lunch + dinner — steak/BBQ/salmon nights close it; bread-and-snack days don't._
 
-### 2026-12-28 (Sun, NZ local) — Dinner — EATEN (oyakodon-style bowl: fried karaage chicken + simmered egg over rice + miso soup — photo)
-| Item | kcal | Protein | F | C | Na (mg) |
-|---|---|---|---|---|---|
-| Oyakodon bowl: karaage chicken ~130 g + simmered egg + rice ~200 g + scallion | ~800 | ~50 | ~28 | ~85 | ~1,400 |
-| Miso soup (nameko mushroom) | ~60 | ~3 | ~2 | ~6 | ~700 |
-| **SUNDAY 12-28 FINAL** | **~2,196** | **~106.8 ✗ (63 short)** | ~55 | ~181 | **~3,940** |
+**SUNDAY 12-28 FINAL: ~1,336 kcal / ~54.1 P ✗ (116 short) / Na ~1,850 — dinner never happened (light day, user-confirmed: no oyakodon — that bowl was MONDAY's lunch)**
 
-_The Japanese anchor arrived: oyakodon = THE chicken-and-egg window dish, 50 P in a bowl. Day closed 106.8 — miss, but calories 2,196 in band and the protein direction correct (46 P at lunch+bfst → 53 at dinner). Holiday week stays honest: logged, not judged._
+_Sunday closed light: breakfast + Pho & Co lunch + snacks only, ~54 P. A genuine rest-day appetite day — logged, not judged._
 
 ### 2026-12-29 (Mon, NZ local) — Breakfast (1 egg) + Dinner (KFC DOOM combo + 3 tenders — fan-compiled macro estimates, KFC NZ page values JS-locked)
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Breakfast: 1 egg | ~70 | ~6.3 | ~5 | ~1 | ~70 |
+| LUNCH: oyakodon-style bowl (photo): karaage chicken ~130 g + simmered egg over rice ~200 g + scallion + miso soup (nameko) — user-confirmed same-day | ~860 | ~53 | ~30 | ~91 | ~2,100 |
 | KFC DOOM Burger Combo (black-sesame bun + fried chicken patty + fries + drink; third-party calc: 823 kcal / 33 P) | ~823 | ~33 | ~39 | ~85 | ~1,700 |
 | DOOM tenders ×3 (~180 kcal each, ~11 P each) | ~540 | ~33 | ~29 | ~27 | ~900 |
-| **MONDAY SO FAR** | **~1,433** | **~72.3** | ~73 | ~113 | **~2,670** |
+| **MONDAY FINAL (est ±15%)** | **~2,293** | **~125.3 ✗ (45 short)** | ~102 | ~204 | **~4,780** |
 
 _THE DOOM STACK: KFC's Avengers-collab menu — the burger alone is 823 kcal/33 P (gygcalories full-build calc); tenders at ~11 P each are the legit protein. Dinner ~1,363/66 P — calories fine, protein 23 P short of the green floor for the day. KFC NZ's own nutrition page keeps Doom values behind JS so the numbers are fan-compiled ±15% — if the in-store receipt shows kJ, send it._
 
