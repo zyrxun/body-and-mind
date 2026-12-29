@@ -3054,7 +3054,12 @@ _DAY 1 IN NZ: holiday mode fully engaged — bread, fried chicken, donuts, chips
 _FIRST ENTRY OF THE HOME ERA — and the contrast is the story: Na 345 mg. The day after a 5,405-mg farewell tour, the family serves PLAIN hotpot (no base packet — the home style) and a shared bone-in steak, and the ledger records the lightest-sodium day since early December. Protein ~103 P — under window (travel + jet lag, fine), calories 1,380 — deficit sized for tomorrow's recovery. The sugar line: half-pint B&J ~50 g = the one treat, over cap, accepted as travel-day mechanics. THE PLAIN HOTPOT FINALLY FIRED — in a different city with different beef. The Ann Arbor lamb remains frozen, awaiting its 2027 debut. RESUME NORMAL SCHEDULE: water hard (two 4k+ Na days + flight dehydration), sleep local, creatine 5 g, and the window chases again tomorrow._
 
 
-### 2026-12-30 (Tue, NZ local) — Dinner — EATEN (home plate: garlic prawns + tomato-scrambled egg + zucchini/pumpkin/eggplant + cucumber salad — photo)
+### 2026-12-30 (Tue, NZ local) — Lunch — EATEN (Black Antler Confit Garlic & Mushroom Risotto)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Confit garlic & mushroom risotto (spinach, crispy shallots; menu $26) | ~780 | ~18 | ~34 | ~98 | ~1,200 |
+
+_HOME ERA LUNCH: creamy risotto is the exact restaurant dish that eats calories without carrying protein — ~780/18 P. Dinner prawns + egg still rescued the day with 54 P, but combined known day = ~1,345 kcal / ~72 P before any breakfast/snacks. Next Black Antler order: venison osso bucco or Noble sirloin, not another cream-and-carb plate._
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | Garlic prawns, ~180 g cooked (~9 pieces) | ~180 | ~43 | ~3 | ~2 | ~500 |
