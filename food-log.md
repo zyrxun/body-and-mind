@@ -3052,3 +3052,16 @@ _DAY 1 IN NZ: holiday mode fully engaged — bread, fried chicken, donuts, chips
 | **DAY TOTAL (est ±15%)** | **~1,380** | **~102.6** | ~83 | ~64 | **~345** |
 
 _FIRST ENTRY OF THE HOME ERA — and the contrast is the story: Na 345 mg. The day after a 5,405-mg farewell tour, the family serves PLAIN hotpot (no base packet — the home style) and a shared bone-in steak, and the ledger records the lightest-sodium day since early December. Protein ~103 P — under window (travel + jet lag, fine), calories 1,380 — deficit sized for tomorrow's recovery. The sugar line: half-pint B&J ~50 g = the one treat, over cap, accepted as travel-day mechanics. THE PLAIN HOTPOT FINALLY FIRED — in a different city with different beef. The Ann Arbor lamb remains frozen, awaiting its 2027 debut. RESUME NORMAL SCHEDULE: water hard (two 4k+ Na days + flight dehydration), sleep local, creatine 5 g, and the window chases again tomorrow._
+
+
+### 2026-12-30 (Tue, NZ local) — Dinner — EATEN (home plate: garlic prawns + tomato-scrambled egg + zucchini/pumpkin/eggplant + cucumber salad — photo)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| Garlic prawns, ~180 g cooked (~9 pieces) | ~180 | ~43 | ~3 | ~2 | ~500 |
+| Tomato-scrambled egg ×1 | ~100 | ~7 | ~7 | ~4 | ~100 |
+| Cooked vegetables (zucchini/pumpkin/eggplant), ~250 g | ~100 | ~3 | ~3 | ~18 | ~50 |
+| Cucumber side salad, ~100 g | ~50 | ~1 | ~3 | ~7 | ~50 |
+| Cooking oil/sauce allowance | ~135 | 0 | ~15 | 0 | 0 |
+| **DINNER ACTUAL (photo est ±20%)** | **~565** | **~54** | ~31 | ~31 | **~700** |
+
+_HOME-ERA DINNER: this is the exact plate the macro system wants — seafood protein, one egg, four vegetables, no fried starch, no takeaway. The prawns are carrying 43 P; the egg adds 7; ~54 P for ~565 kcal. If the earlier day was the pancake/banh-mi day, this dinner closes it around ~1,900 kcal / ~108 P — still a protein miss but a clean whole-food close._
