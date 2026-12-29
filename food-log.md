@@ -3070,3 +3070,14 @@ _HOME ERA LUNCH: creamy risotto is the exact restaurant dish that eats calories 
 | **DINNER ACTUAL (photo est ±20%)** | **~565** | **~54** | ~31 | ~31 | **~700** |
 
 _HOME-ERA DINNER: this is the exact plate the macro system wants — seafood protein, one egg, four vegetables, no fried starch, no takeaway. The prawns are carrying 43 P; the egg adds 7; ~54 P for ~565 kcal. If the earlier day was the pancake/banh-mi day, this dinner closes it around ~1,900 kcal / ~108 P — still a protein miss but a clean whole-food close._
+
+
+### 2026-12-29 (Tue, NZ local) — Breakfast — EATEN (酒酿 + 汤圆 + 1½ eggs — photo)
+| Item | kcal | Protein | F | C | Na (mg) |
+|---|---|---|---|---|---|
+| 酒酿 / jiuniang, ~220 g est | ~160 | ~3 | 0 | ~35 | ~10 |
+| 汤圆, 3 small balls assumed | ~150 | ~3 | ~5 | ~24 | ~10 |
+| Eggs, 1½ | ~105 | ~9.5 | ~7.5 | ~1 | ~105 |
+| **Breakfast estimate** | **~415** | **~15.5** | ~12.5 | ~60 | **~125** |
+
+_BREAKFAST ESTIMATE: the photo shows a light jiuniang soup with egg ribbons; I assumed ~220 g jiuniang and 3 small 汤圆 because the ball count/brand was not stated. Send the number of 汤圆 (and any brown sugar) if you want the estimate tightened._
