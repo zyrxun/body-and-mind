@@ -3076,8 +3076,8 @@ _HOME-ERA DINNER: this is the exact plate the macro system wants — seafood pro
 | Item | kcal | Protein | F | C | Na (mg) |
 |---|---|---|---|---|---|
 | 酒酿 / jiuniang, ~220 g est | ~160 | ~3 | 0 | ~35 | ~10 |
-| 汤圆, 3 small balls assumed | ~150 | ~3 | ~5 | ~24 | ~10 |
+| 汤圆, ~6 small balls | ~300 | ~6 | ~10 | ~48 | ~20 |
 | Eggs, 1½ | ~105 | ~9.5 | ~7.5 | ~1 | ~105 |
-| **Breakfast estimate** | **~415** | **~15.5** | ~12.5 | ~60 | **~125** |
+| **Breakfast estimate** | **~565** | **~18.5** | ~17.5 | ~84 | **~135** |
 
-_BREAKFAST ESTIMATE: the photo shows a light jiuniang soup with egg ribbons; I assumed ~220 g jiuniang and 3 small 汤圆 because the ball count/brand was not stated. Send the number of 汤圆 (and any brown sugar) if you want the estimate tightened._
+_BREAKFAST UPDATED: ~6 汤圆, no extra brown sugar. The balls add roughly 150 kcal over the provisional estimate; the jiuniang stays at ~220 g._
